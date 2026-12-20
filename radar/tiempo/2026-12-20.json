@@ -3,181 +3,171 @@
  "municipios": {
   "Algeciras": [
    {
-    "fecha": "2026-12-19",
-    "tmax": 19,
-    "tmin": 13,
-    "cielo": "Intervalos nubosos con lluvia escasa",
-    "lluvia_prob": 100,
-    "viento": "poniente (oeste)",
-    "viento_kmh": 30,
-    "rachas_kmh": 60
-   },
-   {
     "fecha": "2026-12-20",
     "tmax": 17,
     "tmin": 11,
-    "cielo": "Intervalos nubosos con lluvia escasa",
-    "lluvia_prob": 50,
+    "cielo": "Despejado",
+    "lluvia_prob": 0,
     "viento": "noroeste",
-    "viento_kmh": 25,
-    "rachas_kmh": 60
+    "viento_kmh": 30,
+    "rachas_kmh": 35
    },
    {
     "fecha": "2026-12-21",
     "tmax": 16,
-    "tmin": 8,
+    "tmin": 9,
     "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "noroeste",
     "viento_kmh": 20,
     "rachas_kmh": 35
+   },
+   {
+    "fecha": "2026-12-22",
+    "tmax": 18,
+    "tmin": 12,
+    "cielo": "Muy nuboso con lluvia escasa",
+    "lluvia_prob": 100,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 30,
+    "rachas_kmh": 55
    }
   ],
   "La Línea": [
    {
-    "fecha": "2026-12-19",
-    "tmax": 20,
-    "tmin": 14,
-    "cielo": "Intervalos nubosos con lluvia escasa",
-    "lluvia_prob": 100,
-    "viento": "poniente (oeste)",
-    "viento_kmh": 30,
-    "rachas_kmh": 45
-   },
-   {
     "fecha": "2026-12-20",
     "tmax": 18,
     "tmin": 12,
-    "cielo": "Intervalos nubosos",
-    "lluvia_prob": 10,
+    "cielo": "Despejado",
+    "lluvia_prob": 0,
     "viento": "noroeste",
-    "viento_kmh": 25,
-    "rachas_kmh": 55
+    "viento_kmh": 30,
+    "rachas_kmh": 0
    },
    {
     "fecha": "2026-12-21",
     "tmax": 17,
-    "tmin": 10,
+    "tmin": 9,
     "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "noroeste",
-    "viento_kmh": 20,
-    "rachas_kmh": 40
-   }
-  ],
-  "San Roque": [
+    "viento_kmh": 25,
+    "rachas_kmh": 45
+   },
    {
-    "fecha": "2026-12-19",
+    "fecha": "2026-12-22",
     "tmax": 19,
-    "tmin": 13,
-    "cielo": "Intervalos nubosos con lluvia escasa",
+    "tmin": 12,
+    "cielo": "Muy nuboso con lluvia escasa",
     "lluvia_prob": 100,
     "viento": "poniente (oeste)",
     "viento_kmh": 30,
     "rachas_kmh": 45
-   },
+   }
+  ],
+  "San Roque": [
    {
     "fecha": "2026-12-20",
     "tmax": 17,
-    "tmin": 11,
-    "cielo": "Intervalos nubosos",
-    "lluvia_prob": 10,
+    "tmin": 10,
+    "cielo": "Despejado",
+    "lluvia_prob": 0,
     "viento": "noroeste",
-    "viento_kmh": 25,
-    "rachas_kmh": 55
+    "viento_kmh": 30,
+    "rachas_kmh": 0
    },
    {
     "fecha": "2026-12-21",
     "tmax": 16,
     "tmin": 8,
-    "cielo": "Poco nuboso",
+    "cielo": "Nubes altas",
     "lluvia_prob": 0,
     "viento": "noroeste",
-    "viento_kmh": 20,
-    "rachas_kmh": 40
+    "viento_kmh": 25,
+    "rachas_kmh": 45
+   },
+   {
+    "fecha": "2026-12-22",
+    "tmax": 18,
+    "tmin": 11,
+    "cielo": "Muy nuboso con lluvia escasa",
+    "lluvia_prob": 100,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 30,
+    "rachas_kmh": 45
    }
   ],
   "Los Barrios": [
    {
-    "fecha": "2026-12-19",
-    "tmax": 19,
-    "tmin": 13,
-    "cielo": "Intervalos nubosos con lluvia escasa",
-    "lluvia_prob": 100,
-    "viento": "poniente (oeste)",
-    "viento_kmh": 40,
-    "rachas_kmh": 35
-   },
-   {
     "fecha": "2026-12-20",
-    "tmax": 18,
+    "tmax": 17,
     "tmin": 10,
-    "cielo": "Intervalos nubosos",
-    "lluvia_prob": 10,
+    "cielo": "Despejado",
+    "lluvia_prob": 0,
     "viento": "noroeste",
-    "viento_kmh": 25,
-    "rachas_kmh": 50
+    "viento_kmh": 30,
+    "rachas_kmh": 0
    },
    {
     "fecha": "2026-12-21",
     "tmax": 16,
     "tmin": 7,
-    "cielo": "Poco nuboso",
+    "cielo": "Nubes altas",
     "lluvia_prob": 0,
     "viento": "noroeste",
-    "viento_kmh": 20,
-    "rachas_kmh": 35
+    "viento_kmh": 25,
+    "rachas_kmh": 40
+   },
+   {
+    "fecha": "2026-12-22",
+    "tmax": 18,
+    "tmin": 11,
+    "cielo": "Muy nuboso con lluvia escasa",
+    "lluvia_prob": 100,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 30,
+    "rachas_kmh": 50
    }
   ],
   "Tarifa": [
    {
-    "fecha": "2026-12-19",
-    "tmax": 19,
-    "tmin": 14,
-    "cielo": "Nuboso con lluvia escasa",
-    "lluvia_prob": 100,
-    "viento": "poniente (oeste)",
-    "viento_kmh": 45,
-    "rachas_kmh": 0
-   },
-   {
     "fecha": "2026-12-20",
-    "tmax": 17,
+    "tmax": 16,
     "tmin": 12,
-    "cielo": "Intervalos nubosos con lluvia escasa",
-    "lluvia_prob": 85,
+    "cielo": "Intervalos nubosos",
+    "lluvia_prob": 10,
     "viento": "noroeste",
-    "viento_kmh": 25,
-    "rachas_kmh": 50
+    "viento_kmh": 30,
+    "rachas_kmh": 0
    },
    {
     "fecha": "2026-12-21",
     "tmax": 16,
     "tmin": 10,
-    "cielo": "Poco nuboso",
-    "lluvia_prob": 5,
+    "cielo": "Intervalos nubosos",
+    "lluvia_prob": 20,
     "viento": "noroeste",
-    "viento_kmh": 15,
-    "rachas_kmh": 0
+    "viento_kmh": 25,
+    "rachas_kmh": 40
+   },
+   {
+    "fecha": "2026-12-22",
+    "tmax": 18,
+    "tmin": 11,
+    "cielo": "Muy nuboso con lluvia",
+    "lluvia_prob": 100,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 40,
+    "rachas_kmh": 60
    }
   ],
   "Castellar": [
    {
-    "fecha": "2026-12-19",
-    "tmax": 18,
-    "tmin": 12,
-    "cielo": "Intervalos nubosos con lluvia",
-    "lluvia_prob": 100,
-    "viento": "poniente (oeste)",
-    "viento_kmh": 30,
-    "rachas_kmh": 0
-   },
-   {
     "fecha": "2026-12-20",
     "tmax": 17,
     "tmin": 8,
-    "cielo": "Intervalos nubosos",
-    "lluvia_prob": 30,
+    "cielo": "Despejado",
+    "lluvia_prob": 0,
     "viento": "noroeste",
     "viento_kmh": 20,
     "rachas_kmh": 0
@@ -186,57 +176,56 @@
     "fecha": "2026-12-21",
     "tmax": 15,
     "tmin": 6,
-    "cielo": "Poco nuboso",
-    "lluvia_prob": 0,
+    "cielo": "Intervalos nubosos",
+    "lluvia_prob": 10,
     "viento": "noroeste",
-    "viento_kmh": 15,
+    "viento_kmh": 20,
     "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-22",
+    "tmax": 17,
+    "tmin": 10,
+    "cielo": "Muy nuboso con lluvia escasa",
+    "lluvia_prob": 100,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 20,
+    "rachas_kmh": 55
    }
   ],
   "Jimena": [
    {
-    "fecha": "2026-12-19",
-    "tmax": 18,
-    "tmin": 10,
-    "cielo": "Intervalos nubosos con lluvia",
-    "lluvia_prob": 100,
-    "viento": "poniente (oeste)",
-    "viento_kmh": 30,
-    "rachas_kmh": 35
-   },
-   {
     "fecha": "2026-12-20",
-    "tmax": 17,
+    "tmax": 16,
     "tmin": 7,
-    "cielo": "Intervalos nubosos",
-    "lluvia_prob": 45,
+    "cielo": "Despejado",
+    "lluvia_prob": 0,
     "viento": "noroeste",
     "viento_kmh": 25,
-    "rachas_kmh": 45
+    "rachas_kmh": 0
    },
    {
     "fecha": "2026-12-21",
     "tmax": 15,
     "tmin": 5,
-    "cielo": "Poco nuboso",
-    "lluvia_prob": 5,
+    "cielo": "Intervalos nubosos",
+    "lluvia_prob": 10,
     "viento": "noroeste",
     "viento_kmh": 20,
-    "rachas_kmh": 0
+    "rachas_kmh": 40
+   },
+   {
+    "fecha": "2026-12-22",
+    "tmax": 17,
+    "tmin": 9,
+    "cielo": "Muy nuboso con lluvia escasa",
+    "lluvia_prob": 100,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 20,
+    "rachas_kmh": 50
    }
   ]
  },
- "avisos": [
-  {
-   "evento": "Aviso de costeros de nivel amarillo",
-   "titular": "Aviso de costeros de nivel amarillo. Costa - Estrecho",
-   "zona": "Costa - Estrecho",
-   "inicio": "2026-12-19T18:00:00+01:00",
-   "fin": "2026-12-19T23:59:59+01:00"
-  }
- ],
- "resumen": [
-  "Lluvia probable hoy en Tarifa (85 %)",
-  "Avisos de AEMET en el Estrecho o el litoral: Aviso de costeros de nivel amarillo"
- ]
+ "avisos": [],
+ "resumen": []
 }
