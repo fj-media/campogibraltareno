@@ -6,10 +6,10 @@
     "fecha": "2026-12-21",
     "tmax": 16,
     "tmin": 8,
-    "cielo": "Intervalos nubosos",
-    "lluvia_prob": 10,
+    "cielo": "Muy nuboso",
+    "lluvia_prob": 0,
     "viento": "noroeste",
-    "viento_kmh": 20,
+    "viento_kmh": 15,
     "rachas_kmh": 0
    },
    {
@@ -38,11 +38,11 @@
     "fecha": "2026-12-21",
     "tmax": 16,
     "tmin": 10,
-    "cielo": "Nubes altas",
+    "cielo": "Muy nuboso",
     "lluvia_prob": 0,
     "viento": "poniente (oeste)",
-    "viento_kmh": 25,
-    "rachas_kmh": 45
+    "viento_kmh": 20,
+    "rachas_kmh": 40
    },
    {
     "fecha": "2026-12-22",
@@ -70,11 +70,11 @@
     "fecha": "2026-12-21",
     "tmax": 16,
     "tmin": 9,
-    "cielo": "Nubes altas",
+    "cielo": "Muy nuboso",
     "lluvia_prob": 0,
     "viento": "poniente (oeste)",
-    "viento_kmh": 25,
-    "rachas_kmh": 45
+    "viento_kmh": 20,
+    "rachas_kmh": 40
    },
    {
     "fecha": "2026-12-22",
@@ -102,11 +102,11 @@
     "fecha": "2026-12-21",
     "tmax": 16,
     "tmin": 8,
-    "cielo": "Nubes altas",
-    "lluvia_prob": 0,
+    "cielo": "Muy nuboso",
+    "lluvia_prob": 5,
     "viento": "noroeste",
-    "viento_kmh": 25,
-    "rachas_kmh": 40
+    "viento_kmh": 20,
+    "rachas_kmh": 35
    },
    {
     "fecha": "2026-12-22",
@@ -116,7 +116,7 @@
     "lluvia_prob": 100,
     "viento": "poniente (oeste)",
     "viento_kmh": 25,
-    "rachas_kmh": 40
+    "rachas_kmh": 45
    },
    {
     "fecha": "2026-12-23",
@@ -134,11 +134,11 @@
     "fecha": "2026-12-21",
     "tmax": 15,
     "tmin": 10,
-    "cielo": "Intervalos nubosos",
-    "lluvia_prob": 20,
+    "cielo": "Nubes altas",
+    "lluvia_prob": 5,
     "viento": "noroeste",
-    "viento_kmh": 25,
-    "rachas_kmh": 40
+    "viento_kmh": 20,
+    "rachas_kmh": 0
    },
    {
     "fecha": "2026-12-22",
@@ -147,8 +147,8 @@
     "cielo": "Muy nuboso con lluvia",
     "lluvia_prob": 100,
     "viento": "poniente (oeste)",
-    "viento_kmh": 35,
-    "rachas_kmh": 55
+    "viento_kmh": 40,
+    "rachas_kmh": 60
    },
    {
     "fecha": "2026-12-23",
@@ -166,17 +166,17 @@
     "fecha": "2026-12-21",
     "tmax": 15,
     "tmin": 7,
-    "cielo": "Nubes altas",
-    "lluvia_prob": 5,
+    "cielo": "Nuboso",
+    "lluvia_prob": 0,
     "viento": "noroeste",
-    "viento_kmh": 20,
+    "viento_kmh": 15,
     "rachas_kmh": 0
    },
    {
     "fecha": "2026-12-22",
     "tmax": 17,
     "tmin": 10,
-    "cielo": "Muy nuboso con lluvia escasa",
+    "cielo": "Muy nuboso con lluvia",
     "lluvia_prob": 100,
     "viento": "poniente (oeste)",
     "viento_kmh": 20,
@@ -198,8 +198,8 @@
     "fecha": "2026-12-21",
     "tmax": 14,
     "tmin": 6,
-    "cielo": "Intervalos nubosos",
-    "lluvia_prob": 15,
+    "cielo": "Poco nuboso",
+    "lluvia_prob": 5,
     "viento": "noroeste",
     "viento_kmh": 15,
     "rachas_kmh": 0
@@ -208,7 +208,7 @@
     "fecha": "2026-12-22",
     "tmax": 17,
     "tmin": 8,
-    "cielo": "Muy nuboso con lluvia escasa",
+    "cielo": "Muy nuboso con lluvia",
     "lluvia_prob": 100,
     "viento": "poniente (oeste)",
     "viento_kmh": 20,
