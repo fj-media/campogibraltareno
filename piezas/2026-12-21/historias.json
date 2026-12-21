@@ -1,0 +1,11 @@
+{"id": "2026-12-21-historias", "fecha": "2026-12-21", "stories": [
+ {"tipo": "tiempo", "fondo": "medios/2026-12-15-carnero-hd/africa.jpg"},
+ {"tipo": "adelanto", "portada": "publicar/2026-12-14/portada.jpg", "hora": "10:00", "foto": "medios/2026-12-14-baelo-hd/mar.jpg"},
+ {"tipo": "agenda", "foto": "medios/2026-12-17-plazaalta-hd/luces.jpg", "planes": [
+  {"hora": "19:00", "que": "Zambomba «Navidad gitana de la familia Plantón»", "donde": "Centro Paco de Lucía, Algeciras"},
+  {"hora": "19:00", "que": "Espectáculo de luz y sonido", "donde": "Plaza de la Iglesia, La Línea · y 20:30 y 21:30"},
+  {"hora": "19:30", "que": "Espectáculo de luces de Navidad", "donde": "Plaza Alta, Algeciras · y a las 21:00"}]},
+ {"tipo": "efemeride", "foto": "medios/2026-12-17-plazaalta-hd/torre_noche.jpg", "desenfoque": 9, "anio": 1947, "titulo": "Nace en Algeciras Paco de Lucía",
+  "texto": "Guitarrista flamenco de prestigio internacional, hijo predilecto de su ciudad y Premio Príncipe de Asturias de las Artes en 2004."},
+ {"tipo": "cta", "foto": "medios/2026-12-05-fotos-puente-hd/alcornocales.jpg", "texto": "Cada día, un rincón, una historia o un dato del Campo de Gibraltar"}
+]}
