@@ -1,0 +1,10 @@
+{"id": "2026-12-22-historias", "fecha": "2026-12-22", "stories": [
+ {"tipo": "tiempo", "fondo": "medios/2026-12-15-carnero-hd/bahia.jpg"},
+ {"tipo": "adelanto", "portada": "publicar/2026-12-16/portada.jpg", "hora": "10:00", "foto": "medios/2026-12-16-miel-hd/cascada_final.jpg"},
+ {"tipo": "agenda", "foto": "medios/2026-12-17-plazaalta-hd/noche.jpg", "planes": [
+  {"hora": "17:30", "que": "Cuentacuentos en tu biblioteca", "donde": "Biblioteca Cristóbal Delgado, Algeciras"},
+  {"hora": "19:00", "que": "Concierto de Navidad del Conservatorio", "donde": "Palacio de Congresos, La Línea"},
+  {"hora": "19:00", "que": "Espectáculo de luz y sonido", "donde": "Plaza de la Iglesia, La Línea · y 20:30 y 21:30"},
+  {"hora": "19:30", "que": "Locobingo navideño", "donde": "Plaza Alta, Algeciras"}]},
+ {"tipo": "cta", "foto": "medios/2026-12-07-tarifa-hd/faro_mar.jpg", "texto": "Cada día, un rincón, una historia o un dato del Campo de Gibraltar"}
+]}
