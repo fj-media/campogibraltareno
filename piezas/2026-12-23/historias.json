@@ -1,0 +1,6 @@
+{"id": "2026-12-23-historias", "fecha": "2026-12-23", "stories": [
+ {"tipo": "tiempo", "fondo": "medios/2026-12-07-tarifa-hd/marruecos.jpg"},
+ {"tipo": "adelanto", "portada": "publicar/2026-12-23/portada_puente.jpg", "hora": "10:00", "foto": "medios/2026-12-07-tarifa-hd/panoramica.jpg"},
+ {"tipo": "palabra", "palabra": "Calentita", "categoria": "nombre femenino · Gibraltar", "significado": "Torta horneada de harina de garbanzo, agua, aceite de oliva, sal y pimienta. Uno de los platos típicos de Gibraltar.", "ejemplo": "«Esta tarde merendamos calentita recién hecha.»"},
+ {"tipo": "cta", "foto": "medios/2026-12-15-carnero-hd/costa.jpg", "texto": "Cada día, un rincón, una historia o una palabra del Campo de Gibraltar"}
+]}
