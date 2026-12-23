@@ -1,0 +1,12 @@
+{"commons":[
+ {"tag":"iglesia","q":"Iglesia Santa María la Coronada San Roque","n":10},
+ {"tag":"gobernadores","q":"Palacio de los Gobernadores San Roque","n":8},
+ {"tag":"plaza","q":"San Roque Cádiz plaza de Armas","n":8},
+ {"tag":"pueblo","q":"San Roque Cádiz casco histórico","n":12},
+ {"tag":"vista","q":"San Roque Cadiz view","n":10},
+ {"tag":"ermita","q":"Ermita de San Roque Cádiz","n":6},
+ {"tag":"alameda","q":"Alameda Alfonso XI San Roque","n":6}
+],
+"openverse":[
+ {"tag":"ov","q":"San Roque Cadiz","n":15}
+]}
