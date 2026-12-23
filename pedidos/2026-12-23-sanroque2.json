@@ -1,0 +1,11 @@
+{"commons":[
+ {"tag":"sr","q":"San Roque Cádiz","n":25},
+ {"tag":"coronada","q":"Santa María la Coronada","n":12},
+ {"tag":"gob","q":"Palacio Gobernadores San Roque","n":8},
+ {"tag":"alameda","q":"Alameda San Roque","n":8},
+ {"tag":"sanroque","q":"San Roque Spain","n":15}
+],
+"openverse":[
+ {"tag":"ov","q":"San Roque Spain","n":15},
+ {"tag":"ov2","q":"San Roque Andalucia","n":10}
+]}
