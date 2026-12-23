@@ -1,0 +1,11 @@
+{"id": "2026-12-23-sanroque", "seccion": "RINCONES",
+ "portada": {"foto": "medios/2026-12-23-sanroque-hd/cor_wc_2586936.jpg", "foco": 0.55, "pastilla": "SAN ROQUE", "titulo": "Lo que esconde su casco antiguo", "sub": "Seis cosas que quizá no sabías"},
+ "laminas": [
+  {"tipo": "foto", "foto": "medios/2026-12-23-sanroque-hd/vista_antigua.jpg", "foco": 0.5, "titulo": "Nació en 1706", "texto": "Lo fundaron vecinos de Gibraltar que se marcharon tras 1704, en la colina donde había una ermita de San Roque desde 1508. En la foto, sus tejados en el siglo XIX."},
+  {"tipo": "foto", "foto": "medios/2026-12-23-sanroque-hd/cor_wc_9095356.jpg", "foco": 0.5, "titulo": "Santa María la Coronada", "texto": "Su iglesia se levantó en 1735 y guarda imágenes de los siglos XV al XVII que llegaron desde Gibraltar."},
+  {"tipo": "dato", "cifra": "1556-1704", "titulo": "Un archivo que viajó", "texto": "Los libros de la parroquia de Gibraltar de esos años se conservan en San Roque.", "fondo": "verde"},
+  {"tipo": "foto", "foto": "medios/2026-12-23-sanroque-hd/teatro.jpg", "foco": 0.5, "titulo": "Alameda de Alfonso XI", "texto": "Un paseo del siglo XIX con árboles y una fuente en el centro. En ella está el teatro Juan Luis Galiardo."},
+  {"tipo": "dato", "cifra": "SIGLO XVIII", "titulo": "Palacio de los Gobernadores", "texto": "Hoy es el museo dedicado al escultor sanroqueño Luis Ortega Brú.", "fondo": "arena"},
+  {"tipo": "foto", "foto": "medios/2026-12-23-sanroque-hd/gibraltar_fondo.jpg", "foco": 0.5, "titulo": "Con el Peñón enfrente", "texto": "Desde lo alto del pueblo, al caer la tarde, se ve el Peñón al fondo."}
+ ],
+ "cierre": {"titulo": "¿Cuál te falta por ver?", "texto": "Guárdalo para tu próxima visita a San Roque"}}
