@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-24-zambomba",
+ "audio": "audio/2026-12-24-zambomba",
+ "musica": "medios/musica/Glitter_Blast.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "foto": "medios/2026-12-24-zambomba/zambomba_wc_5612981.jpg",
+   "foco": 0.4,
+   "desde_frase": 0,
+   "cajas": [
+    "SOLO SUENA",
+    "EN NAVIDAD"
+   ]
+  },
+  {
+   "tipo": "lugar",
+   "fotos": [
+    "medios/2026-12-24-zambomba/zambomba_wc_5612981.jpg",
+    "medios/2026-12-24-zambomba/zambomba_wc_5612981.jpg"
+   ],
+   "focos": [
+    0.75,
+    0.3
+   ],
+   "desde_frase": 1,
+   "titulo": "La zambomba",
+   "sub": "Barro, piel y una caña"
+  },
+  {
+   "tipo": "texto",
+   "video": "medios/2026-12-24-zambomba/candela_pbv_2336.mp4",
+   "foco": 0.5,
+   "desde_frase": 2,
+   "titulo": "Se frota la caña",
+   "sub": "y da un sonido grave"
+  },
+  {
+   "tipo": "texto",
+   "video": "medios/2026-12-24-zambomba/luces_pbv_56504.mp4",
+   "foco": 0.5,
+   "desde_frase": 3,
+   "titulo": "Almirez, pandereta y botella de anís"
+  },
+  {
+   "tipo": "texto",
+   "video": "medios/2026-12-24-zambomba/candela_pbv_257593.mp4",
+   "foco": 0.5,
+   "desde_frase": 4,
+   "titulo": "Alrededor de la candela",
+   "sub": "cantando villancicos"
+  },
+  {
+   "tipo": "texto",
+   "fotos": [
+    "medios/2026-12-24-zambomba/belen_pbf_6851266.jpg",
+    "medios/2026-12-24-zambomba/belen_pbf_4704998.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "desde_frase": 5,
+   "titulo": "De la Inmaculada a la Nochebuena"
+  },
+  {
+   "tipo": "dato",
+   "video": "medios/2026-12-24-zambomba/candela_pbv_61277.mp4",
+   "foco": 0.5,
+   "desde_frase": 6,
+   "cifra": "2015",
+   "texto": "Bien de Interés Cultural en Jerez y Arcos"
+  },
+  {
+   "tipo": "texto",
+   "fotos": [
+    "medios/2026-12-17-plazaalta-hd/luces.jpg",
+    "medios/2026-12-17-plazaalta-hd/noche.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "desde_frase": 7,
+   "titulo": "Y en el Campo también suena"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-24-zambomba/zambomba_wc_5612981.jpg",
+    "medios/2026-12-24-zambomba/belen_pbf_6851266.jpg"
+   ],
+   "desde_frase": 8,
+   "titulo": "LA ZAMBOMBA",
+   "sub": [
+    "la Navidad",
+    "que se escucha"
+   ],
+   "pastilla": "GUÁRDALO",
+   "pastilla_frase": 8
+  }
+ ]
+}
