@@ -1,0 +1,11 @@
+{"id": "2026-12-24-latas", "seccion": "TRADICIONES",
+ "portada": {"foto": "medios/2026-12-17-plazaalta-hd/luces.jpg", "foco": 0.5, "pastilla": "ALGECIRAS", "titulo": "Aquí a los Reyes se les llama con latas", "sub": "Una tradición de más de un siglo"},
+ "laminas": [
+  {"tipo": "foto", "foto": "medios/2026-12-17-plazaalta-hd/noche.jpg", "foco": 0.5, "num": "1", "titulo": "El Arrastre de Latas", "texto": "Cada 5 de enero, víspera de Reyes, los niños de Algeciras recorren las calles arrastrando latas vacías atadas a un cordel."},
+  {"tipo": "dato", "cifra": "1900", "titulo": "Más de un siglo", "texto": "Correos sitúa su origen en Algeciras en el año 1900.", "fondo": "verde"},
+  {"tipo": "foto", "foto": "medios/2026-12-24-latas/reyes_pbf_3795282.jpg", "foco": 0.5, "num": "2", "titulo": "¿Para qué tanto ruido?", "texto": "Para llamar la atención de los Reyes Magos y que no pasen de largo por la ciudad."},
+  {"tipo": "foto", "foto": "medios/2026-12-24-latas/reyes_pbf_4728406.jpg", "foco": 0.5, "num": "3", "titulo": "La leyenda de Botafuegos", "texto": "Cuenta la leyenda que un gigante intenta esconder la ciudad a los Reyes, y que el ruido de las latas lo espanta."},
+  {"tipo": "foto", "foto": "medios/2026-12-24-latas/llano_wc_47165803.jpg", "foco": 0.5, "num": "4", "titulo": "Hasta el Llano Amarillo", "texto": "El recorrido acaba junto al puerto, en el Llano Amarillo, donde se espera la llegada de los Reyes."},
+  {"tipo": "dato", "cifra": "2024", "titulo": "Con sello propio", "texto": "Correos le dedicó un sello de su serie de Navidad, emitido en octubre de 2024.", "fondo": "arena"}
+ ],
+ "cierre": {"titulo": "¿Tú también arrastrabas latas?", "texto": "Guárdalo y compártelo con quien ya está preparando las suyas"}}
