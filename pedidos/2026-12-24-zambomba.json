@@ -1,0 +1,20 @@
+{"commons":[
+ {"tag":"zambomba","q":"zambomba instrumento","n":12},
+ {"tag":"zambomba2","q":"Zambomba Jerez Navidad","n":10},
+ {"tag":"almirez","q":"almirez mortero bronce","n":4}
+],
+"pixabay_videos":[
+ {"tag":"candela","q":"bonfire night","n":5,"seg":10},
+ {"tag":"luces","q":"christmas lights street night","n":5,"seg":10},
+ {"tag":"pandereta","q":"tambourine","n":3,"seg":10}
+],
+"pixabay_fotos":[
+ {"tag":"pandereta","q":"tambourine","n":4},
+ {"tag":"belen","q":"nativity scene","n":4}
+],
+"openverse":[
+ {"tag":"ov","q":"zambomba","n":15}
+],
+"freesound":[
+ {"tag":"zambomba","q":"zambomba friction drum","n":4}
+]}
