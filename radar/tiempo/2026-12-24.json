@@ -3,34 +3,34 @@
  "municipios": {
   "Algeciras": [
    {
-    "fecha": "2026-12-23",
-    "tmax": 19,
-    "tmin": 10,
-    "cielo": "Poco nuboso",
-    "lluvia_prob": 0,
-    "viento": "levante (este)",
-    "viento_kmh": 35,
-    "rachas_kmh": 45
-   },
-   {
     "fecha": "2026-12-24",
     "tmax": 17,
     "tmin": 14,
     "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
-    "viento_kmh": 35,
-    "rachas_kmh": 55
+    "viento_kmh": 40,
+    "rachas_kmh": 50
    },
    {
     "fecha": "2026-12-25",
     "tmax": 17,
     "tmin": 12,
-    "cielo": "Despejado",
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
     "viento_kmh": 30,
     "rachas_kmh": 50
+   },
+   {
+    "fecha": "2026-12-26",
+    "tmax": 20,
+    "tmin": 10,
+    "cielo": "Poco nuboso",
+    "lluvia_prob": 0,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 15,
+    "rachas_kmh": 0
    }
   ],
   "La Línea": [
@@ -38,11 +38,11 @@
     "fecha": "2026-12-24",
     "tmax": 18,
     "tmin": 14,
-    "cielo": "Poco nuboso",
+    "cielo": "Nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
     "viento_kmh": 35,
-    "rachas_kmh": 60
+    "rachas_kmh": 50
    },
    {
     "fecha": "2026-12-25",
@@ -52,16 +52,16 @@
     "lluvia_prob": 0,
     "viento": "levante (este)",
     "viento_kmh": 30,
-    "rachas_kmh": 55
+    "rachas_kmh": 50
    },
    {
     "fecha": "2026-12-26",
-    "tmax": 21,
-    "tmin": 10,
-    "cielo": "Despejado",
+    "tmax": 20,
+    "tmin": 11,
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
-    "viento_kmh": 15,
+    "viento_kmh": 10,
     "rachas_kmh": 0
    }
   ],
@@ -70,63 +70,63 @@
     "fecha": "2026-12-24",
     "tmax": 17,
     "tmin": 13,
-    "cielo": "Poco nuboso",
+    "cielo": "Nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
     "viento_kmh": 35,
-    "rachas_kmh": 60
+    "rachas_kmh": 50
    },
    {
     "fecha": "2026-12-25",
     "tmax": 18,
-    "tmin": 10,
-    "cielo": "Despejado",
+    "tmin": 11,
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
     "viento_kmh": 30,
-    "rachas_kmh": 55
+    "rachas_kmh": 50
    },
    {
     "fecha": "2026-12-26",
-    "tmax": 22,
+    "tmax": 21,
     "tmin": 8,
-    "cielo": "Despejado",
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
-    "viento_kmh": 15,
+    "viento_kmh": 10,
     "rachas_kmh": 0
    }
   ],
   "Los Barrios": [
    {
-    "fecha": "2026-12-23",
-    "tmax": 19,
-    "tmin": 9,
-    "cielo": "Poco nuboso",
-    "lluvia_prob": 0,
-    "viento": "levante (este)",
-    "viento_kmh": 20,
-    "rachas_kmh": 0
-   },
-   {
     "fecha": "2026-12-24",
     "tmax": 18,
-    "tmin": 12,
+    "tmin": 13,
     "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
     "viento_kmh": 35,
-    "rachas_kmh": 60
+    "rachas_kmh": 45
    },
    {
     "fecha": "2026-12-25",
-    "tmax": 18,
+    "tmax": 17,
     "tmin": 10,
     "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
     "viento_kmh": 30,
     "rachas_kmh": 45
+   },
+   {
+    "fecha": "2026-12-26",
+    "tmax": 21,
+    "tmin": 8,
+    "cielo": "Poco nuboso",
+    "lluvia_prob": 0,
+    "viento": "noreste",
+    "viento_kmh": 10,
+    "rachas_kmh": 0
    }
   ],
   "Tarifa": [
@@ -137,18 +137,18 @@
     "cielo": "Despejado",
     "lluvia_prob": 0,
     "viento": "levante (este)",
-    "viento_kmh": 50,
-    "rachas_kmh": 80
+    "viento_kmh": 45,
+    "rachas_kmh": 75
    },
    {
     "fecha": "2026-12-25",
     "tmax": 17,
     "tmin": 13,
-    "cielo": "Despejado",
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
     "viento_kmh": 40,
-    "rachas_kmh": 65
+    "rachas_kmh": 70
    },
    {
     "fecha": "2026-12-26",
@@ -158,7 +158,7 @@
     "lluvia_prob": 0,
     "viento": "levante (este)",
     "viento_kmh": 20,
-    "rachas_kmh": 35
+    "rachas_kmh": 0
    }
   ],
   "Castellar": [
@@ -166,27 +166,27 @@
     "fecha": "2026-12-24",
     "tmax": 17,
     "tmin": 11,
-    "cielo": "Nuboso",
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
-    "viento_kmh": 30,
-    "rachas_kmh": 60
+    "viento_kmh": 25,
+    "rachas_kmh": 40
    },
    {
     "fecha": "2026-12-25",
     "tmax": 18,
-    "tmin": 7,
-    "cielo": "Despejado",
+    "tmin": 8,
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
-    "viento_kmh": 25,
-    "rachas_kmh": 50
+    "viento_kmh": 20,
+    "rachas_kmh": 45
    },
    {
     "fecha": "2026-12-26",
     "tmax": 22,
     "tmin": 6,
-    "cielo": "Despejado",
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "poniente (oeste)",
     "viento_kmh": 10,
@@ -198,27 +198,27 @@
     "fecha": "2026-12-24",
     "tmax": 17,
     "tmin": 9,
-    "cielo": "Despejado",
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
     "viento_kmh": 30,
-    "rachas_kmh": 50
+    "rachas_kmh": 0
    },
    {
     "fecha": "2026-12-25",
-    "tmax": 19,
+    "tmax": 18,
     "tmin": 7,
-    "cielo": "Despejado",
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
-    "viento_kmh": 25,
-    "rachas_kmh": 40
+    "viento_kmh": 20,
+    "rachas_kmh": 35
    },
    {
     "fecha": "2026-12-26",
     "tmax": 23,
-    "tmin": 6,
-    "cielo": "Despejado",
+    "tmin": 7,
+    "cielo": "Poco nuboso",
     "lluvia_prob": 0,
     "viento": "suroeste",
     "viento_kmh": 5,
@@ -227,20 +227,6 @@
   ]
  },
  "avisos": [
-  {
-   "evento": "Aviso de costeros de nivel amarillo",
-   "titular": "Aviso de costeros de nivel amarillo. Costa - Litoral gaditano",
-   "zona": "Costa - Litoral gaditano",
-   "inicio": "2026-12-25T00:00:00+01:00",
-   "fin": "2026-12-25T09:59:59+01:00"
-  },
-  {
-   "evento": "Aviso de costeros de nivel amarillo",
-   "titular": "Aviso de costeros de nivel amarillo. Costa - Estrecho",
-   "zona": "Costa - Estrecho",
-   "inicio": "2026-12-25T00:00:00+01:00",
-   "fin": "2026-12-25T09:59:59+01:00"
-  },
   {
    "evento": "Aviso de costeros de nivel amarillo",
    "titular": "Aviso de costeros de nivel amarillo. Costa - Litoral gaditano",
@@ -254,13 +240,6 @@
    "zona": "Costa - Litoral gaditano",
    "inicio": "2026-12-24T16:00:00+01:00",
    "fin": "2026-12-24T21:59:59+01:00"
-  },
-  {
-   "evento": "Aviso de costeros de nivel amarillo",
-   "titular": "Aviso de costeros de nivel amarillo. Costa - Litoral gaditano",
-   "zona": "Costa - Litoral gaditano",
-   "inicio": "2026-12-24T22:00:00+01:00",
-   "fin": "2026-12-24T23:59:59+01:00"
   },
   {
    "evento": "Aviso de costeros de nivel amarillo",
@@ -278,14 +257,21 @@
   },
   {
    "evento": "Aviso de costeros de nivel amarillo",
+   "titular": "Aviso de costeros de nivel amarillo. Costa - Litoral gaditano",
+   "zona": "Costa - Litoral gaditano",
+   "inicio": "2026-12-24T22:00:00+01:00",
+   "fin": "2026-12-25T09:59:59+01:00"
+  },
+  {
+   "evento": "Aviso de costeros de nivel amarillo",
    "titular": "Aviso de costeros de nivel amarillo. Costa - Estrecho",
    "zona": "Costa - Estrecho",
    "inicio": "2026-12-24T22:00:00+01:00",
-   "fin": "2026-12-24T23:59:59+01:00"
+   "fin": "2026-12-25T09:59:59+01:00"
   }
  ],
  "resumen": [
-  "Levante fuerte en Tarifa hoy (50 km/h, rachas de 80)",
+  "Levante fuerte en Tarifa hoy (45 km/h, rachas de 75)",
   "Avisos de AEMET en el Estrecho o el litoral: Aviso de costeros de nivel amarillo; Aviso de costeros de nivel naranja"
  ]
 }
