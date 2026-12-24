@@ -1,0 +1,506 @@
+{
+ "parecido": 0.985,
+ "transcripcion": "Este sonido, en Andalucía, solo se oye en Navidad. Es una zambomba, una vasija de barro tapada con piel y una caña en el centro. Se frota la caña con la mano y suena así de grave. Con ella llegan el almiréz, la pandereta y la botella de anís. Los vecinos se juntan alrededor de la candela a cantar villancicos. Se hace sobre todo entre la inmaculada y la noche buena. En Jerez y Arcos es bien de interés cultural desde 2015. Y en el campo también suena, cada diciembre. Guárdalo y compártelo con quien nunca falta a una zambomba.",
+ "palabras": [
+  {
+   "p": "Este",
+   "ini": 0.0,
+   "fin": 0.32
+  },
+  {
+   "p": "sonido,",
+   "ini": 0.32,
+   "fin": 0.84
+  },
+  {
+   "p": "en",
+   "ini": 1.08,
+   "fin": 1.22
+  },
+  {
+   "p": "Andalucía,",
+   "ini": 1.22,
+   "fin": 1.88
+  },
+  {
+   "p": "solo",
+   "ini": 2.16,
+   "fin": 2.4
+  },
+  {
+   "p": "se",
+   "ini": 2.4,
+   "fin": 2.68
+  },
+  {
+   "p": "oye",
+   "ini": 2.68,
+   "fin": 2.92
+  },
+  {
+   "p": "en",
+   "ini": 2.92,
+   "fin": 3.12
+  },
+  {
+   "p": "Navidad.",
+   "ini": 3.12,
+   "fin": 3.58
+  },
+  {
+   "p": "Es",
+   "ini": 4.5,
+   "fin": 5.06
+  },
+  {
+   "p": "una",
+   "ini": 5.06,
+   "fin": 5.26
+  },
+  {
+   "p": "zambomba,",
+   "ini": 5.26,
+   "fin": 5.94
+  },
+  {
+   "p": "una",
+   "ini": 6.48,
+   "fin": 6.66
+  },
+  {
+   "p": "vasija",
+   "ini": 6.66,
+   "fin": 7.04
+  },
+  {
+   "p": "de",
+   "ini": 7.04,
+   "fin": 7.24
+  },
+  {
+   "p": "barro",
+   "ini": 7.24,
+   "fin": 7.62
+  },
+  {
+   "p": "tapada",
+   "ini": 7.62,
+   "fin": 8.1
+  },
+  {
+   "p": "con",
+   "ini": 8.1,
+   "fin": 8.32
+  },
+  {
+   "p": "piel",
+   "ini": 8.32,
+   "fin": 8.62
+  },
+  {
+   "p": "y",
+   "ini": 8.62,
+   "fin": 9.02
+  },
+  {
+   "p": "una",
+   "ini": 9.02,
+   "fin": 9.22
+  },
+  {
+   "p": "caña",
+   "ini": 9.22,
+   "fin": 9.54
+  },
+  {
+   "p": "en",
+   "ini": 9.54,
+   "fin": 9.68
+  },
+  {
+   "p": "el",
+   "ini": 9.68,
+   "fin": 9.78
+  },
+  {
+   "p": "centro.",
+   "ini": 9.78,
+   "fin": 10.12
+  },
+  {
+   "p": "Se",
+   "ini": 11.24,
+   "fin": 11.74
+  },
+  {
+   "p": "frota",
+   "ini": 11.74,
+   "fin": 12.0
+  },
+  {
+   "p": "la",
+   "ini": 12.0,
+   "fin": 12.18
+  },
+  {
+   "p": "caña",
+   "ini": 12.18,
+   "fin": 12.44
+  },
+  {
+   "p": "con",
+   "ini": 12.44,
+   "fin": 12.66
+  },
+  {
+   "p": "la",
+   "ini": 12.66,
+   "fin": 12.78
+  },
+  {
+   "p": "mano",
+   "ini": 12.78,
+   "fin": 13.04
+  },
+  {
+   "p": "y",
+   "ini": 13.04,
+   "fin": 13.48
+  },
+  {
+   "p": "suena",
+   "ini": 13.48,
+   "fin": 13.82
+  },
+  {
+   "p": "así",
+   "ini": 13.82,
+   "fin": 14.2
+  },
+  {
+   "p": "de",
+   "ini": 14.2,
+   "fin": 14.34
+  },
+  {
+   "p": "grave.",
+   "ini": 14.34,
+   "fin": 14.6
+  },
+  {
+   "p": "Con",
+   "ini": 15.66,
+   "fin": 16.02
+  },
+  {
+   "p": "ella",
+   "ini": 16.02,
+   "fin": 16.26
+  },
+  {
+   "p": "llegan",
+   "ini": 16.26,
+   "fin": 16.66
+  },
+  {
+   "p": "el",
+   "ini": 16.66,
+   "fin": 16.82
+  },
+  {
+   "p": "almiréz,",
+   "ini": 16.82,
+   "fin": 17.48
+  },
+  {
+   "p": "la",
+   "ini": 17.7,
+   "fin": 17.74
+  },
+  {
+   "p": "pandereta",
+   "ini": 17.74,
+   "fin": 18.3
+  },
+  {
+   "p": "y",
+   "ini": 18.3,
+   "fin": 18.66
+  },
+  {
+   "p": "la",
+   "ini": 18.66,
+   "fin": 18.76
+  },
+  {
+   "p": "botella",
+   "ini": 18.76,
+   "fin": 19.12
+  },
+  {
+   "p": "de",
+   "ini": 19.12,
+   "fin": 19.3
+  },
+  {
+   "p": "anís.",
+   "ini": 19.3,
+   "fin": 19.62
+  },
+  {
+   "p": "Los",
+   "ini": 21.0,
+   "fin": 21.22
+  },
+  {
+   "p": "vecinos",
+   "ini": 21.22,
+   "fin": 21.58
+  },
+  {
+   "p": "se",
+   "ini": 21.58,
+   "fin": 21.78
+  },
+  {
+   "p": "juntan",
+   "ini": 21.78,
+   "fin": 22.12
+  },
+  {
+   "p": "alrededor",
+   "ini": 22.12,
+   "fin": 22.4
+  },
+  {
+   "p": "de",
+   "ini": 22.4,
+   "fin": 22.78
+  },
+  {
+   "p": "la",
+   "ini": 22.78,
+   "fin": 22.88
+  },
+  {
+   "p": "candela",
+   "ini": 22.88,
+   "fin": 23.32
+  },
+  {
+   "p": "a",
+   "ini": 23.32,
+   "fin": 23.52
+  },
+  {
+   "p": "cantar",
+   "ini": 23.52,
+   "fin": 23.92
+  },
+  {
+   "p": "villancicos.",
+   "ini": 23.92,
+   "fin": 24.56
+  },
+  {
+   "p": "Se",
+   "ini": 25.64,
+   "fin": 25.96
+  },
+  {
+   "p": "hace",
+   "ini": 25.96,
+   "fin": 26.16
+  },
+  {
+   "p": "sobre",
+   "ini": 26.16,
+   "fin": 26.44
+  },
+  {
+   "p": "todo",
+   "ini": 26.44,
+   "fin": 26.7
+  },
+  {
+   "p": "entre",
+   "ini": 26.7,
+   "fin": 26.98
+  },
+  {
+   "p": "la",
+   "ini": 26.98,
+   "fin": 27.14
+  },
+  {
+   "p": "inmaculada",
+   "ini": 27.14,
+   "fin": 27.7
+  },
+  {
+   "p": "y",
+   "ini": 27.7,
+   "fin": 27.92
+  },
+  {
+   "p": "la",
+   "ini": 27.92,
+   "fin": 28.04
+  },
+  {
+   "p": "noche",
+   "ini": 28.04,
+   "fin": 28.24
+  },
+  {
+   "p": "buena.",
+   "ini": 28.24,
+   "fin": 28.54
+  },
+  {
+   "p": "En",
+   "ini": 29.34,
+   "fin": 29.98
+  },
+  {
+   "p": "Jerez",
+   "ini": 29.98,
+   "fin": 30.24
+  },
+  {
+   "p": "y",
+   "ini": 30.24,
+   "fin": 30.48
+  },
+  {
+   "p": "Arcos",
+   "ini": 30.48,
+   "fin": 30.82
+  },
+  {
+   "p": "es",
+   "ini": 30.82,
+   "fin": 31.14
+  },
+  {
+   "p": "bien",
+   "ini": 31.14,
+   "fin": 31.38
+  },
+  {
+   "p": "de",
+   "ini": 31.38,
+   "fin": 31.54
+  },
+  {
+   "p": "interés",
+   "ini": 31.54,
+   "fin": 31.92
+  },
+  {
+   "p": "cultural",
+   "ini": 31.92,
+   "fin": 32.34
+  },
+  {
+   "p": "desde",
+   "ini": 32.34,
+   "fin": 32.62
+  },
+  {
+   "p": "2015.",
+   "ini": 32.62,
+   "fin": 33.34
+  },
+  {
+   "p": "Y",
+   "ini": 34.54,
+   "fin": 34.92
+  },
+  {
+   "p": "en",
+   "ini": 34.92,
+   "fin": 35.02
+  },
+  {
+   "p": "el",
+   "ini": 35.02,
+   "fin": 35.14
+  },
+  {
+   "p": "campo",
+   "ini": 35.14,
+   "fin": 35.44
+  },
+  {
+   "p": "también",
+   "ini": 35.44,
+   "fin": 35.76
+  },
+  {
+   "p": "suena,",
+   "ini": 35.76,
+   "fin": 36.22
+  },
+  {
+   "p": "cada",
+   "ini": 36.48,
+   "fin": 36.68
+  },
+  {
+   "p": "diciembre.",
+   "ini": 36.68,
+   "fin": 37.24
+  },
+  {
+   "p": "Guárdalo",
+   "ini": 38.2,
+   "fin": 38.84
+  },
+  {
+   "p": "y",
+   "ini": 38.84,
+   "fin": 39.06
+  },
+  {
+   "p": "compártelo",
+   "ini": 39.06,
+   "fin": 39.68
+  },
+  {
+   "p": "con",
+   "ini": 39.68,
+   "fin": 39.94
+  },
+  {
+   "p": "quien",
+   "ini": 39.94,
+   "fin": 40.12
+  },
+  {
+   "p": "nunca",
+   "ini": 40.12,
+   "fin": 40.46
+  },
+  {
+   "p": "falta",
+   "ini": 40.46,
+   "fin": 40.98
+  },
+  {
+   "p": "a",
+   "ini": 40.98,
+   "fin": 41.2
+  },
+  {
+   "p": "una",
+   "ini": 41.2,
+   "fin": 41.36
+  },
+  {
+   "p": "zambomba.",
+   "ini": 41.36,
+   "fin": 41.96
+  }
+ ]
+}
