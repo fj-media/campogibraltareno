@@ -1,0 +1,14 @@
+{"commons":[
+ {"tag":"latas","q":"Arrastre de latas Algeciras","n":10},
+ {"tag":"cabalgata","q":"Cabalgata Reyes Magos Algeciras","n":6},
+ {"tag":"puerto","q":"Puerto de Algeciras noche","n":8},
+ {"tag":"llano","q":"Llano Amarillo Algeciras","n":6}
+],
+"openverse":[
+ {"tag":"ov","q":"arrastre de latas","n":12},
+ {"tag":"ov2","q":"Algeciras navidad","n":12}
+],
+"pixabay_fotos":[
+ {"tag":"latas","q":"tin cans string","n":5},
+ {"tag":"reyes","q":"three wise men","n":4}
+]}
