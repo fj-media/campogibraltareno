@@ -1,0 +1,13 @@
+{"commons":[
+ {"tag":"pestinos","q":"pestiños","n":8},
+ {"tag":"polvoron","q":"polvorón","n":8},
+ {"tag":"alfajor","q":"alfajores Medina Sidonia","n":6},
+ {"tag":"gibxmas","q":"Gibraltar Christmas","n":8},
+ {"tag":"casemates","q":"Casemates Square","n":8},
+ {"tag":"pudding","q":"Christmas pudding","n":5},
+ {"tag":"mince","q":"mince pies","n":5}
+],
+"openverse":[
+ {"tag":"ov_pestinos","q":"pestiños","n":8},
+ {"tag":"ov_gibxmas","q":"Gibraltar christmas lights","n":10}
+]}
