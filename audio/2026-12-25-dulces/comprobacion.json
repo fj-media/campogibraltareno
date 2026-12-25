@@ -1,0 +1,546 @@
+{
+ "parecido": 0.981,
+ "transcripcion": "Si eres de aquí, hoy hay una bandeja como ésta en tu mesa. Mantecados y polvorones, harina, manteca y azúcar, envueltos uno a uno. Los de Estepa, en Sevilla, tienen indicación geográfica protegida. Los pestiños, masa con aceite de oliva y vino blanco, frita y bañada en miel. Se comen en Navidad y también en Carnaval y en Semana Santa. El alfajor de Medina Sidonia, aquí en la provincia, lleva miel, almendra y especias. Es un dulce de tradición árabe, con fama desde el siglo XV. Y en cada casa, la misma discusión de siempre, mantecado o polvorón. Feliz Navidad y cuéntanos cuál nos falta en la tuya.",
+ "palabras": [
+  {
+   "p": "Si",
+   "ini": 0.0,
+   "fin": 0.48
+  },
+  {
+   "p": "eres",
+   "ini": 0.48,
+   "fin": 0.66
+  },
+  {
+   "p": "de",
+   "ini": 0.66,
+   "fin": 0.86
+  },
+  {
+   "p": "aquí,",
+   "ini": 0.86,
+   "fin": 1.08
+  },
+  {
+   "p": "hoy",
+   "ini": 1.58,
+   "fin": 1.76
+  },
+  {
+   "p": "hay",
+   "ini": 1.76,
+   "fin": 1.92
+  },
+  {
+   "p": "una",
+   "ini": 1.92,
+   "fin": 2.1
+  },
+  {
+   "p": "bandeja",
+   "ini": 2.1,
+   "fin": 2.54
+  },
+  {
+   "p": "como",
+   "ini": 2.54,
+   "fin": 2.8
+  },
+  {
+   "p": "ésta",
+   "ini": 2.8,
+   "fin": 3.1
+  },
+  {
+   "p": "en",
+   "ini": 3.1,
+   "fin": 3.26
+  },
+  {
+   "p": "tu",
+   "ini": 3.26,
+   "fin": 3.4
+  },
+  {
+   "p": "mesa.",
+   "ini": 3.4,
+   "fin": 3.64
+  },
+  {
+   "p": "Mantecados",
+   "ini": 5.16,
+   "fin": 5.8
+  },
+  {
+   "p": "y",
+   "ini": 5.8,
+   "fin": 5.98
+  },
+  {
+   "p": "polvorones,",
+   "ini": 5.98,
+   "fin": 6.54
+  },
+  {
+   "p": "harina,",
+   "ini": 7.06,
+   "fin": 7.56
+  },
+  {
+   "p": "manteca",
+   "ini": 7.92,
+   "fin": 8.42
+  },
+  {
+   "p": "y",
+   "ini": 8.42,
+   "fin": 8.82
+  },
+  {
+   "p": "azúcar,",
+   "ini": 8.82,
+   "fin": 9.2
+  },
+  {
+   "p": "envueltos",
+   "ini": 9.68,
+   "fin": 10.38
+  },
+  {
+   "p": "uno",
+   "ini": 10.38,
+   "fin": 10.56
+  },
+  {
+   "p": "a",
+   "ini": 10.56,
+   "fin": 10.7
+  },
+  {
+   "p": "uno.",
+   "ini": 10.7,
+   "fin": 10.9
+  },
+  {
+   "p": "Los",
+   "ini": 12.18,
+   "fin": 12.52
+  },
+  {
+   "p": "de",
+   "ini": 12.52,
+   "fin": 12.68
+  },
+  {
+   "p": "Estepa,",
+   "ini": 12.68,
+   "fin": 13.16
+  },
+  {
+   "p": "en",
+   "ini": 13.4,
+   "fin": 13.48
+  },
+  {
+   "p": "Sevilla,",
+   "ini": 13.48,
+   "fin": 13.88
+  },
+  {
+   "p": "tienen",
+   "ini": 14.32,
+   "fin": 14.52
+  },
+  {
+   "p": "indicación",
+   "ini": 14.52,
+   "fin": 15.16
+  },
+  {
+   "p": "geográfica",
+   "ini": 15.16,
+   "fin": 15.86
+  },
+  {
+   "p": "protegida.",
+   "ini": 15.86,
+   "fin": 16.36
+  },
+  {
+   "p": "Los",
+   "ini": 17.58,
+   "fin": 17.86
+  },
+  {
+   "p": "pestiños,",
+   "ini": 17.86,
+   "fin": 18.4
+  },
+  {
+   "p": "masa",
+   "ini": 18.9,
+   "fin": 19.24
+  },
+  {
+   "p": "con",
+   "ini": 19.24,
+   "fin": 19.5
+  },
+  {
+   "p": "aceite",
+   "ini": 19.5,
+   "fin": 19.72
+  },
+  {
+   "p": "de",
+   "ini": 19.72,
+   "fin": 19.98
+  },
+  {
+   "p": "oliva",
+   "ini": 19.98,
+   "fin": 20.24
+  },
+  {
+   "p": "y",
+   "ini": 20.24,
+   "fin": 20.38
+  },
+  {
+   "p": "vino",
+   "ini": 20.38,
+   "fin": 20.56
+  },
+  {
+   "p": "blanco,",
+   "ini": 20.56,
+   "fin": 20.92
+  },
+  {
+   "p": "frita",
+   "ini": 21.32,
+   "fin": 21.62
+  },
+  {
+   "p": "y",
+   "ini": 21.62,
+   "fin": 21.76
+  },
+  {
+   "p": "bañada",
+   "ini": 21.76,
+   "fin": 22.14
+  },
+  {
+   "p": "en",
+   "ini": 22.14,
+   "fin": 22.28
+  },
+  {
+   "p": "miel.",
+   "ini": 22.28,
+   "fin": 22.5
+  },
+  {
+   "p": "Se",
+   "ini": 23.58,
+   "fin": 24.02
+  },
+  {
+   "p": "comen",
+   "ini": 24.02,
+   "fin": 24.22
+  },
+  {
+   "p": "en",
+   "ini": 24.22,
+   "fin": 24.4
+  },
+  {
+   "p": "Navidad",
+   "ini": 24.4,
+   "fin": 24.82
+  },
+  {
+   "p": "y",
+   "ini": 24.82,
+   "fin": 25.28
+  },
+  {
+   "p": "también",
+   "ini": 25.28,
+   "fin": 25.6
+  },
+  {
+   "p": "en",
+   "ini": 25.6,
+   "fin": 25.8
+  },
+  {
+   "p": "Carnaval",
+   "ini": 25.8,
+   "fin": 26.24
+  },
+  {
+   "p": "y",
+   "ini": 26.24,
+   "fin": 26.62
+  },
+  {
+   "p": "en",
+   "ini": 26.62,
+   "fin": 26.74
+  },
+  {
+   "p": "Semana",
+   "ini": 26.74,
+   "fin": 27.0
+  },
+  {
+   "p": "Santa.",
+   "ini": 27.0,
+   "fin": 27.22
+  },
+  {
+   "p": "El",
+   "ini": 27.22,
+   "fin": 28.12
+  },
+  {
+   "p": "alfajor",
+   "ini": 28.12,
+   "fin": 29.26
+  },
+  {
+   "p": "de",
+   "ini": 29.26,
+   "fin": 29.38
+  },
+  {
+   "p": "Medina",
+   "ini": 29.38,
+   "fin": 29.68
+  },
+  {
+   "p": "Sidonia,",
+   "ini": 29.68,
+   "fin": 30.16
+  },
+  {
+   "p": "aquí",
+   "ini": 30.44,
+   "fin": 30.66
+  },
+  {
+   "p": "en",
+   "ini": 30.66,
+   "fin": 30.78
+  },
+  {
+   "p": "la",
+   "ini": 30.78,
+   "fin": 30.88
+  },
+  {
+   "p": "provincia,",
+   "ini": 30.88,
+   "fin": 31.38
+  },
+  {
+   "p": "lleva",
+   "ini": 31.8,
+   "fin": 31.94
+  },
+  {
+   "p": "miel,",
+   "ini": 31.94,
+   "fin": 32.3
+  },
+  {
+   "p": "almendra",
+   "ini": 32.68,
+   "fin": 33.12
+  },
+  {
+   "p": "y",
+   "ini": 33.12,
+   "fin": 33.28
+  },
+  {
+   "p": "especias.",
+   "ini": 33.28,
+   "fin": 33.8
+  },
+  {
+   "p": "Es",
+   "ini": 34.56,
+   "fin": 34.8
+  },
+  {
+   "p": "un",
+   "ini": 34.8,
+   "fin": 34.92
+  },
+  {
+   "p": "dulce",
+   "ini": 34.92,
+   "fin": 35.24
+  },
+  {
+   "p": "de",
+   "ini": 35.24,
+   "fin": 35.36
+  },
+  {
+   "p": "tradición",
+   "ini": 35.36,
+   "fin": 35.82
+  },
+  {
+   "p": "árabe,",
+   "ini": 35.82,
+   "fin": 36.22
+  },
+  {
+   "p": "con",
+   "ini": 36.52,
+   "fin": 36.7
+  },
+  {
+   "p": "fama",
+   "ini": 36.7,
+   "fin": 37.06
+  },
+  {
+   "p": "desde",
+   "ini": 37.06,
+   "fin": 37.2
+  },
+  {
+   "p": "el",
+   "ini": 37.2,
+   "fin": 37.44
+  },
+  {
+   "p": "siglo",
+   "ini": 37.44,
+   "fin": 37.66
+  },
+  {
+   "p": "XV.",
+   "ini": 37.66,
+   "fin": 37.98
+  },
+  {
+   "p": "Y",
+   "ini": 39.28,
+   "fin": 39.44
+  },
+  {
+   "p": "en",
+   "ini": 39.44,
+   "fin": 39.58
+  },
+  {
+   "p": "cada",
+   "ini": 39.58,
+   "fin": 39.76
+  },
+  {
+   "p": "casa,",
+   "ini": 39.76,
+   "fin": 40.1
+  },
+  {
+   "p": "la",
+   "ini": 40.46,
+   "fin": 40.6
+  },
+  {
+   "p": "misma",
+   "ini": 40.6,
+   "fin": 40.84
+  },
+  {
+   "p": "discusión",
+   "ini": 40.84,
+   "fin": 41.46
+  },
+  {
+   "p": "de",
+   "ini": 41.46,
+   "fin": 41.58
+  },
+  {
+   "p": "siempre,",
+   "ini": 41.58,
+   "fin": 41.86
+  },
+  {
+   "p": "mantecado",
+   "ini": 42.36,
+   "fin": 43.0
+  },
+  {
+   "p": "o",
+   "ini": 43.0,
+   "fin": 43.4
+  },
+  {
+   "p": "polvorón.",
+   "ini": 43.4,
+   "fin": 43.88
+  },
+  {
+   "p": "Feliz",
+   "ini": 45.08,
+   "fin": 45.46
+  },
+  {
+   "p": "Navidad",
+   "ini": 45.46,
+   "fin": 45.88
+  },
+  {
+   "p": "y",
+   "ini": 45.88,
+   "fin": 46.38
+  },
+  {
+   "p": "cuéntanos",
+   "ini": 46.38,
+   "fin": 46.82
+  },
+  {
+   "p": "cuál",
+   "ini": 46.82,
+   "fin": 47.1
+  },
+  {
+   "p": "nos",
+   "ini": 47.1,
+   "fin": 47.28
+  },
+  {
+   "p": "falta",
+   "ini": 47.28,
+   "fin": 47.56
+  },
+  {
+   "p": "en",
+   "ini": 47.56,
+   "fin": 47.74
+  },
+  {
+   "p": "la",
+   "ini": 47.74,
+   "fin": 47.82
+  },
+  {
+   "p": "tuya.",
+   "ini": 47.82,
+   "fin": 48.12
+  }
+ ]
+}
