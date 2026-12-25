@@ -1,0 +1,13 @@
+{"id": "2026-12-25-dulces", "audio": "audio/2026-12-25-dulces",
+ "musica": "medios/musica/On_My_Way.mp3", "musica_desde": "auto", "musica_vol": 0.7,
+ "escenas": [
+  {"tipo": "gancho", "foto": "medios/2026-12-25-dulces3/polvoron_pbf_1132658.jpg", "foco": 0.5, "desde_frase": 0, "cajas": ["HOY NO FALTAN", "EN LA MESA"]},
+  {"tipo": "lugar", "fotos": ["medios/2026-12-25-dulces3/polvoron_pbf_5653249.jpg", "medios/2026-12-25-dulces3/polvoron_pbf_1132658.jpg"], "focos": [0.5, 0.3], "desde_frase": 1, "titulo": "Mantecados y polvorones", "sub": "Harina, manteca y azúcar"},
+  {"tipo": "dato", "fotos": ["medios/2026-12-25-dulces/ov_polvoron_ov_6cfe9aa9.jpg", "medios/2026-12-25-dulces/ov_polvoron_ov_ceb62900.jpg"], "focos": [0.5, 0.5], "desde_frase": 2, "cifra": "IGP", "texto": "Mantecados de Estepa, en Sevilla"},
+  {"tipo": "texto", "video": "medios/2026-12-25-dulces/miel_pbv_32712.mp4", "foco": 0.4, "desde_frase": 3, "titulo": "Los pestiños", "sub": "fritos y bañados en miel"},
+  {"tipo": "texto", "video": "medios/2026-12-25-dulces/luces_pbv_247208.mp4", "foco": 0.5, "desde_frase": 4, "titulo": "Navidad, Carnaval y Semana Santa"},
+  {"tipo": "lugar", "video": "medios/2026-12-25-dulces/miel_pbv_262866.mp4", "foco": 0.5, "desde_frase": 5, "titulo": "Alfajor de Medina Sidonia", "sub": "Miel, almendra y especias"},
+  {"tipo": "dato", "video": "medios/2026-12-25-dulces/luces_pbv_137614.mp4", "foco": 0.3, "desde_frase": 6, "cifra": "SIGLO XV", "texto": "de tradición árabe"},
+  {"tipo": "texto", "fotos": ["medios/2026-12-25-dulces3/polvoron_pbf_5653249.jpg", "medios/2026-12-25-dulces3/polvoron_pbf_1132658.jpg"], "focos": [0.7, 0.6], "desde_frase": 7, "titulo": "¿Mantecado o polvorón?"},
+  {"tipo": "cierre", "fotos": ["medios/2026-12-25-dulces3/polvoron_pbf_1132658.jpg", "medios/2026-12-25-dulces3/polvoron_pbf_5653249.jpg"], "desde_frase": 8, "titulo": "FELIZ NAVIDAD", "sub": ["¿cuál no falta", "en tu casa?"], "pastilla": "CUÉNTANOS", "pastilla_frase": 8}
+ ]}

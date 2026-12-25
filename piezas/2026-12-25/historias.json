@@ -1,0 +1,6 @@
+{"id": "2026-12-25-historias", "fecha": "2026-12-25", "stories": [
+ {"tipo": "alerta", "nivel": "amarillo", "titulo": "Fenómenos costeros", "texto": "Hasta las 10:00 de hoy, en el Estrecho y el litoral gaditano. Cuidado en paseos marítimos, espigones y rompeolas, y si sales al mar, consulta antes el estado.", "fuente": "AEMET"},
+ {"tipo": "tiempo", "fondo": "medios/2026-12-14-baelo-hd/mar.jpg"},
+ {"tipo": "adelanto", "portada": "salida/2026-12-25-dulces/portada.jpg", "hora": "10:00", "foto": "medios/2026-12-25-dulces3/turron_pbf_4666362.jpg"},
+ {"tipo": "cta", "foto": "medios/2026-12-08-castellar-hd/castillo_pueblo.jpg", "texto": "Feliz Navidad. Cada día, un rincón, una historia o una tradición del Campo de Gibraltar"}
+]}

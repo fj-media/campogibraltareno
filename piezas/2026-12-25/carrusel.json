@@ -1,0 +1,11 @@
+{"id": "2026-12-25-gibraltar", "seccion": "TRADICIONES",
+ "portada": {"foto": "medios/2026-12-25-dulces3/gib_pbf_8881577.jpg", "foco": 0.6, "pastilla": "GIBRALTAR", "titulo": "Una Navidad con dos acentos", "sub": "Del pan dulce a los mince pies"},
+ "laminas": [
+  {"tipo": "foto", "foto": "medios/2026-12-25-gibraltar/ov_main_ov_e9633ca1.jpg", "foco": 0.5, "num": "1", "titulo": "Pan dulce y mince pies", "texto": "Así se titula un libro del Gibraltar Heritage Trust sobre la Navidad llanita, con recetas y recuerdos de estas fiestas."},
+  {"tipo": "foto", "foto": "medios/2026-12-25-dulces3/pudding_pbf_4641661.jpg", "foco": 0.5, "num": "2", "titulo": "Dulces de los dos lados", "texto": "En su presentación hubo polvorones, turrón y alfajores junto a mince pies y Christmas cake."},
+  {"tipo": "foto", "foto": "medios/2026-12-25-dulces3/pudding_pbf_581754.jpg", "foco": 0.5, "num": "3", "titulo": "Villancicos y carols", "texto": "Suenan zambombas y panderos, villancicos y canciones inglesas, y en Nochevieja no faltan las doce uvas."},
+  {"tipo": "dato", "cifra": "6 ENE", "titulo": "Luces hasta Reyes", "texto": "Cada noviembre, un espectáculo en Casemates Square enciende el alumbrado, que sigue hasta el 6 de enero.", "fondo": "verde"},
+  {"tipo": "dato", "cifra": "28", "titulo": "Boxing Day, el lunes", "texto": "El 26 de diciembre es festivo en Gibraltar. Este año cae en sábado y se pasa al lunes 28.", "fondo": "arena"},
+  {"tipo": "foto", "foto": "medios/2026-12-25-gibraltar/ov_main_ov_978c86ca.jpg", "foco": 0.5, "num": "4", "titulo": "Y también hay Reyes", "texto": "La Cabalgata de Reyes recorre Main Street cada 5 de enero, como a este lado de la Verja."}
+ ],
+ "cierre": {"titulo": "¿Pan dulce o mince pie?", "texto": "Guárdalo y compártelo con quien tenga familia al otro lado de la Verja"}}
