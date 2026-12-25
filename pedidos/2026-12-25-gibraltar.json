@@ -1,0 +1,11 @@
+{"commons":[
+ {"tag":"main","q":"Main Street Gibraltar Christmas","n":8},
+ {"tag":"casemates","q":"Casemates Square Gibraltar","n":8},
+ {"tag":"pudding","q":"Christmas pudding","n":6},
+ {"tag":"mince","q":"Mince pies","n":5},
+ {"tag":"cavalcade","q":"Gibraltar Three Kings Cavalcade","n":5}
+],
+"openverse":[
+ {"tag":"ov_gibxmas","q":"Gibraltar christmas","n":12},
+ {"tag":"ov_main","q":"Main Street Gibraltar","n":10}
+]}

@@ -1,0 +1,20 @@
+{"commons":[
+ {"tag":"pestinos","q":"Pestiños","n":8},
+ {"tag":"polvorones","q":"Polvorones mantecados","n":8},
+ {"tag":"alfajor","q":"Alfajor de Medina Sidonia","n":6}
+],
+"openverse":[
+ {"tag":"ov_pestinos","q":"pestiños","n":10},
+ {"tag":"ov_polvoron","q":"polvorones","n":10},
+ {"tag":"ov_alfajor","q":"alfajores Medina Sidonia","n":8}
+],
+"pixabay_videos":[
+ {"tag":"miel","q":"honey dripping","n":4,"seg":10},
+ {"tag":"mesa","q":"christmas table sweets","n":5,"seg":10},
+ {"tag":"almendra","q":"almonds","n":3,"seg":10},
+ {"tag":"luces","q":"christmas lights bokeh","n":4,"seg":10}
+],
+"pixabay_fotos":[
+ {"tag":"pfdulces","q":"christmas sweets spain","n":5},
+ {"tag":"pfmiel","q":"honey","n":3}
+]}
