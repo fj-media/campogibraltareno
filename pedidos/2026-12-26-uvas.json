@@ -1,0 +1,12 @@
+{"pixabay_fotos":[
+ {"tag":"uvas","q":"green grapes","n":8},
+ {"tag":"uvanoche","q":"grapes new year","n":6},
+ {"tag":"sol","q":"puerta del sol madrid","n":6},
+ {"tag":"reloj","q":"clock midnight","n":4},
+ {"tag":"brindis","q":"champagne new year","n":4},
+ {"tag":"vina","q":"vineyard grapes","n":4}
+],
+"openverse":[
+ {"tag":"ov_sol","q":"Real Casa de Correos reloj Puerta del Sol","n":8},
+ {"tag":"ov_embolsada","q":"uva embolsada Vinalopó","n":8}
+]}
