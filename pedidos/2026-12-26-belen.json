@@ -1,0 +1,88 @@
+{
+ "commons": [
+  {
+   "tag": "greccio",
+   "q": "Greccio santuario presepe",
+   "n": 8
+  },
+  {
+   "tag": "giotto",
+   "q": "Giotto Presepe di Greccio",
+   "n": 4
+  },
+  {
+   "tag": "napol",
+   "q": "presepe napoletano",
+   "n": 8
+  },
+  {
+   "tag": "losbarrios",
+   "q": "Los Barrios Cádiz",
+   "n": 12
+  },
+  {
+   "tag": "montera",
+   "q": "Montera del Torero",
+   "n": 5
+  }
+ ],
+ "openverse": [
+  {
+   "tag": "ov_greccio",
+   "q": "Greccio sanctuary",
+   "n": 8
+  },
+  {
+   "tag": "ov_belen",
+   "q": "belén napolitano",
+   "n": 8
+  },
+  {
+   "tag": "ov_losbarrios",
+   "q": "Los Barrios Cadiz",
+   "n": 12
+  },
+  {
+   "tag": "ov_sanisidro",
+   "q": "Los Barrios iglesia San Isidro",
+   "n": 6
+  }
+ ],
+ "pixabay_videos": [
+  {
+   "tag": "belen",
+   "q": "nativity scene",
+   "n": 5,
+   "seg": 10
+  },
+  {
+   "tag": "velas",
+   "q": "candles christmas",
+   "n": 4,
+   "seg": 10
+  },
+  {
+   "tag": "pesebre",
+   "q": "manger hay",
+   "n": 3,
+   "seg": 10
+  }
+ ],
+ "pixabay_fotos": [
+  {
+   "tag": "pfbelen",
+   "q": "nativity scene figures",
+   "n": 8
+  },
+  {
+   "tag": "pfburro",
+   "q": "donkey ox nativity",
+   "n": 4
+  },
+  {
+   "tag": "pfbarrios",
+   "q": "Los Barrios",
+   "n": 4
+  }
+ ]
+}
