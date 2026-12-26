@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-26-belen",
+ "audio": "audio/2026-12-26-belen",
+ "musica": "medios/musica2/Our_Story_Begins.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "desde_frase": 0,
+   "cajas": [
+    "UN BUEY Y UN ASNO",
+    "DE VERDAD"
+   ],
+   "fotos": [
+    "medios/2026-12-26-belen/pfbelen_pbf_4715446.jpg",
+    "medios/2026-12-26-belen/pfbelen_pbf_4715446.jpg"
+   ],
+   "focos": [
+    0.12,
+    0.85
+   ]
+  },
+  {
+   "tipo": "lugar",
+   "fotos": [
+    "medios/2026-12-26-belen/greccio_wc_65064877.jpg",
+    "medios/2026-12-26-belen/greccio_wc_65064882.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.45
+   ],
+   "desde_frase": 1,
+   "titulo": "Greccio, Italia",
+   "sub": "Nochebuena de 1223"
+  },
+  {
+   "tipo": "texto",
+   "fotos": [
+    "medios/2026-12-26-belen/greccio_wc_65064937.jpg",
+    "medios/2026-12-26-belen/greccio_wc_65064958.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "desde_frase": 2,
+   "titulo": "Una misa en una cueva",
+   "sub": "junto a un pesebre con heno"
+  },
+  {
+   "tipo": "texto",
+   "fotos": [
+    "medios/2026-12-26-belen/greccio_wc_65064876.jpg",
+    "medios/2026-12-26-belen/greccio_wc_65064891.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "desde_frase": 3,
+   "titulo": "Lo contaron sus biógrafos",
+   "sub": "Tomás de Celano y San Buenaventura"
+  },
+  {
+   "tipo": "dato",
+   "fotos": [
+    "medios/2026-12-26-belen/pfburro_pbf_1934818.jpg",
+    "medios/2026-12-26-belen/pfburro_pbf_596934.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "desde_frase": 4,
+   "cifra": "CARLOS III",
+   "texto": "belenes napolitanos en sus palacios"
+  },
+  {
+   "tipo": "texto",
+   "video": "medios/2026-12-26-belen/belen_pbv_143323.mp4",
+   "foco": 0.5,
+   "desde_frase": 5,
+   "titulo": "Siglo XIX",
+   "sub": "costumbre en las casas"
+  },
+  {
+   "tipo": "texto",
+   "fotos": [
+    "medios/2026-12-26-belen/pfbelen_pbf_4704998.jpg",
+    "medios/2026-12-26-belen/pfbelen_pbf_6851266.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "desde_frase": 6,
+   "titulo": "Y hoy, en el Campo",
+   "sub": "iglesias, hermandades y familias"
+  },
+  {
+   "tipo": "dato",
+   "video": "medios/2026-12-26-belen/velas_pbv_141825.mp4",
+   "foco": 0.5,
+   "desde_frase": 7,
+   "cifra": "+800 AÑOS",
+   "texto": "y la idea sigue viva"
+  },
+  {
+   "tipo": "cierre",
+   "fotos": [
+    "medios/2026-12-26-belen/pfbelen_pbf_1038362.jpg",
+    "medios/2026-12-26-belen/pfbelen_pbf_6917926.jpg"
+   ],
+   "desde_frase": 8,
+   "titulo": "¿BELÉN EN CASA?",
+   "sub": [
+    "cuéntanoslo",
+    "en comentarios"
+   ],
+   "pastilla": "CUÉNTANOS",
+   "pastilla_frase": 8
+  }
+ ]
+}
