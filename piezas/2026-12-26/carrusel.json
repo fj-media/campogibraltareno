@@ -1,0 +1,10 @@
+{"id": "2026-12-26-uvas", "seccion": "TRADICIONES",
+ "portada": {"foto": "medios/2026-12-26-uvas2/racimo_pbf_6616046.jpg", "foco": 0.5, "pastilla": "NOCHEVIEJA", "titulo": "¿Por qué comemos doce uvas?", "sub": "Una costumbre con más de cien años"},
+ "laminas": [
+  {"tipo": "foto", "foto": "medios/2026-12-26-uvas/brindis_pbf_6897648.jpg", "foco": 0.5, "num": "1", "titulo": "Uvas y champán", "texto": "A finales del siglo XIX, algunas familias pudientes de Madrid despedían el año con uvas y champán, a la francesa."},
+  {"tipo": "foto", "foto": "medios/2026-12-26-uvas/sol_pbf_328111.jpg", "foco": 0.5, "num": "2", "titulo": "Medio en broma", "texto": "Se cuenta que hubo madrileños que copiaron la costumbre en la Puerta del Sol, con guasa. En los años noventa de aquel siglo, la prensa ya hablaba de las «uvas de la suerte»."},
+  {"tipo": "dato", "cifra": "1909", "titulo": "Una cosecha enorme", "texto": "Ese año sobró uva en Alicante y sus agricultores ayudaron a extender la costumbre por toda España.", "fondo": "verde"},
+  {"tipo": "foto", "foto": "medios/2026-12-26-uvas2/correos_wc_4784973.jpg", "foco": 0.5, "num": "3", "titulo": "Doce campanadas", "texto": "Una uva por cada campanada del reloj de la Real Casa de Correos, en la Puerta del Sol."},
+  {"tipo": "dato", "cifra": "EN BOLSA", "titulo": "La uva que llega a tiempo", "texto": "En el Vinalopó, en Alicante, cubren los racimos con bolsas de papel: los protegen y retrasan la maduración. Esa uva embolsada tiene Denominación de Origen.", "fondo": "arena"}
+ ],
+ "cierre": {"titulo": "¿Con piel o pelada?", "texto": "Guárdalo y compártelo con quien siempre se atraganta en la tercera"}}
