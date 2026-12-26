@@ -1,0 +1,561 @@
+{
+ "parecido": 0.938,
+ "transcripcion": "El primer belén de la historia tenía un huey y un asno de verdad. Fue en la noche buena de 1 .223, en Grecio, un pueblo de Italia. San Francisco de Asis celebró la misa en una cueva junto a un pesebre coneno. Lo contaron sus biógrafos Tomás de Celano y San Buenaventura. Siglos después, Carlos III, que había sido rey de nápoles, llevó belénes napolitanos a sus palacios. Y en el siglo XIX, el belén ya era costumbre en las casas. Hoy lo montan iglesias, hermandades y muchas familias del campo. 800 años después, la idea de aquella cueva sigue viva. Cuéntanos si en tu casa se pone el belén.",
+ "palabras": [
+  {
+   "p": "El",
+   "ini": 0.0,
+   "fin": 0.4
+  },
+  {
+   "p": "primer",
+   "ini": 0.4,
+   "fin": 0.74
+  },
+  {
+   "p": "belén",
+   "ini": 0.74,
+   "fin": 1.1
+  },
+  {
+   "p": "de",
+   "ini": 1.1,
+   "fin": 1.26
+  },
+  {
+   "p": "la",
+   "ini": 1.26,
+   "fin": 1.38
+  },
+  {
+   "p": "historia",
+   "ini": 1.38,
+   "fin": 1.8
+  },
+  {
+   "p": "tenía",
+   "ini": 1.8,
+   "fin": 2.48
+  },
+  {
+   "p": "un",
+   "ini": 2.48,
+   "fin": 2.74
+  },
+  {
+   "p": "huey",
+   "ini": 2.74,
+   "fin": 3.14
+  },
+  {
+   "p": "y",
+   "ini": 3.14,
+   "fin": 3.48
+  },
+  {
+   "p": "un",
+   "ini": 3.48,
+   "fin": 3.64
+  },
+  {
+   "p": "asno",
+   "ini": 3.64,
+   "fin": 4.02
+  },
+  {
+   "p": "de",
+   "ini": 4.02,
+   "fin": 4.14
+  },
+  {
+   "p": "verdad.",
+   "ini": 4.14,
+   "fin": 4.48
+  },
+  {
+   "p": "Fue",
+   "ini": 5.26,
+   "fin": 5.94
+  },
+  {
+   "p": "en",
+   "ini": 5.94,
+   "fin": 6.1
+  },
+  {
+   "p": "la",
+   "ini": 6.1,
+   "fin": 6.22
+  },
+  {
+   "p": "noche",
+   "ini": 6.22,
+   "fin": 6.42
+  },
+  {
+   "p": "buena",
+   "ini": 6.42,
+   "fin": 6.76
+  },
+  {
+   "p": "de",
+   "ini": 6.76,
+   "fin": 7.0
+  },
+  {
+   "p": "1",
+   "ini": 7.0,
+   "fin": 7.06
+  },
+  {
+   "p": ".223,",
+   "ini": 7.06,
+   "fin": 8.48
+  },
+  {
+   "p": "en",
+   "ini": 8.96,
+   "fin": 9.2
+  },
+  {
+   "p": "Grecio,",
+   "ini": 9.2,
+   "fin": 9.6
+  },
+  {
+   "p": "un",
+   "ini": 10.14,
+   "fin": 10.3
+  },
+  {
+   "p": "pueblo",
+   "ini": 10.3,
+   "fin": 10.52
+  },
+  {
+   "p": "de",
+   "ini": 10.52,
+   "fin": 10.76
+  },
+  {
+   "p": "Italia.",
+   "ini": 10.76,
+   "fin": 11.12
+  },
+  {
+   "p": "San",
+   "ini": 12.44,
+   "fin": 12.72
+  },
+  {
+   "p": "Francisco",
+   "ini": 12.72,
+   "fin": 13.22
+  },
+  {
+   "p": "de",
+   "ini": 13.22,
+   "fin": 13.5
+  },
+  {
+   "p": "Asis",
+   "ini": 13.5,
+   "fin": 13.84
+  },
+  {
+   "p": "celebró",
+   "ini": 13.84,
+   "fin": 14.56
+  },
+  {
+   "p": "la",
+   "ini": 14.56,
+   "fin": 14.68
+  },
+  {
+   "p": "misa",
+   "ini": 14.68,
+   "fin": 15.0
+  },
+  {
+   "p": "en",
+   "ini": 15.0,
+   "fin": 15.1
+  },
+  {
+   "p": "una",
+   "ini": 15.1,
+   "fin": 15.26
+  },
+  {
+   "p": "cueva",
+   "ini": 15.26,
+   "fin": 15.66
+  },
+  {
+   "p": "junto",
+   "ini": 15.66,
+   "fin": 16.18
+  },
+  {
+   "p": "a",
+   "ini": 16.18,
+   "fin": 16.46
+  },
+  {
+   "p": "un",
+   "ini": 16.46,
+   "fin": 16.58
+  },
+  {
+   "p": "pesebre",
+   "ini": 16.58,
+   "fin": 17.04
+  },
+  {
+   "p": "coneno.",
+   "ini": 17.04,
+   "fin": 17.48
+  },
+  {
+   "p": "Lo",
+   "ini": 18.56,
+   "fin": 18.9
+  },
+  {
+   "p": "contaron",
+   "ini": 18.9,
+   "fin": 19.34
+  },
+  {
+   "p": "sus",
+   "ini": 19.34,
+   "fin": 19.58
+  },
+  {
+   "p": "biógrafos",
+   "ini": 19.58,
+   "fin": 20.28
+  },
+  {
+   "p": "Tomás",
+   "ini": 20.28,
+   "fin": 20.88
+  },
+  {
+   "p": "de",
+   "ini": 20.88,
+   "fin": 21.0
+  },
+  {
+   "p": "Celano",
+   "ini": 21.0,
+   "fin": 21.36
+  },
+  {
+   "p": "y",
+   "ini": 21.36,
+   "fin": 21.82
+  },
+  {
+   "p": "San",
+   "ini": 21.82,
+   "fin": 22.0
+  },
+  {
+   "p": "Buenaventura.",
+   "ini": 22.0,
+   "fin": 22.68
+  },
+  {
+   "p": "Siglos",
+   "ini": 23.84,
+   "fin": 24.48
+  },
+  {
+   "p": "después,",
+   "ini": 24.48,
+   "fin": 24.86
+  },
+  {
+   "p": "Carlos",
+   "ini": 25.32,
+   "fin": 25.54
+  },
+  {
+   "p": "III,",
+   "ini": 25.54,
+   "fin": 25.86
+  },
+  {
+   "p": "que",
+   "ini": 26.4,
+   "fin": 26.44
+  },
+  {
+   "p": "había",
+   "ini": 26.44,
+   "fin": 26.66
+  },
+  {
+   "p": "sido",
+   "ini": 26.66,
+   "fin": 26.94
+  },
+  {
+   "p": "rey",
+   "ini": 26.94,
+   "fin": 27.22
+  },
+  {
+   "p": "de",
+   "ini": 27.22,
+   "fin": 27.32
+  },
+  {
+   "p": "nápoles,",
+   "ini": 27.32,
+   "fin": 27.8
+  },
+  {
+   "p": "llevó",
+   "ini": 28.18,
+   "fin": 28.44
+  },
+  {
+   "p": "belénes",
+   "ini": 28.44,
+   "fin": 28.88
+  },
+  {
+   "p": "napolitanos",
+   "ini": 28.88,
+   "fin": 29.5
+  },
+  {
+   "p": "a",
+   "ini": 29.5,
+   "fin": 29.7
+  },
+  {
+   "p": "sus",
+   "ini": 29.7,
+   "fin": 29.86
+  },
+  {
+   "p": "palacios.",
+   "ini": 29.86,
+   "fin": 30.36
+  },
+  {
+   "p": "Y",
+   "ini": 31.34,
+   "fin": 31.82
+  },
+  {
+   "p": "en",
+   "ini": 31.82,
+   "fin": 31.96
+  },
+  {
+   "p": "el",
+   "ini": 31.96,
+   "fin": 32.08
+  },
+  {
+   "p": "siglo",
+   "ini": 32.08,
+   "fin": 32.34
+  },
+  {
+   "p": "XIX,",
+   "ini": 32.34,
+   "fin": 32.88
+  },
+  {
+   "p": "el",
+   "ini": 33.4,
+   "fin": 33.46
+  },
+  {
+   "p": "belén",
+   "ini": 33.46,
+   "fin": 33.76
+  },
+  {
+   "p": "ya",
+   "ini": 33.76,
+   "fin": 34.0
+  },
+  {
+   "p": "era",
+   "ini": 34.0,
+   "fin": 34.16
+  },
+  {
+   "p": "costumbre",
+   "ini": 34.16,
+   "fin": 34.7
+  },
+  {
+   "p": "en",
+   "ini": 34.7,
+   "fin": 34.82
+  },
+  {
+   "p": "las",
+   "ini": 34.82,
+   "fin": 34.96
+  },
+  {
+   "p": "casas.",
+   "ini": 34.96,
+   "fin": 35.42
+  },
+  {
+   "p": "Hoy",
+   "ini": 36.74,
+   "fin": 36.96
+  },
+  {
+   "p": "lo",
+   "ini": 36.96,
+   "fin": 37.36
+  },
+  {
+   "p": "montan",
+   "ini": 37.36,
+   "fin": 37.72
+  },
+  {
+   "p": "iglesias,",
+   "ini": 37.72,
+   "fin": 38.26
+  },
+  {
+   "p": "hermandades",
+   "ini": 38.54,
+   "fin": 39.1
+  },
+  {
+   "p": "y",
+   "ini": 39.1,
+   "fin": 39.58
+  },
+  {
+   "p": "muchas",
+   "ini": 39.58,
+   "fin": 39.86
+  },
+  {
+   "p": "familias",
+   "ini": 39.86,
+   "fin": 40.42
+  },
+  {
+   "p": "del",
+   "ini": 40.42,
+   "fin": 40.54
+  },
+  {
+   "p": "campo.",
+   "ini": 40.54,
+   "fin": 40.82
+  },
+  {
+   "p": "800",
+   "ini": 42.12,
+   "fin": 42.48
+  },
+  {
+   "p": "años",
+   "ini": 42.48,
+   "fin": 43.08
+  },
+  {
+   "p": "después,",
+   "ini": 43.08,
+   "fin": 43.46
+  },
+  {
+   "p": "la",
+   "ini": 44.0,
+   "fin": 44.1
+  },
+  {
+   "p": "idea",
+   "ini": 44.1,
+   "fin": 44.38
+  },
+  {
+   "p": "de",
+   "ini": 44.38,
+   "fin": 44.54
+  },
+  {
+   "p": "aquella",
+   "ini": 44.54,
+   "fin": 44.86
+  },
+  {
+   "p": "cueva",
+   "ini": 44.86,
+   "fin": 45.2
+  },
+  {
+   "p": "sigue",
+   "ini": 45.2,
+   "fin": 45.88
+  },
+  {
+   "p": "viva.",
+   "ini": 45.88,
+   "fin": 46.26
+  },
+  {
+   "p": "Cuéntanos",
+   "ini": 47.44,
+   "fin": 47.98
+  },
+  {
+   "p": "si",
+   "ini": 47.98,
+   "fin": 48.48
+  },
+  {
+   "p": "en",
+   "ini": 48.48,
+   "fin": 48.64
+  },
+  {
+   "p": "tu",
+   "ini": 48.64,
+   "fin": 48.74
+  },
+  {
+   "p": "casa",
+   "ini": 48.74,
+   "fin": 49.0
+  },
+  {
+   "p": "se",
+   "ini": 49.0,
+   "fin": 49.26
+  },
+  {
+   "p": "pone",
+   "ini": 49.26,
+   "fin": 49.5
+  },
+  {
+   "p": "el",
+   "ini": 49.5,
+   "fin": 49.7
+  },
+  {
+   "p": "belén.",
+   "ini": 49.7,
+   "fin": 49.98
+  }
+ ]
+}
