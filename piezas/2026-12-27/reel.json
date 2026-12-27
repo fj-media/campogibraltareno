@@ -1,0 +1,13 @@
+{"id": "2026-12-27-faro", "audio": "audio/2026-12-27-faro",
+ "pausas": [0.45, 0.4, 0.4, 0.5, 0.35, 0.45, 0.5, 0.9],
+ "musica": "medios/musica/Cheery_Monday.mp3", "musica_desde": "auto", "musica_vol": 0.7,
+ "escenas": [
+  {"tipo": "gancho", "desde_frase": 0, "fotos": ["medios/2026-12-27-faro/rc1.jpg", "medios/2026-12-27-faro/rc1.jpg"], "focos": [0.5, 0.5], "cajas": ["¿DÓNDE", "ESTÁ ESTO?"], "pastilla": "SOLO LOS DEL CAMPO LO ACIERTAN", "pastilla_frase": 0},
+  {"tipo": "dato", "desde_frase": 1, "foto": "medios/2026-12-27-faro/rc2.jpg", "foco": 0.5, "cifra": "PISTA 1", "texto": "Junto al mar desde 1841"},
+  {"tipo": "dato", "desde_frase": 2, "foto": "medios/2026-12-27-faro/europa_wc_4261048.jpg", "foco": 0.5, "cifra": "PISTA 2", "texto": "Desde aquí se ve África"},
+  {"tipo": "dato", "desde_frase": 3, "foto": "medios/2026-12-27-faro/rc3.jpg", "foco": 0.5, "cifra": "PISTA 3", "texto": "Su luz llega a más de 30 kilómetros"},
+  {"tipo": "dato", "desde_frase": 4, "foto": "medios/2026-12-27-faro/rc3b.jpg", "foco": 0.5, "cifra": "3 · 2 · 1", "texto": "¿Ya lo tienes?"},
+  {"tipo": "lugar", "desde_frase": 5, "fotos": ["medios/2026-12-27-faro/europa_wc_3680135.jpg", "medios/2026-12-27-faro/europa_wc_24201003.jpg"], "focos": [0.55, 0.5], "titulo": "Faro de Punta de Europa", "sub": "Gibraltar · encendido en 1841"},
+  {"tipo": "texto", "desde_frase": 6, "fotos": ["medios/2026-12-27-faro/europa_wc_201981327.jpg", "medios/2026-12-27-faro/europa_wc_135869808.jpg"], "focos": [0.5, 0.45], "titulo": "El único faro de Trinity House", "sub": "fuera de las islas británicas"},
+  {"tipo": "cierre", "desde_frase": 7, "fotos": ["medios/2026-12-27-faro/europa_wc_3680135.jpg", "medios/2026-12-27-faro/europa_wc_144426151.jpg", "medios/2026-12-27-faro/europa_wc_201981327.jpg", "medios/2026-12-27-faro/europa_wc_24201003.jpg"], "titulo": "¿LO HAS ACERTADO?", "sub": ["Dínoslo", "en comentarios"], "pastilla": "SÍGUENOS", "pastilla_frase": 7}
+ ]}

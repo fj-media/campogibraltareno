@@ -1,0 +1,11 @@
+{"id": "2026-12-27-pascua", "seccion": "TRADICIONES",
+ "portada": {"foto": "medios/2026-12-27-faro/pfpascua_pbf_5799112.jpg", "foco": 0.5, "pastilla": "FLOR DE PASCUA", "titulo": "Lo rojo no son pétalos", "sub": "Lo que no sabías de la planta de la Navidad"},
+ "laminas": [
+  {"tipo": "foto", "foto": "medios/2026-12-27-faro/pfpascua_pbf_8504392.jpg", "foco": 0.5, "num": "1", "titulo": "Son hojas", "texto": "Esas «hojas rojas» que parecen pétalos se llaman brácteas: son hojas transformadas que atraen a los insectos."},
+  {"tipo": "foto", "foto": "medios/2026-12-27-faro/pfpascua_pbf_4647951.jpg", "foco": 0.5, "num": "2", "titulo": "La flor de verdad", "texto": "Las flores son los botoncitos pequeños y amarillos del centro. Casi nadie se fija en ellas."},
+  {"tipo": "foto", "foto": "medios/2026-12-27-faro/pfpascua_pbf_7479342.jpg", "foco": 0.5, "num": "3", "titulo": "Viene de México", "texto": "Allí crece silvestre como un arbusto de varios metros. En náhuatl se llama cuetlaxóchitl y en México la conocen como nochebuena."},
+  {"tipo": "dato", "cifra": "14 HORAS", "titulo": "de oscuridad al día", "texto": "Es lo que necesita, como mínimo, para que sus brácteas cojan todo el color. Por eso se pone roja cuando las noches son largas.", "fondo": "verde"},
+  {"tipo": "foto", "foto": "medios/2026-12-27-faro/pfpascua_pbf_3872813.jpg", "foco": 0.5, "num": "4", "titulo": "Un nombre de embajador", "texto": "En inglés se llama poinsettia por Joel Poinsett, el primer embajador de Estados Unidos en México, que la dio a conocer en su país."},
+  {"tipo": "dato", "cifra": "MUCHA LUZ", "titulo": "Para que te dure", "texto": "Ponla en un sitio luminoso y no mojes las hojas de color, que se manchan. En sitios secos y oscuros pierde las hojas.", "fondo": "arena"}
+ ],
+ "cierre": {"titulo": "¿Tienes una en casa?", "texto": "Guárdalo y compártelo con quien la cuida cada Navidad"}}
