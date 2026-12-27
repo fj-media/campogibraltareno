@@ -1,0 +1,346 @@
+{
+ "parecido": 1.0,
+ "transcripcion": "Sólo los del campo aciertan dónde está esto. Primera pista, está junto al mar y lleva ahí desde 1841. Segunda pista, desde aquí se ve África. Tercera pista, su luz llega a más de 30 kilómetros. Tres, dos, uno. Es el faro de punta de Europa en Gibraltar. Lo gestiona Trinity House y es su único faro fuera de las islas británicas. ¿Lo has acertado? Dínoslo en comentarios.",
+ "palabras": [
+  {
+   "p": "Sólo",
+   "ini": 0.0,
+   "fin": 0.64
+  },
+  {
+   "p": "los",
+   "ini": 0.64,
+   "fin": 0.84
+  },
+  {
+   "p": "del",
+   "ini": 0.84,
+   "fin": 1.0
+  },
+  {
+   "p": "campo",
+   "ini": 1.0,
+   "fin": 1.36
+  },
+  {
+   "p": "aciertan",
+   "ini": 1.36,
+   "fin": 2.08
+  },
+  {
+   "p": "dónde",
+   "ini": 2.08,
+   "fin": 2.24
+  },
+  {
+   "p": "está",
+   "ini": 2.24,
+   "fin": 2.54
+  },
+  {
+   "p": "esto.",
+   "ini": 2.54,
+   "fin": 2.88
+  },
+  {
+   "p": "Primera",
+   "ini": 3.64,
+   "fin": 4.12
+  },
+  {
+   "p": "pista,",
+   "ini": 4.12,
+   "fin": 4.4
+  },
+  {
+   "p": "está",
+   "ini": 4.92,
+   "fin": 5.26
+  },
+  {
+   "p": "junto",
+   "ini": 5.26,
+   "fin": 5.52
+  },
+  {
+   "p": "al",
+   "ini": 5.52,
+   "fin": 5.72
+  },
+  {
+   "p": "mar",
+   "ini": 5.72,
+   "fin": 5.92
+  },
+  {
+   "p": "y",
+   "ini": 5.92,
+   "fin": 6.5
+  },
+  {
+   "p": "lleva",
+   "ini": 6.5,
+   "fin": 6.76
+  },
+  {
+   "p": "ahí",
+   "ini": 6.76,
+   "fin": 6.98
+  },
+  {
+   "p": "desde",
+   "ini": 6.98,
+   "fin": 7.22
+  },
+  {
+   "p": "1841.",
+   "ini": 7.22,
+   "fin": 8.62
+  },
+  {
+   "p": "Segunda",
+   "ini": 9.72,
+   "fin": 10.3
+  },
+  {
+   "p": "pista,",
+   "ini": 10.3,
+   "fin": 10.58
+  },
+  {
+   "p": "desde",
+   "ini": 11.16,
+   "fin": 11.38
+  },
+  {
+   "p": "aquí",
+   "ini": 11.38,
+   "fin": 11.72
+  },
+  {
+   "p": "se",
+   "ini": 11.72,
+   "fin": 12.08
+  },
+  {
+   "p": "ve",
+   "ini": 12.08,
+   "fin": 12.2
+  },
+  {
+   "p": "África.",
+   "ini": 12.2,
+   "fin": 12.58
+  },
+  {
+   "p": "Tercera",
+   "ini": 13.58,
+   "fin": 13.96
+  },
+  {
+   "p": "pista,",
+   "ini": 13.96,
+   "fin": 14.28
+  },
+  {
+   "p": "su",
+   "ini": 14.92,
+   "fin": 15.12
+  },
+  {
+   "p": "luz",
+   "ini": 15.12,
+   "fin": 15.3
+  },
+  {
+   "p": "llega",
+   "ini": 15.3,
+   "fin": 15.6
+  },
+  {
+   "p": "a",
+   "ini": 15.6,
+   "fin": 15.82
+  },
+  {
+   "p": "más",
+   "ini": 15.82,
+   "fin": 16.04
+  },
+  {
+   "p": "de",
+   "ini": 16.04,
+   "fin": 16.24
+  },
+  {
+   "p": "30",
+   "ini": 16.24,
+   "fin": 16.6
+  },
+  {
+   "p": "kilómetros.",
+   "ini": 16.6,
+   "fin": 17.24
+  },
+  {
+   "p": "Tres,",
+   "ini": 18.24,
+   "fin": 18.7
+  },
+  {
+   "p": "dos,",
+   "ini": 18.98,
+   "fin": 19.38
+  },
+  {
+   "p": "uno.",
+   "ini": 19.92,
+   "fin": 20.26
+  },
+  {
+   "p": "Es",
+   "ini": 21.14,
+   "fin": 21.48
+  },
+  {
+   "p": "el",
+   "ini": 21.48,
+   "fin": 21.66
+  },
+  {
+   "p": "faro",
+   "ini": 21.66,
+   "fin": 22.02
+  },
+  {
+   "p": "de",
+   "ini": 22.02,
+   "fin": 22.14
+  },
+  {
+   "p": "punta",
+   "ini": 22.14,
+   "fin": 22.58
+  },
+  {
+   "p": "de",
+   "ini": 22.58,
+   "fin": 22.7
+  },
+  {
+   "p": "Europa",
+   "ini": 22.7,
+   "fin": 23.02
+  },
+  {
+   "p": "en",
+   "ini": 23.02,
+   "fin": 23.42
+  },
+  {
+   "p": "Gibraltar.",
+   "ini": 23.42,
+   "fin": 24.0
+  },
+  {
+   "p": "Lo",
+   "ini": 24.7,
+   "fin": 25.14
+  },
+  {
+   "p": "gestiona",
+   "ini": 25.14,
+   "fin": 25.64
+  },
+  {
+   "p": "Trinity",
+   "ini": 25.64,
+   "fin": 26.0
+  },
+  {
+   "p": "House",
+   "ini": 26.0,
+   "fin": 26.42
+  },
+  {
+   "p": "y",
+   "ini": 26.42,
+   "fin": 27.08
+  },
+  {
+   "p": "es",
+   "ini": 27.08,
+   "fin": 27.28
+  },
+  {
+   "p": "su",
+   "ini": 27.28,
+   "fin": 27.4
+  },
+  {
+   "p": "único",
+   "ini": 27.4,
+   "fin": 27.66
+  },
+  {
+   "p": "faro",
+   "ini": 27.66,
+   "fin": 28.1
+  },
+  {
+   "p": "fuera",
+   "ini": 28.1,
+   "fin": 28.34
+  },
+  {
+   "p": "de",
+   "ini": 28.34,
+   "fin": 28.56
+  },
+  {
+   "p": "las",
+   "ini": 28.56,
+   "fin": 28.68
+  },
+  {
+   "p": "islas",
+   "ini": 28.68,
+   "fin": 28.96
+  },
+  {
+   "p": "británicas.",
+   "ini": 28.96,
+   "fin": 29.56
+  },
+  {
+   "p": "¿Lo",
+   "ini": 30.46,
+   "fin": 30.66
+  },
+  {
+   "p": "has",
+   "ini": 30.66,
+   "fin": 30.82
+  },
+  {
+   "p": "acertado?",
+   "ini": 30.82,
+   "fin": 31.32
+  },
+  {
+   "p": "Dínoslo",
+   "ini": 31.72,
+   "fin": 32.18
+  },
+  {
+   "p": "en",
+   "ini": 32.18,
+   "fin": 32.28
+  },
+  {
+   "p": "comentarios.",
+   "ini": 32.28,
+   "fin": 32.68
+  }
+ ]
+}
