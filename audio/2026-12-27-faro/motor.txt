@@ -1,1 +1,0 @@
-respaldo edge-tts es-ES-AlvaroNeural (Gemini falló: el corte no cuadra con las frases: [0.76 0.81 1.11 0.98 3.59 4.65 4.21 0.98 0.83 0.91])
