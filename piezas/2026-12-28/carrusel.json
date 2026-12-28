@@ -1,0 +1,11 @@
+{"id": "2026-12-28-villancicos", "seccion": "TRADICIONES",
+ "portada": {"foto": "medios/2026-12-28-villancicos2/pfnotas_pbf_5117328.jpg", "foco": 0.5, "pastilla": "VILLANCICOS", "titulo": "No nacieron para la Navidad", "sub": "La historia de las canciones que cantamos estos días"},
+ "laminas": [
+  {"tipo": "foto", "foto": "medios/2026-12-28-villancicos2/pfpueblo_pbf_4773390.jpg", "foco": 0.5, "num": "1", "titulo": "Canciones de villanos", "texto": "La palabra viene de «villano»: el vecino de la villa, la gente corriente, no los nobles."},
+  {"tipo": "foto", "foto": "medios/2026-12-28-villancicos2/pfpueblo_pbf_7597988.jpg", "foco": 0.5, "num": "2", "titulo": "De amores y fiestas", "texto": "En la segunda mitad del siglo XV se cantaban en las fiestas del pueblo: amores, noticias del lugar y hasta burlas."},
+  {"tipo": "foto", "foto": "medios/2026-12-28-villancicos2/pfcoro_pbf_10130620.jpg", "foco": 0.5, "num": "3", "titulo": "Estribillo y coplas", "texto": "Un estribillo que vuelve una y otra vez, y coplas entre medias. Por eso se pegan tanto."},
+  {"tipo": "foto", "foto": "medios/2026-12-28-villancicos-hd/encina_reina.jpg", "foco": 0.5, "num": "4", "titulo": "Juan del Encina", "texto": "Músico, poeta y dramaturgo, fue uno de los grandes autores de villancicos. Publicó su Cancionero en 1496."},
+  {"tipo": "foto", "foto": "medios/2026-12-28-villancicos-hd/encina_reyes.jpg", "foco": 0.5, "num": "5", "titulo": "Llegan a la iglesia", "texto": "En la segunda mitad del siglo XVI se ponen de moda los villancicos religiosos, para Navidad, Reyes y otras fiestas."},
+  {"tipo": "dato", "cifra": "+500 AÑOS", "titulo": "cantándolos", "texto": "De las fiestas de los villanos a la mesa de Nochebuena. Hoy un villancico es, sobre todo, una canción de Navidad.", "fondo": "verde"}
+ ],
+ "cierre": {"titulo": "¿Cuál no falta en tu casa?", "texto": "Guárdalo y cuéntanos tu villancico favorito"}}

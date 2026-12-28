@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-28-atlantropa",
+ "audio": "audio/2026-12-28-atlantropa",
+ "musica": "medios/musica2/River_of_Io.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "desde_frase": 0,
+   "video": "medios/2026-12-28-atlantropa/pvestrecho_pbv_198528.mp4",
+   "foco": 0.5,
+   "cajas": [
+    "QUISO CERRAR",
+    "EL ESTRECHO"
+   ]
+  },
+  {
+   "tipo": "lugar",
+   "desde_frase": 1,
+   "fotos": [
+    "medios/2026-12-28-atlantropa/atlantropa_wc_62813393.jpg",
+    "medios/2026-12-28-atlantropa/atlantropa_wc_62813390.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.75
+   ],
+   "titulo": "Herman Sörgel",
+   "sub": "arquitecto alemán"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 2,
+   "fotos": [
+    "medios/2026-12-28-atlantropa/atlantropa_wc_68594049.jpg",
+    "medios/2026-12-28-atlantropa/atlantropa_wc_68594049.jpg"
+   ],
+   "focos": [
+    0.3,
+    0.7
+   ],
+   "cifra": "ATLANTROPA",
+   "texto": "su plan, a finales de los años veinte"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 3,
+   "video": "medios/2026-12-28-atlantropa/pvmar_pbv_30702.mp4",
+   "foco": 0.5,
+   "titulo": "Un mar con sed",
+   "sub": "pierde más agua de la que le dan los ríos"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 4,
+   "fotos": [
+    "medios/2026-12-28-atlantropa/atlantropa_wc_62813394.jpg",
+    "medios/2026-12-28-atlantropa/atlantropa_wc_16029313.jpg"
+   ],
+   "focos": [
+    0.35,
+    0.5
+   ],
+   "cifra": "200 METROS",
+   "texto": "menos de nivel en el Mediterráneo"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 5,
+   "fotos": [
+    "medios/2026-12-28-atlantropa/atlantropa_wc_106323993.jpg",
+    "medios/2026-12-28-atlantropa/atlantropa_wc_106323993.jpg"
+   ],
+   "focos": [
+    0.2,
+    0.6
+   ],
+   "titulo": "Europa y África, unidas",
+   "sub": "y tierras nuevas donde hoy hay mar"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 6,
+   "fotos": [
+    "medios/2026-12-28-atlantropa/atlantropa_wc_62813390.jpg",
+    "medios/2026-12-28-atlantropa/atlantropa_wc_62813390.jpg"
+   ],
+   "focos": [
+    0.3,
+    0.7
+   ],
+   "titulo": "Una presa eléctrica",
+   "sub": "con una central hidroeléctrica gigante"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 7,
+   "fotos": [
+    "medios/2026-12-28-atlantropa/atlantropa_wc_11378418.jpg",
+    "medios/2026-12-28-atlantropa/atlantropa_wc_11378418.jpg"
+   ],
+   "focos": [
+    0.35,
+    0.75
+   ],
+   "cifra": "1952",
+   "texto": "la defendió hasta su muerte"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 8,
+   "video": "medios/2026-12-28-atlantropa/pvestrecho_pbv_119181.mp4",
+   "foco": 0.5,
+   "titulo": "El Estrecho sigue abierto",
+   "sub": "y el levante, soplando"
+  },
+  {
+   "tipo": "cierre",
+   "desde_frase": 9,
+   "fotos": [
+    "medios/2026-12-28-atlantropa/pfgib_pbf_3758479.jpg",
+    "medios/2026-12-28-atlantropa/pfgib_pbf_7137959.jpg"
+   ],
+   "titulo": "HISTORIAS DEL CAMPO",
+   "sub": [
+    "síguenos",
+    "para no perderte ninguna"
+   ],
+   "pastilla": "SÍGUENOS",
+   "pastilla_frase": 9
+  }
+ ]
+}
