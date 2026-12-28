@@ -1,0 +1,5 @@
+{"commons":[{"tag":"atlantropa","q":"Atlantropa","n":10},{"tag":"estrecho","q":"Strait of Gibraltar from Tarifa","n":8}],
+ "openverse":[{"tag":"ov_estrecho","q":"Strait of Gibraltar","n":10},{"tag":"ov_atlantropa","q":"Atlantropa","n":6}],
+ "pixabay_videos":[{"tag":"pvestrecho","q":"Gibraltar strait","n":5,"seg":10},{"tag":"pvmar","q":"mediterranean sea waves","n":4,"seg":10},{"tag":"pvpresa","q":"dam water","n":4,"seg":10},{"tag":"pvelec","q":"power lines electricity","n":3,"seg":10}],
+ "pixabay_fotos":[{"tag":"pfgib","q":"Gibraltar rock","n":6},{"tag":"pfpresa","q":"dam concrete","n":6},{"tag":"pftarifa","q":"Tarifa beach Morocco","n":6}],
+ "freesound":[{"tag":"fsviento","q":"strong wind sea","n":2}]}
