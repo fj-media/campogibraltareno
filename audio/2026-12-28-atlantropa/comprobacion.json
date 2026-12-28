@@ -1,0 +1,506 @@
+{
+ "parecido": 0.99,
+ "transcripcion": "Un alemán quiso cerrar el estrecho de Gibraltar con una presa. Se llamaba German Sorgel y era arquitecto. A finales de los años 20 presentó su plan y lo llamó Atlantropa. El Mediterráneo pierde más agua al evaporarse de la que le llega de los ríos. Si se cerraba el paso al Atlántico su nivel bajaría hasta 200 metros. Saldrían tierras nuevas y Europa y África quedarían unidas. Además, la presa daría muchísima electricidad. Sorgel defendió su idea hasta su muerte en 1952. Por suerte el estrecho sigue abierto y el levante sigue soplando. Síguenos para más historias del campo.",
+ "palabras": [
+  {
+   "p": "Un",
+   "ini": 0.0,
+   "fin": 0.42
+  },
+  {
+   "p": "alemán",
+   "ini": 0.42,
+   "fin": 0.78
+  },
+  {
+   "p": "quiso",
+   "ini": 0.78,
+   "fin": 1.16
+  },
+  {
+   "p": "cerrar",
+   "ini": 1.16,
+   "fin": 1.52
+  },
+  {
+   "p": "el",
+   "ini": 1.52,
+   "fin": 1.68
+  },
+  {
+   "p": "estrecho",
+   "ini": 1.68,
+   "fin": 2.1
+  },
+  {
+   "p": "de",
+   "ini": 2.1,
+   "fin": 2.22
+  },
+  {
+   "p": "Gibraltar",
+   "ini": 2.22,
+   "fin": 2.76
+  },
+  {
+   "p": "con",
+   "ini": 2.76,
+   "fin": 3.02
+  },
+  {
+   "p": "una",
+   "ini": 3.02,
+   "fin": 3.22
+  },
+  {
+   "p": "presa.",
+   "ini": 3.22,
+   "fin": 3.66
+  },
+  {
+   "p": "Se",
+   "ini": 4.32,
+   "fin": 4.68
+  },
+  {
+   "p": "llamaba",
+   "ini": 4.68,
+   "fin": 5.06
+  },
+  {
+   "p": "German",
+   "ini": 5.06,
+   "fin": 5.46
+  },
+  {
+   "p": "Sorgel",
+   "ini": 5.46,
+   "fin": 6.12
+  },
+  {
+   "p": "y",
+   "ini": 6.12,
+   "fin": 6.56
+  },
+  {
+   "p": "era",
+   "ini": 6.56,
+   "fin": 6.8
+  },
+  {
+   "p": "arquitecto.",
+   "ini": 6.8,
+   "fin": 7.54
+  },
+  {
+   "p": "A",
+   "ini": 8.34,
+   "fin": 8.72
+  },
+  {
+   "p": "finales",
+   "ini": 8.72,
+   "fin": 9.1
+  },
+  {
+   "p": "de",
+   "ini": 9.1,
+   "fin": 9.2
+  },
+  {
+   "p": "los",
+   "ini": 9.2,
+   "fin": 9.3
+  },
+  {
+   "p": "años",
+   "ini": 9.3,
+   "fin": 9.52
+  },
+  {
+   "p": "20",
+   "ini": 9.52,
+   "fin": 9.82
+  },
+  {
+   "p": "presentó",
+   "ini": 9.82,
+   "fin": 10.52
+  },
+  {
+   "p": "su",
+   "ini": 10.52,
+   "fin": 10.66
+  },
+  {
+   "p": "plan",
+   "ini": 10.66,
+   "fin": 10.84
+  },
+  {
+   "p": "y",
+   "ini": 10.84,
+   "fin": 11.36
+  },
+  {
+   "p": "lo",
+   "ini": 11.36,
+   "fin": 11.48
+  },
+  {
+   "p": "llamó",
+   "ini": 11.48,
+   "fin": 11.8
+  },
+  {
+   "p": "Atlantropa.",
+   "ini": 11.8,
+   "fin": 12.92
+  },
+  {
+   "p": "El",
+   "ini": 14.06,
+   "fin": 14.74
+  },
+  {
+   "p": "Mediterráneo",
+   "ini": 14.74,
+   "fin": 15.32
+  },
+  {
+   "p": "pierde",
+   "ini": 15.32,
+   "fin": 15.78
+  },
+  {
+   "p": "más",
+   "ini": 15.78,
+   "fin": 15.96
+  },
+  {
+   "p": "agua",
+   "ini": 15.96,
+   "fin": 16.3
+  },
+  {
+   "p": "al",
+   "ini": 16.3,
+   "fin": 16.44
+  },
+  {
+   "p": "evaporarse",
+   "ini": 16.44,
+   "fin": 17.0
+  },
+  {
+   "p": "de",
+   "ini": 17.0,
+   "fin": 17.3
+  },
+  {
+   "p": "la",
+   "ini": 17.3,
+   "fin": 17.42
+  },
+  {
+   "p": "que",
+   "ini": 17.42,
+   "fin": 17.52
+  },
+  {
+   "p": "le",
+   "ini": 17.52,
+   "fin": 17.64
+  },
+  {
+   "p": "llega",
+   "ini": 17.64,
+   "fin": 17.88
+  },
+  {
+   "p": "de",
+   "ini": 17.88,
+   "fin": 18.04
+  },
+  {
+   "p": "los",
+   "ini": 18.04,
+   "fin": 18.16
+  },
+  {
+   "p": "ríos.",
+   "ini": 18.16,
+   "fin": 18.5
+  },
+  {
+   "p": "Si",
+   "ini": 19.38,
+   "fin": 19.76
+  },
+  {
+   "p": "se",
+   "ini": 19.76,
+   "fin": 19.88
+  },
+  {
+   "p": "cerraba",
+   "ini": 19.88,
+   "fin": 20.26
+  },
+  {
+   "p": "el",
+   "ini": 20.26,
+   "fin": 20.34
+  },
+  {
+   "p": "paso",
+   "ini": 20.34,
+   "fin": 20.56
+  },
+  {
+   "p": "al",
+   "ini": 20.56,
+   "fin": 20.76
+  },
+  {
+   "p": "Atlántico",
+   "ini": 20.76,
+   "fin": 21.28
+  },
+  {
+   "p": "su",
+   "ini": 21.28,
+   "fin": 21.68
+  },
+  {
+   "p": "nivel",
+   "ini": 21.68,
+   "fin": 21.94
+  },
+  {
+   "p": "bajaría",
+   "ini": 21.94,
+   "fin": 22.46
+  },
+  {
+   "p": "hasta",
+   "ini": 22.46,
+   "fin": 22.8
+  },
+  {
+   "p": "200",
+   "ini": 22.8,
+   "fin": 23.18
+  },
+  {
+   "p": "metros.",
+   "ini": 23.18,
+   "fin": 23.62
+  },
+  {
+   "p": "Saldrían",
+   "ini": 24.58,
+   "fin": 25.38
+  },
+  {
+   "p": "tierras",
+   "ini": 25.38,
+   "fin": 25.86
+  },
+  {
+   "p": "nuevas",
+   "ini": 25.86,
+   "fin": 26.12
+  },
+  {
+   "p": "y",
+   "ini": 26.12,
+   "fin": 26.74
+  },
+  {
+   "p": "Europa",
+   "ini": 26.74,
+   "fin": 27.06
+  },
+  {
+   "p": "y",
+   "ini": 27.06,
+   "fin": 27.32
+  },
+  {
+   "p": "África",
+   "ini": 27.32,
+   "fin": 27.62
+  },
+  {
+   "p": "quedarían",
+   "ini": 27.62,
+   "fin": 28.24
+  },
+  {
+   "p": "unidas.",
+   "ini": 28.24,
+   "fin": 28.62
+  },
+  {
+   "p": "Además,",
+   "ini": 29.62,
+   "fin": 30.16
+  },
+  {
+   "p": "la",
+   "ini": 30.6,
+   "fin": 30.72
+  },
+  {
+   "p": "presa",
+   "ini": 30.72,
+   "fin": 31.06
+  },
+  {
+   "p": "daría",
+   "ini": 31.06,
+   "fin": 31.4
+  },
+  {
+   "p": "muchísima",
+   "ini": 31.4,
+   "fin": 31.98
+  },
+  {
+   "p": "electricidad.",
+   "ini": 31.98,
+   "fin": 32.64
+  },
+  {
+   "p": "Sorgel",
+   "ini": 33.98,
+   "fin": 34.78
+  },
+  {
+   "p": "defendió",
+   "ini": 34.78,
+   "fin": 35.34
+  },
+  {
+   "p": "su",
+   "ini": 35.34,
+   "fin": 35.52
+  },
+  {
+   "p": "idea",
+   "ini": 35.52,
+   "fin": 35.76
+  },
+  {
+   "p": "hasta",
+   "ini": 35.76,
+   "fin": 36.06
+  },
+  {
+   "p": "su",
+   "ini": 36.06,
+   "fin": 36.26
+  },
+  {
+   "p": "muerte",
+   "ini": 36.26,
+   "fin": 36.52
+  },
+  {
+   "p": "en",
+   "ini": 36.52,
+   "fin": 36.76
+  },
+  {
+   "p": "1952.",
+   "ini": 36.76,
+   "fin": 38.2
+  },
+  {
+   "p": "Por",
+   "ini": 39.24,
+   "fin": 39.82
+  },
+  {
+   "p": "suerte",
+   "ini": 39.82,
+   "fin": 40.22
+  },
+  {
+   "p": "el",
+   "ini": 40.22,
+   "fin": 40.42
+  },
+  {
+   "p": "estrecho",
+   "ini": 40.42,
+   "fin": 40.92
+  },
+  {
+   "p": "sigue",
+   "ini": 40.92,
+   "fin": 41.16
+  },
+  {
+   "p": "abierto",
+   "ini": 41.16,
+   "fin": 41.6
+  },
+  {
+   "p": "y",
+   "ini": 41.6,
+   "fin": 42.08
+  },
+  {
+   "p": "el",
+   "ini": 42.08,
+   "fin": 42.22
+  },
+  {
+   "p": "levante",
+   "ini": 42.22,
+   "fin": 42.62
+  },
+  {
+   "p": "sigue",
+   "ini": 42.62,
+   "fin": 42.98
+  },
+  {
+   "p": "soplando.",
+   "ini": 42.98,
+   "fin": 43.48
+  },
+  {
+   "p": "Síguenos",
+   "ini": 44.88,
+   "fin": 45.68
+  },
+  {
+   "p": "para",
+   "ini": 45.68,
+   "fin": 45.96
+  },
+  {
+   "p": "más",
+   "ini": 45.96,
+   "fin": 46.16
+  },
+  {
+   "p": "historias",
+   "ini": 46.16,
+   "fin": 46.64
+  },
+  {
+   "p": "del",
+   "ini": 46.64,
+   "fin": 46.82
+  },
+  {
+   "p": "campo.",
+   "ini": 46.82,
+   "fin": 47.08
+  }
+ ]
+}
