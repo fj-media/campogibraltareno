@@ -1,0 +1,566 @@
+{
+ "parecido": 0.982,
+ "transcripcion": "Esta trampa pesca atunes sin cebo y lleva unos 3000 años en estas costas. Se llama Almadraba y todavía se cala en la costa de Cádiz, también en tarifa. Es un laberinto de redes anclado al fondo del mar, cerca de la orilla. En primavera, el atún rojo cruza del Atlántico al Mediterráneo para desobar. Se topa con la red, intenta rodearla y va entrando de cámara en cámara. Hasta la última, que se llama el copo. Entonces llega la levanta, cuando los marineros hizan la red. Esta pesca la trajeron los fenicios y en baelo cláudia los romanos ya salaban pescado. Guárdalo para la próxima vez que pases por el estrecho.",
+ "palabras": [
+  {
+   "p": "Esta",
+   "ini": 0.0,
+   "fin": 0.8
+  },
+  {
+   "p": "trampa",
+   "ini": 0.8,
+   "fin": 1.14
+  },
+  {
+   "p": "pesca",
+   "ini": 1.14,
+   "fin": 1.64
+  },
+  {
+   "p": "atunes",
+   "ini": 1.64,
+   "fin": 2.02
+  },
+  {
+   "p": "sin",
+   "ini": 2.02,
+   "fin": 2.38
+  },
+  {
+   "p": "cebo",
+   "ini": 2.38,
+   "fin": 2.72
+  },
+  {
+   "p": "y",
+   "ini": 2.72,
+   "fin": 3.24
+  },
+  {
+   "p": "lleva",
+   "ini": 3.24,
+   "fin": 3.46
+  },
+  {
+   "p": "unos",
+   "ini": 3.46,
+   "fin": 3.7
+  },
+  {
+   "p": "3000",
+   "ini": 3.7,
+   "fin": 4.12
+  },
+  {
+   "p": "años",
+   "ini": 4.12,
+   "fin": 4.54
+  },
+  {
+   "p": "en",
+   "ini": 4.54,
+   "fin": 4.8
+  },
+  {
+   "p": "estas",
+   "ini": 4.8,
+   "fin": 5.0
+  },
+  {
+   "p": "costas.",
+   "ini": 5.0,
+   "fin": 5.56
+  },
+  {
+   "p": "Se",
+   "ini": 6.0,
+   "fin": 6.62
+  },
+  {
+   "p": "llama",
+   "ini": 6.62,
+   "fin": 6.86
+  },
+  {
+   "p": "Almadraba",
+   "ini": 6.86,
+   "fin": 7.5
+  },
+  {
+   "p": "y",
+   "ini": 7.5,
+   "fin": 8.0
+  },
+  {
+   "p": "todavía",
+   "ini": 8.0,
+   "fin": 8.38
+  },
+  {
+   "p": "se",
+   "ini": 8.38,
+   "fin": 8.62
+  },
+  {
+   "p": "cala",
+   "ini": 8.62,
+   "fin": 8.94
+  },
+  {
+   "p": "en",
+   "ini": 8.94,
+   "fin": 9.06
+  },
+  {
+   "p": "la",
+   "ini": 9.06,
+   "fin": 9.18
+  },
+  {
+   "p": "costa",
+   "ini": 9.18,
+   "fin": 9.5
+  },
+  {
+   "p": "de",
+   "ini": 9.5,
+   "fin": 9.6
+  },
+  {
+   "p": "Cádiz,",
+   "ini": 9.6,
+   "fin": 9.94
+  },
+  {
+   "p": "también",
+   "ini": 10.32,
+   "fin": 10.62
+  },
+  {
+   "p": "en",
+   "ini": 10.62,
+   "fin": 10.82
+  },
+  {
+   "p": "tarifa.",
+   "ini": 10.82,
+   "fin": 11.16
+  },
+  {
+   "p": "Es",
+   "ini": 12.0,
+   "fin": 12.3
+  },
+  {
+   "p": "un",
+   "ini": 12.3,
+   "fin": 12.44
+  },
+  {
+   "p": "laberinto",
+   "ini": 12.44,
+   "fin": 12.92
+  },
+  {
+   "p": "de",
+   "ini": 12.92,
+   "fin": 13.12
+  },
+  {
+   "p": "redes",
+   "ini": 13.12,
+   "fin": 13.34
+  },
+  {
+   "p": "anclado",
+   "ini": 13.34,
+   "fin": 13.92
+  },
+  {
+   "p": "al",
+   "ini": 13.92,
+   "fin": 14.08
+  },
+  {
+   "p": "fondo",
+   "ini": 14.08,
+   "fin": 14.3
+  },
+  {
+   "p": "del",
+   "ini": 14.3,
+   "fin": 14.52
+  },
+  {
+   "p": "mar,",
+   "ini": 14.52,
+   "fin": 14.7
+  },
+  {
+   "p": "cerca",
+   "ini": 15.16,
+   "fin": 15.48
+  },
+  {
+   "p": "de",
+   "ini": 15.48,
+   "fin": 15.68
+  },
+  {
+   "p": "la",
+   "ini": 15.68,
+   "fin": 15.78
+  },
+  {
+   "p": "orilla.",
+   "ini": 15.78,
+   "fin": 16.08
+  },
+  {
+   "p": "En",
+   "ini": 16.98,
+   "fin": 17.18
+  },
+  {
+   "p": "primavera,",
+   "ini": 17.18,
+   "fin": 17.7
+  },
+  {
+   "p": "el",
+   "ini": 17.98,
+   "fin": 18.02
+  },
+  {
+   "p": "atún",
+   "ini": 18.02,
+   "fin": 18.28
+  },
+  {
+   "p": "rojo",
+   "ini": 18.28,
+   "fin": 18.62
+  },
+  {
+   "p": "cruza",
+   "ini": 18.62,
+   "fin": 19.04
+  },
+  {
+   "p": "del",
+   "ini": 19.04,
+   "fin": 19.24
+  },
+  {
+   "p": "Atlántico",
+   "ini": 19.24,
+   "fin": 19.82
+  },
+  {
+   "p": "al",
+   "ini": 19.82,
+   "fin": 20.0
+  },
+  {
+   "p": "Mediterráneo",
+   "ini": 20.0,
+   "fin": 20.64
+  },
+  {
+   "p": "para",
+   "ini": 20.64,
+   "fin": 20.9
+  },
+  {
+   "p": "desobar.",
+   "ini": 20.9,
+   "fin": 21.38
+  },
+  {
+   "p": "Se",
+   "ini": 22.02,
+   "fin": 22.32
+  },
+  {
+   "p": "topa",
+   "ini": 22.32,
+   "fin": 22.58
+  },
+  {
+   "p": "con",
+   "ini": 22.58,
+   "fin": 22.72
+  },
+  {
+   "p": "la",
+   "ini": 22.72,
+   "fin": 22.84
+  },
+  {
+   "p": "red,",
+   "ini": 22.84,
+   "fin": 23.08
+  },
+  {
+   "p": "intenta",
+   "ini": 23.5,
+   "fin": 23.94
+  },
+  {
+   "p": "rodearla",
+   "ini": 23.94,
+   "fin": 24.48
+  },
+  {
+   "p": "y",
+   "ini": 24.48,
+   "fin": 24.94
+  },
+  {
+   "p": "va",
+   "ini": 24.94,
+   "fin": 25.06
+  },
+  {
+   "p": "entrando",
+   "ini": 25.06,
+   "fin": 25.48
+  },
+  {
+   "p": "de",
+   "ini": 25.48,
+   "fin": 25.74
+  },
+  {
+   "p": "cámara",
+   "ini": 25.74,
+   "fin": 26.06
+  },
+  {
+   "p": "en",
+   "ini": 26.06,
+   "fin": 26.28
+  },
+  {
+   "p": "cámara.",
+   "ini": 26.28,
+   "fin": 26.62
+  },
+  {
+   "p": "Hasta",
+   "ini": 27.4,
+   "fin": 27.84
+  },
+  {
+   "p": "la",
+   "ini": 27.84,
+   "fin": 28.02
+  },
+  {
+   "p": "última,",
+   "ini": 28.02,
+   "fin": 28.3
+  },
+  {
+   "p": "que",
+   "ini": 28.76,
+   "fin": 28.86
+  },
+  {
+   "p": "se",
+   "ini": 28.86,
+   "fin": 29.02
+  },
+  {
+   "p": "llama",
+   "ini": 29.02,
+   "fin": 29.28
+  },
+  {
+   "p": "el",
+   "ini": 29.28,
+   "fin": 29.44
+  },
+  {
+   "p": "copo.",
+   "ini": 29.44,
+   "fin": 29.84
+  },
+  {
+   "p": "Entonces",
+   "ini": 30.54,
+   "fin": 31.04
+  },
+  {
+   "p": "llega",
+   "ini": 31.04,
+   "fin": 31.44
+  },
+  {
+   "p": "la",
+   "ini": 31.44,
+   "fin": 31.66
+  },
+  {
+   "p": "levanta,",
+   "ini": 31.66,
+   "fin": 32.22
+  },
+  {
+   "p": "cuando",
+   "ini": 32.6,
+   "fin": 32.96
+  },
+  {
+   "p": "los",
+   "ini": 32.96,
+   "fin": 33.18
+  },
+  {
+   "p": "marineros",
+   "ini": 33.18,
+   "fin": 33.76
+  },
+  {
+   "p": "hizan",
+   "ini": 33.76,
+   "fin": 34.04
+  },
+  {
+   "p": "la",
+   "ini": 34.04,
+   "fin": 34.16
+  },
+  {
+   "p": "red.",
+   "ini": 34.16,
+   "fin": 34.4
+  },
+  {
+   "p": "Esta",
+   "ini": 35.14,
+   "fin": 35.38
+  },
+  {
+   "p": "pesca",
+   "ini": 35.38,
+   "fin": 35.76
+  },
+  {
+   "p": "la",
+   "ini": 35.76,
+   "fin": 35.86
+  },
+  {
+   "p": "trajeron",
+   "ini": 35.86,
+   "fin": 36.32
+  },
+  {
+   "p": "los",
+   "ini": 36.32,
+   "fin": 36.46
+  },
+  {
+   "p": "fenicios",
+   "ini": 36.46,
+   "fin": 36.9
+  },
+  {
+   "p": "y",
+   "ini": 36.9,
+   "fin": 37.4
+  },
+  {
+   "p": "en",
+   "ini": 37.4,
+   "fin": 37.56
+  },
+  {
+   "p": "baelo",
+   "ini": 37.56,
+   "fin": 37.8
+  },
+  {
+   "p": "cláudia",
+   "ini": 37.8,
+   "fin": 38.3
+  },
+  {
+   "p": "los",
+   "ini": 38.3,
+   "fin": 38.62
+  },
+  {
+   "p": "romanos",
+   "ini": 38.62,
+   "fin": 39.08
+  },
+  {
+   "p": "ya",
+   "ini": 39.08,
+   "fin": 39.22
+  },
+  {
+   "p": "salaban",
+   "ini": 39.22,
+   "fin": 39.64
+  },
+  {
+   "p": "pescado.",
+   "ini": 39.64,
+   "fin": 40.1
+  },
+  {
+   "p": "Guárdalo",
+   "ini": 40.96,
+   "fin": 41.44
+  },
+  {
+   "p": "para",
+   "ini": 41.44,
+   "fin": 41.68
+  },
+  {
+   "p": "la",
+   "ini": 41.68,
+   "fin": 41.82
+  },
+  {
+   "p": "próxima",
+   "ini": 41.82,
+   "fin": 42.12
+  },
+  {
+   "p": "vez",
+   "ini": 42.12,
+   "fin": 42.42
+  },
+  {
+   "p": "que",
+   "ini": 42.42,
+   "fin": 42.56
+  },
+  {
+   "p": "pases",
+   "ini": 42.56,
+   "fin": 42.9
+  },
+  {
+   "p": "por",
+   "ini": 42.9,
+   "fin": 43.06
+  },
+  {
+   "p": "el",
+   "ini": 43.06,
+   "fin": 43.18
+  },
+  {
+   "p": "estrecho.",
+   "ini": 43.18,
+   "fin": 43.62
+  }
+ ]
+}
