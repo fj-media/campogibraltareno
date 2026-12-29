@@ -3,16 +3,6 @@
  "municipios": {
   "Algeciras": [
    {
-    "fecha": "2026-12-28",
-    "tmax": 18,
-    "tmin": 9,
-    "cielo": "Muy nuboso",
-    "lluvia_prob": 0,
-    "viento": "levante (este)",
-    "viento_kmh": 20,
-    "rachas_kmh": 0
-   },
-   {
     "fecha": "2026-12-29",
     "tmax": 18,
     "tmin": 12,
@@ -28,6 +18,16 @@
     "tmin": 10,
     "cielo": "Cubierto con lluvia",
     "lluvia_prob": 100,
+    "viento": "suroeste",
+    "viento_kmh": 15,
+    "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-31",
+    "tmax": 16,
+    "tmin": 9,
+    "cielo": "Intervalos nubosos con lluvia escasa",
+    "lluvia_prob": 80,
     "viento": "poniente (oeste)",
     "viento_kmh": 15,
     "rachas_kmh": 0
@@ -35,47 +35,37 @@
   ],
   "La Línea": [
    {
-    "fecha": "2026-12-28",
-    "tmax": 19,
-    "tmin": 9,
-    "cielo": "Cubierto",
-    "lluvia_prob": 0,
-    "viento": "levante (este)",
-    "viento_kmh": 20,
-    "rachas_kmh": 0
-   },
-   {
     "fecha": "2026-12-29",
     "tmax": 18,
     "tmin": 13,
-    "cielo": "Muy nuboso",
+    "cielo": "Cubierto",
     "lluvia_prob": 0,
     "viento": "levante (este)",
-    "viento_kmh": 20,
+    "viento_kmh": 15,
     "rachas_kmh": 0
    },
    {
     "fecha": "2026-12-30",
     "tmax": 18,
     "tmin": 10,
-    "cielo": "Cubierto con lluvia escasa",
+    "cielo": "Muy nuboso con lluvia escasa",
     "lluvia_prob": 100,
-    "viento": "norte",
+    "viento": "levante (este)",
     "viento_kmh": 10,
     "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-31",
+    "tmax": 17,
+    "tmin": 10,
+    "cielo": "Intervalos nubosos",
+    "lluvia_prob": 10,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 20,
+    "rachas_kmh": 35
    }
   ],
   "San Roque": [
-   {
-    "fecha": "2026-12-28",
-    "tmax": 18,
-    "tmin": 7,
-    "cielo": "Cubierto",
-    "lluvia_prob": 0,
-    "viento": "levante (este)",
-    "viento_kmh": 20,
-    "rachas_kmh": 0
-   },
    {
     "fecha": "2026-12-29",
     "tmax": 18,
@@ -83,7 +73,7 @@
     "cielo": "Muy nuboso",
     "lluvia_prob": 0,
     "viento": "levante (este)",
-    "viento_kmh": 20,
+    "viento_kmh": 15,
     "rachas_kmh": 0
    },
    {
@@ -92,22 +82,22 @@
     "tmin": 8,
     "cielo": "Cubierto con lluvia escasa",
     "lluvia_prob": 100,
-    "viento": "norte",
+    "viento": "levante (este)",
     "viento_kmh": 10,
     "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-31",
+    "tmax": 17,
+    "tmin": 9,
+    "cielo": "Intervalos nubosos",
+    "lluvia_prob": 10,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 20,
+    "rachas_kmh": 35
    }
   ],
   "Los Barrios": [
-   {
-    "fecha": "2026-12-28",
-    "tmax": 18,
-    "tmin": 8,
-    "cielo": "Muy nuboso",
-    "lluvia_prob": 0,
-    "viento": "levante (este)",
-    "viento_kmh": 15,
-    "rachas_kmh": 0
-   },
    {
     "fecha": "2026-12-29",
     "tmax": 18,
@@ -122,24 +112,24 @@
     "fecha": "2026-12-30",
     "tmax": 18,
     "tmin": 9,
-    "cielo": "Cubierto con lluvia escasa",
+    "cielo": "Muy nuboso con lluvia escasa",
     "lluvia_prob": 100,
     "viento": "noreste",
     "viento_kmh": 10,
     "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-31",
+    "tmax": 16,
+    "tmin": 8,
+    "cielo": "Poco nuboso",
+    "lluvia_prob": 5,
+    "viento": "noroeste",
+    "viento_kmh": 15,
+    "rachas_kmh": 0
    }
   ],
   "Tarifa": [
-   {
-    "fecha": "2026-12-28",
-    "tmax": 18,
-    "tmin": 10,
-    "cielo": "Nubes altas",
-    "lluvia_prob": 0,
-    "viento": "levante (este)",
-    "viento_kmh": 30,
-    "rachas_kmh": 45
-   },
    {
     "fecha": "2026-12-29",
     "tmax": 17,
@@ -153,65 +143,33 @@
    {
     "fecha": "2026-12-30",
     "tmax": 17,
-    "tmin": 10,
+    "tmin": 11,
     "cielo": "Cubierto con lluvia",
     "lluvia_prob": 100,
     "viento": "levante (este)",
     "viento_kmh": 20,
     "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-31",
+    "tmax": 16,
+    "tmin": 9,
+    "cielo": "Intervalos nubosos con lluvia escasa",
+    "lluvia_prob": 75,
+    "viento": "noroeste",
+    "viento_kmh": 15,
+    "rachas_kmh": 0
    }
   ],
   "Castellar": [
    {
-    "fecha": "2026-12-28",
-    "tmax": 18,
-    "tmin": 5,
-    "cielo": "Cubierto",
-    "lluvia_prob": 0,
-    "viento": "levante (este)",
-    "viento_kmh": 10,
-    "rachas_kmh": 0
-   },
-   {
     "fecha": "2026-12-29",
     "tmax": 18,
     "tmin": 8,
-    "cielo": "Cubierto",
-    "lluvia_prob": 0,
-    "viento": "levante (este)",
-    "viento_kmh": 15,
-    "rachas_kmh": 0
-   },
-   {
-    "fecha": "2026-12-30",
-    "tmax": 18,
-    "tmin": 6,
-    "cielo": "Cubierto con lluvia escasa",
-    "lluvia_prob": 100,
-    "viento": "calma",
-    "viento_kmh": 0,
-    "rachas_kmh": 0
-   }
-  ],
-  "Jimena": [
-   {
-    "fecha": "2026-12-28",
-    "tmax": 19,
-    "tmin": 5,
-    "cielo": "Nubes altas",
-    "lluvia_prob": 5,
-    "viento": "calma",
-    "viento_kmh": 0,
-    "rachas_kmh": 0
-   },
-   {
-    "fecha": "2026-12-29",
-    "tmax": 18,
-    "tmin": 7,
-    "cielo": "Nuboso",
+    "cielo": "Muy nuboso",
     "lluvia_prob": 0,
     "viento": "sureste",
-    "viento_kmh": 15,
+    "viento_kmh": 10,
     "rachas_kmh": 0
    },
    {
@@ -220,8 +178,50 @@
     "tmin": 6,
     "cielo": "Cubierto con lluvia escasa",
     "lluvia_prob": 100,
+    "viento": "levante (este)",
+    "viento_kmh": 5,
+    "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-31",
+    "tmax": 16,
+    "tmin": 6,
+    "cielo": "Poco nuboso",
+    "lluvia_prob": 0,
     "viento": "noroeste",
+    "viento_kmh": 15,
+    "rachas_kmh": 0
+   }
+  ],
+  "Jimena": [
+   {
+    "fecha": "2026-12-29",
+    "tmax": 18,
+    "tmin": 6,
+    "cielo": "Nubes altas",
+    "lluvia_prob": 0,
+    "viento": "sureste",
+    "viento_kmh": 15,
+    "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-30",
+    "tmax": 18,
+    "tmin": 6,
+    "cielo": "Cubierto con lluvia escasa",
+    "lluvia_prob": 100,
+    "viento": "poniente (oeste)",
     "viento_kmh": 10,
+    "rachas_kmh": 0
+   },
+   {
+    "fecha": "2026-12-31",
+    "tmax": 16,
+    "tmin": 5,
+    "cielo": "Nuboso",
+    "lluvia_prob": 0,
+    "viento": "noroeste",
+    "viento_kmh": 15,
     "rachas_kmh": 0
    }
   ]
