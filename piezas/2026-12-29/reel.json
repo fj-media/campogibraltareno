@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-29-almadraba",
+ "audio": "audio/2026-12-29-almadraba",
+ "musica": "medios/musica2/Rising_Tide.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "desde_frase": 0,
+   "fotos": [
+    "medios/2026-12-29-almadraba-hd/azulejo.jpg",
+    "medios/2026-12-29-almadraba-hd/azulejo.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.42
+   ],
+   "cajas": [
+    "PESCA ATUNES",
+    "SIN CEBO"
+   ]
+  },
+  {
+   "tipo": "lugar",
+   "desde_frase": 1,
+   "fotos": [
+    "medios/2026-12-29-almadraba-hd/barbate_barcos.jpg",
+    "medios/2026-12-29-almadraba-hd/zahara_castillo.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "titulo": "La almadraba",
+   "sub": "Conil, Barbate, Zahara y Tarifa"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 2,
+   "fotos": [
+    "medios/2026-12-29-almadraba-hd/anclas.jpg",
+    "medios/2026-12-29-almadraba-hd/anclas.jpg"
+   ],
+   "focos": [
+    0.3,
+    0.7
+   ],
+   "titulo": "Un laberinto de redes",
+   "sub": "anclado al fondo, cerca de la orilla"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 3,
+   "video": "medios/2026-12-29-almadraba/pvtarifa_pbv_134204.mp4",
+   "foco": 0.5,
+   "cifra": "PRIMAVERA",
+   "texto": "el atún rojo cruza hacia el Mediterráneo"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 4,
+   "fotos": [
+    "medios/2026-12-29-almadraba/pfatun_pbf_1617467.jpg",
+    "medios/2026-12-29-almadraba-hd/anclas.jpg"
+   ],
+   "focos": [
+    0.6,
+    0.5
+   ],
+   "titulo": "De cámara en cámara",
+   "sub": "intenta rodear la red y sigue entrando"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 5,
+   "cifra": "EL COPO",
+   "texto": "la última cámara",
+   "foto": "medios/2026-12-29-almadraba-hd/azulejo.jpg",
+   "foco": 0.6
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 6,
+   "fotos": [
+    "medios/2026-12-29-almadraba-hd/azulejo.jpg",
+    "medios/2026-12-29-almadraba-hd/barbate_barcos.jpg"
+   ],
+   "focos": [
+    0.45,
+    0.5
+   ],
+   "titulo": "La levantá",
+   "sub": "los marineros izan la red"
+  },
+  {
+   "tipo": "lugar",
+   "desde_frase": 7,
+   "fotos": [
+    "medios/2026-12-14-baelo-hd/salazones.jpg",
+    "medios/2026-12-14-baelo-hd/ensenada.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "titulo": "Baelo Claudia",
+   "sub": "factoría romana de salazones · Tarifa"
+  },
+  {
+   "tipo": "cierre",
+   "desde_frase": 8,
+   "titulo": "EL ESTRECHO",
+   "sub": [
+    "guárdalo",
+    "para tu próxima visita"
+   ],
+   "pastilla": "GUÁRDALO",
+   "pastilla_frase": 8,
+   "fotos": [
+    "medios/2026-12-07-tarifa-hd/panoramica.jpg",
+    "medios/2026-12-07-tarifa-hd/faro.jpg"
+   ]
+  }
+ ]
+}

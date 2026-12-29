@@ -1,0 +1,11 @@
+{"id": "2026-12-29-roscon", "seccion": "TRADICIONES",
+ "portada": {"foto": "medios/2026-12-29-roscon/roscon_wc_125977369.jpg", "foco": 0.5, "pastilla": "ROSCÓN DE REYES", "titulo": "Tiene raíces romanas", "sub": "La historia del dulce que se come el Día de Reyes"},
+ "laminas": [
+  {"tipo": "dato", "cifra": "SATURNALES", "titulo": "una fiesta romana de diciembre", "texto": "Banquetes, regalos y el mundo al revés: por unos días se cambiaban los papeles. Con ella se relaciona el origen del roscón.", "fondo": "verde"},
+  {"tipo": "foto", "foto": "medios/2026-12-29-roscon/roscon_wc_143645868.jpg", "foco": 0.5, "num": "1", "titulo": "El rey del haba", "texto": "Con el tiempo, al dulce se le escondió un haba. Quien la encontraba era coronado rey por un día."},
+  {"tipo": "foto", "foto": "medios/2026-12-29-roscon/roscon_wc_143931669.jpg", "foco": 0.5, "num": "2", "titulo": "Las joyas de la corona", "texto": "Las frutas confitadas de encima recuerdan a las piedras preciosas de una corona de rey."},
+  {"tipo": "foto", "foto": "medios/2026-12-29-roscon/roscon_wc_115265818.jpg", "foco": 0.5, "num": "3", "titulo": "Dos sorpresas", "texto": "La figurita trae suerte a quien la encuentra. Y al que le sale el haba, le toca pagar el roscón."},
+  {"tipo": "foto", "foto": "medios/2026-12-29-roscon/pfchoc_pbf_1058197.jpg", "foco": 0.5, "num": "4", "titulo": "Mojado en chocolate", "texto": "Hay casas que lo desayunan, otras lo toman de postre y muchas lo meriendan con una taza de chocolate."},
+  {"tipo": "dato", "cifra": "6 DE ENERO", "titulo": "Día de Reyes", "texto": "Faltan pocos días para que vuelva a la mesa. Y con él, la pregunta de siempre: ¿a quién le tocará el haba?", "fondo": "verde"}
+ ],
+ "cierre": {"titulo": "¿Quién paga este año?", "texto": "Guárdalo y cuéntanos a quién le salió el haba el año pasado"}}
