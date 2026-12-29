@@ -1,0 +1,4 @@
+{"commons":[{"tag":"tarifa","q":"Almadraba Tarifa","n":8},{"tag":"zahara","q":"Zahara de los Atunes almadraba","n":8},{"tag":"levanta","q":"levantá atún","n":6},{"tag":"baelo","q":"Baelo Claudia garum","n":8},{"tag":"baelo2","q":"Baelo Claudia factory","n":6},{"tag":"bluefin","q":"Atlantic bluefin tuna","n":8},{"tag":"fenicio","q":"Phoenician ship","n":5}],
+ "pixabay_videos":[{"tag":"pvbluefin","q":"bluefin tuna","n":5,"seg":10},{"tag":"pvpeces","q":"school of fish underwater","n":5,"seg":10},{"tag":"pvbarcos","q":"fishing boat sea morning","n":4,"seg":10}],
+ "pixabay_fotos":[{"tag":"pfbaelo","q":"Baelo Claudia","n":8},{"tag":"pfbluefin","q":"bluefin tuna","n":6}],
+ "openverse":[{"tag":"ov_baelo","q":"Baelo Claudia salting factory","n":8},{"tag":"ov_levanta","q":"almadraba levantá","n":8}]}
