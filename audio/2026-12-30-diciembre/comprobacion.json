@@ -1,0 +1,601 @@
+{
+ "parecido": 0.943,
+ "transcripcion": "Diciembre significa décimo, y es el mes número doce. La culpa la tiene el calendario romano, que según la tradición empezaba en marzo. Por eso, septiembre era el séptimo, octubre el octavo, noviembre el noveno y diciembre el décimo. Enero lleva el nombre de Jano, el dios de los comienzos, que tiene dos caras. Y en esta historia también sale España. En el año 153 a .C., Roma adelantó al 1 de enero el día en que sus cónsules empezaban a mandar. Así, uno de ellos pudo salir antes hacia España, a la guerra contra la ciudad Celtíbera de Segueda. Mañana se acaba el décimo mes, aunque sea el doce. Guárdalo y cuéntalo en la cena de noche vieja.",
+ "palabras": [
+  {
+   "p": "Diciembre",
+   "ini": 0.0,
+   "fin": 0.82
+  },
+  {
+   "p": "significa",
+   "ini": 0.82,
+   "fin": 1.66
+  },
+  {
+   "p": "décimo,",
+   "ini": 1.66,
+   "fin": 2.42
+  },
+  {
+   "p": "y",
+   "ini": 2.74,
+   "fin": 2.98
+  },
+  {
+   "p": "es",
+   "ini": 2.98,
+   "fin": 3.18
+  },
+  {
+   "p": "el",
+   "ini": 3.18,
+   "fin": 3.36
+  },
+  {
+   "p": "mes",
+   "ini": 3.36,
+   "fin": 3.56
+  },
+  {
+   "p": "número",
+   "ini": 3.56,
+   "fin": 4.06
+  },
+  {
+   "p": "doce.",
+   "ini": 4.06,
+   "fin": 4.5
+  },
+  {
+   "p": "La",
+   "ini": 5.74,
+   "fin": 6.1
+  },
+  {
+   "p": "culpa",
+   "ini": 6.1,
+   "fin": 6.36
+  },
+  {
+   "p": "la",
+   "ini": 6.36,
+   "fin": 6.8
+  },
+  {
+   "p": "tiene",
+   "ini": 6.8,
+   "fin": 7.06
+  },
+  {
+   "p": "el",
+   "ini": 7.06,
+   "fin": 7.24
+  },
+  {
+   "p": "calendario",
+   "ini": 7.24,
+   "fin": 7.76
+  },
+  {
+   "p": "romano,",
+   "ini": 7.76,
+   "fin": 8.22
+  },
+  {
+   "p": "que",
+   "ini": 8.52,
+   "fin": 8.68
+  },
+  {
+   "p": "según",
+   "ini": 8.68,
+   "fin": 8.98
+  },
+  {
+   "p": "la",
+   "ini": 8.98,
+   "fin": 9.14
+  },
+  {
+   "p": "tradición",
+   "ini": 9.14,
+   "fin": 9.64
+  },
+  {
+   "p": "empezaba",
+   "ini": 9.64,
+   "fin": 10.4
+  },
+  {
+   "p": "en",
+   "ini": 10.4,
+   "fin": 10.56
+  },
+  {
+   "p": "marzo.",
+   "ini": 10.56,
+   "fin": 10.9
+  },
+  {
+   "p": "Por",
+   "ini": 12.2,
+   "fin": 12.42
+  },
+  {
+   "p": "eso,",
+   "ini": 12.42,
+   "fin": 12.66
+  },
+  {
+   "p": "septiembre",
+   "ini": 13.06,
+   "fin": 13.5
+  },
+  {
+   "p": "era",
+   "ini": 13.5,
+   "fin": 13.74
+  },
+  {
+   "p": "el",
+   "ini": 13.74,
+   "fin": 13.86
+  },
+  {
+   "p": "séptimo,",
+   "ini": 13.86,
+   "fin": 14.28
+  },
+  {
+   "p": "octubre",
+   "ini": 14.76,
+   "fin": 15.2
+  },
+  {
+   "p": "el",
+   "ini": 15.2,
+   "fin": 15.38
+  },
+  {
+   "p": "octavo,",
+   "ini": 15.38,
+   "fin": 15.8
+  },
+  {
+   "p": "noviembre",
+   "ini": 16.3,
+   "fin": 16.74
+  },
+  {
+   "p": "el",
+   "ini": 16.74,
+   "fin": 16.9
+  },
+  {
+   "p": "noveno",
+   "ini": 16.9,
+   "fin": 17.38
+  },
+  {
+   "p": "y",
+   "ini": 17.38,
+   "fin": 17.64
+  },
+  {
+   "p": "diciembre",
+   "ini": 17.64,
+   "fin": 18.06
+  },
+  {
+   "p": "el",
+   "ini": 18.06,
+   "fin": 18.28
+  },
+  {
+   "p": "décimo.",
+   "ini": 18.28,
+   "fin": 18.7
+  },
+  {
+   "p": "Enero",
+   "ini": 19.74,
+   "fin": 20.46
+  },
+  {
+   "p": "lleva",
+   "ini": 20.46,
+   "fin": 20.92
+  },
+  {
+   "p": "el",
+   "ini": 20.92,
+   "fin": 21.12
+  },
+  {
+   "p": "nombre",
+   "ini": 21.12,
+   "fin": 21.36
+  },
+  {
+   "p": "de",
+   "ini": 21.36,
+   "fin": 21.54
+  },
+  {
+   "p": "Jano,",
+   "ini": 21.54,
+   "fin": 21.88
+  },
+  {
+   "p": "el",
+   "ini": 22.36,
+   "fin": 22.46
+  },
+  {
+   "p": "dios",
+   "ini": 22.46,
+   "fin": 22.7
+  },
+  {
+   "p": "de",
+   "ini": 22.7,
+   "fin": 22.82
+  },
+  {
+   "p": "los",
+   "ini": 22.82,
+   "fin": 22.94
+  },
+  {
+   "p": "comienzos,",
+   "ini": 22.94,
+   "fin": 23.48
+  },
+  {
+   "p": "que",
+   "ini": 23.86,
+   "fin": 23.96
+  },
+  {
+   "p": "tiene",
+   "ini": 23.96,
+   "fin": 24.24
+  },
+  {
+   "p": "dos",
+   "ini": 24.24,
+   "fin": 24.58
+  },
+  {
+   "p": "caras.",
+   "ini": 24.58,
+   "fin": 25.0
+  },
+  {
+   "p": "Y",
+   "ini": 26.04,
+   "fin": 26.46
+  },
+  {
+   "p": "en",
+   "ini": 26.46,
+   "fin": 26.58
+  },
+  {
+   "p": "esta",
+   "ini": 26.58,
+   "fin": 26.78
+  },
+  {
+   "p": "historia",
+   "ini": 26.78,
+   "fin": 27.2
+  },
+  {
+   "p": "también",
+   "ini": 27.2,
+   "fin": 27.7
+  },
+  {
+   "p": "sale",
+   "ini": 27.7,
+   "fin": 28.02
+  },
+  {
+   "p": "España.",
+   "ini": 28.02,
+   "fin": 28.4
+  },
+  {
+   "p": "En",
+   "ini": 29.5,
+   "fin": 30.06
+  },
+  {
+   "p": "el",
+   "ini": 30.06,
+   "fin": 30.2
+  },
+  {
+   "p": "año",
+   "ini": 30.2,
+   "fin": 30.42
+  },
+  {
+   "p": "153",
+   "ini": 30.42,
+   "fin": 31.54
+  },
+  {
+   "p": "a",
+   "ini": 31.54,
+   "fin": 31.78
+  },
+  {
+   "p": ".C.,",
+   "ini": 31.78,
+   "fin": 32.86
+  },
+  {
+   "p": "Roma",
+   "ini": 32.86,
+   "fin": 33.18
+  },
+  {
+   "p": "adelantó",
+   "ini": 33.18,
+   "fin": 33.82
+  },
+  {
+   "p": "al",
+   "ini": 33.82,
+   "fin": 33.96
+  },
+  {
+   "p": "1",
+   "ini": 33.96,
+   "fin": 34.12
+  },
+  {
+   "p": "de",
+   "ini": 34.12,
+   "fin": 34.32
+  },
+  {
+   "p": "enero",
+   "ini": 34.32,
+   "fin": 34.66
+  },
+  {
+   "p": "el",
+   "ini": 34.66,
+   "fin": 35.0
+  },
+  {
+   "p": "día",
+   "ini": 35.0,
+   "fin": 35.22
+  },
+  {
+   "p": "en",
+   "ini": 35.22,
+   "fin": 35.4
+  },
+  {
+   "p": "que",
+   "ini": 35.4,
+   "fin": 35.48
+  },
+  {
+   "p": "sus",
+   "ini": 35.48,
+   "fin": 35.7
+  },
+  {
+   "p": "cónsules",
+   "ini": 35.7,
+   "fin": 36.16
+  },
+  {
+   "p": "empezaban",
+   "ini": 36.16,
+   "fin": 36.86
+  },
+  {
+   "p": "a",
+   "ini": 36.86,
+   "fin": 36.92
+  },
+  {
+   "p": "mandar.",
+   "ini": 36.92,
+   "fin": 37.22
+  },
+  {
+   "p": "Así,",
+   "ini": 38.62,
+   "fin": 38.96
+  },
+  {
+   "p": "uno",
+   "ini": 39.38,
+   "fin": 39.5
+  },
+  {
+   "p": "de",
+   "ini": 39.5,
+   "fin": 39.68
+  },
+  {
+   "p": "ellos",
+   "ini": 39.68,
+   "fin": 39.9
+  },
+  {
+   "p": "pudo",
+   "ini": 39.9,
+   "fin": 40.28
+  },
+  {
+   "p": "salir",
+   "ini": 40.28,
+   "fin": 40.54
+  },
+  {
+   "p": "antes",
+   "ini": 40.54,
+   "fin": 40.82
+  },
+  {
+   "p": "hacia",
+   "ini": 40.82,
+   "fin": 41.06
+  },
+  {
+   "p": "España,",
+   "ini": 41.06,
+   "fin": 41.48
+  },
+  {
+   "p": "a",
+   "ini": 42.04,
+   "fin": 42.1
+  },
+  {
+   "p": "la",
+   "ini": 42.1,
+   "fin": 42.18
+  },
+  {
+   "p": "guerra",
+   "ini": 42.18,
+   "fin": 42.42
+  },
+  {
+   "p": "contra",
+   "ini": 42.42,
+   "fin": 42.78
+  },
+  {
+   "p": "la",
+   "ini": 42.78,
+   "fin": 42.94
+  },
+  {
+   "p": "ciudad",
+   "ini": 42.94,
+   "fin": 43.22
+  },
+  {
+   "p": "Celtíbera",
+   "ini": 43.22,
+   "fin": 43.88
+  },
+  {
+   "p": "de",
+   "ini": 43.88,
+   "fin": 44.0
+  },
+  {
+   "p": "Segueda.",
+   "ini": 44.0,
+   "fin": 44.4
+  },
+  {
+   "p": "Mañana",
+   "ini": 45.68,
+   "fin": 46.24
+  },
+  {
+   "p": "se",
+   "ini": 46.24,
+   "fin": 46.48
+  },
+  {
+   "p": "acaba",
+   "ini": 46.48,
+   "fin": 46.74
+  },
+  {
+   "p": "el",
+   "ini": 46.74,
+   "fin": 46.96
+  },
+  {
+   "p": "décimo",
+   "ini": 46.96,
+   "fin": 47.32
+  },
+  {
+   "p": "mes,",
+   "ini": 47.32,
+   "fin": 47.6
+  },
+  {
+   "p": "aunque",
+   "ini": 47.98,
+   "fin": 48.1
+  },
+  {
+   "p": "sea",
+   "ini": 48.1,
+   "fin": 48.42
+  },
+  {
+   "p": "el",
+   "ini": 48.42,
+   "fin": 48.56
+  },
+  {
+   "p": "doce.",
+   "ini": 48.56,
+   "fin": 48.86
+  },
+  {
+   "p": "Guárdalo",
+   "ini": 49.48,
+   "fin": 49.92
+  },
+  {
+   "p": "y",
+   "ini": 49.92,
+   "fin": 50.38
+  },
+  {
+   "p": "cuéntalo",
+   "ini": 50.38,
+   "fin": 50.76
+  },
+  {
+   "p": "en",
+   "ini": 50.76,
+   "fin": 50.94
+  },
+  {
+   "p": "la",
+   "ini": 50.94,
+   "fin": 51.04
+  },
+  {
+   "p": "cena",
+   "ini": 51.04,
+   "fin": 51.26
+  },
+  {
+   "p": "de",
+   "ini": 51.26,
+   "fin": 51.4
+  },
+  {
+   "p": "noche",
+   "ini": 51.4,
+   "fin": 51.56
+  },
+  {
+   "p": "vieja.",
+   "ini": 51.56,
+   "fin": 51.98
+  }
+ ]
+}
