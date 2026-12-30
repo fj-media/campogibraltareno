@@ -1,0 +1,11 @@
+{"id": "2026-12-30-reyes", "seccion": "TRADICIONES",
+ "portada": {"foto": "medios/2026-12-30-reyes2/gentile_wc_13512004.jpg", "foco": 0.5, "pastilla": "REYES MAGOS", "titulo": "Lo que la Biblia no cuenta", "sub": "Ni cuántos eran, ni sus nombres, ni que fueran reyes"},
+ "laminas": [
+  {"tipo": "foto", "foto": "medios/2026-12-30-reyes2/gentile_wc_2373201.jpg", "foco": 0.6, "num": "1", "titulo": "Unos magos de Oriente", "texto": "Mateo es el único evangelista que los menciona. Los llama magos venidos de Oriente, y poco más."},
+  {"tipo": "foto", "foto": "medios/2026-12-30-reyes/pfregalos_pbf_6852617.jpg", "foco": 0.45, "num": "2", "titulo": "No dice cuántos eran", "texto": "Que fueran tres se dedujo después, por los tres regalos: oro, incienso y mirra."},
+  {"tipo": "foto", "foto": "medios/2026-12-30-reyes/ov_magos_ov_1aa5c0c9.jpg", "foco": 0.6, "num": "3", "titulo": "¿Y lo de reyes?", "texto": "Mateo no los llama así. La idea salió de un salmo que habla de reyes que traen regalos. En el siglo VI ya se daba por hecho."},
+  {"tipo": "dato", "cifra": "MAGOI", "titulo": "qué era un mago", "texto": "Así llamaban los griegos a unos sacerdotes de Persia que interpretaban los sueños. Con el tiempo, también a los astrólogos.", "fondo": "verde"},
+  {"tipo": "foto", "foto": "medios/2026-12-30-reyes/ov_magos_ov_33905a81.jpg", "foco": 0.5, "num": "4", "titulo": "Los nombres llegaron después", "texto": "Melchor, Gaspar y Baltasar no aparecen en la Biblia. Se impusieron siglos más tarde, y otras tradiciones les dieron otros nombres."},
+  {"tipo": "foto", "foto": "medios/2026-12-30-reyes/pfreyes_pbf_5830698.jpg", "foco": 0.5, "num": "5", "titulo": "Lo que sí cuenta", "texto": "Que llegaron siguiendo una estrella hasta Belén y que traían oro, incienso y mirra."}
+ ],
+ "cierre": {"titulo": "¿Lo sabías?", "texto": "Guárdalo y cuéntalo en la cabalgata"}}

@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-30-diciembre",
+ "audio": "audio/2026-12-30-diciembre2",
+ "musica": "medios/musica/Carpe_Diem.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "desde_frase": 0,
+   "fotos": [
+    "medios/2026-12-30-diciembre/pfcalendario_pbf_4675587.jpg",
+    "medios/2026-12-30-diciembre/pfcalendario_pbf_4675587.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.4
+   ],
+   "cajas": [
+    "DICIEMBRE",
+    "SIGNIFICA DÉCIMO"
+   ],
+   "pastilla": "Y ES EL MES 12",
+   "pastilla_frase": 0
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 1,
+   "fotos": [
+    "medios/2026-12-30-diciembre-hd/fasti.jpg",
+    "medios/2026-12-30-diciembre-hd/fasti.jpg"
+   ],
+   "focos": [
+    0.35,
+    0.7
+   ],
+   "titulo": "Empezaba en marzo",
+   "sub": "el calendario romano más antiguo, según la tradición"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 2,
+   "foto": "medios/2026-12-30-diciembre-hd/fasti_museo.jpg",
+   "foco": 0.3,
+   "cifra": "7 · 8 · 9 · 10",
+   "texto": "septiembre, octubre, noviembre y diciembre"
+  },
+  {
+   "tipo": "lugar",
+   "desde_frase": 3,
+   "fotos": [
+    "medios/2026-12-30-diciembre-hd/jano_busto.jpg",
+    "medios/2026-12-30-diciembre-hd/jano_busto.jpg"
+   ],
+   "focos": [
+    0.42,
+    0.55
+   ],
+   "titulo": "Jano",
+   "sub": "el dios de los comienzos, el de las dos caras"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 4,
+   "fotos": [
+    "medios/2026-12-30-diciembre/pfroma_pbf_4583598.jpg",
+    "medios/2026-12-30-diciembre/pfroma_pbf_537939.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "cifra": "153 a. C.",
+   "texto": "los cónsules de Roma empiezan el 1 de enero"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 5,
+   "fotos": [
+    "medios/2026-12-30-diciembre-hd/denario.jpg",
+    "medios/2026-12-30-diciembre-hd/denario.jpg"
+   ],
+   "focos": [
+    0.3,
+    0.7
+   ],
+   "titulo": "Rumbo a Hispania",
+   "sub": "a la guerra contra Segeda, ciudad celtíbera"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 6,
+   "video": "medios/2026-12-30-diciembre/pvfuegos_pbv_134017.mp4",
+   "foco": 0.5,
+   "titulo": "Mañana se acaba",
+   "sub": "el décimo mes, aunque sea el doce"
+  },
+  {
+   "tipo": "cierre",
+   "desde_frase": 7,
+   "fotos": [
+    "medios/2026-12-30-diciembre/pfuvas_pbf_6897648.jpg",
+    "medios/2026-12-30-diciembre/pfcalendario_pbf_3899977.jpg"
+   ],
+   "titulo": "NOCHEVIEJA",
+   "sub": [
+    "cuéntalo",
+    "en la cena"
+   ],
+   "pastilla": "GUÁRDALO",
+   "pastilla_frase": 7
+  }
+ ]
+}
