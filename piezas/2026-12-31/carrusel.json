@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-31-campanadas",
+ "seccion": "NOCHEVIEJA",
+ "portada": {
+  "foto": "medios/2026-12-31-nochevieja/pftanger_pbf_5035292.jpg",
+  "foco": 0.5,
+  "pastilla": "NOCHEVIEJA",
+  "titulo": "En Tánger, el año llega una hora más tarde",
+  "sub": "La vuelta al mundo de las campanadas, en hora del Campo"
+ },
+ "laminas": [
+  {
+   "tipo": "dato",
+   "cifra": "11:00",
+   "titulo": "Kiritimati, la primera",
+   "texto": "Esta isla de Kiribati, en mitad del Pacífico, estrena 2027 a las once de la mañana de aquí.",
+   "fondo": "verde"
+  },
+  {
+   "tipo": "foto",
+   "foto": "medios/2026-12-31-nochevieja/pfauckland_pbf_461707.jpg",
+   "foco": 0.5,
+   "titulo": "Auckland, a las 12:00",
+   "texto": "Nueva Zelanda es de los primeros en recibirlo: justo al mediodía del Campo."
+  },
+  {
+   "tipo": "foto",
+   "foto": "medios/2026-12-31-nochevieja/pfsydney_pbf_4079191.jpg",
+   "foco": 0.5,
+   "titulo": "Sídney, a las 14:00",
+   "texto": "Cuando aquí estamos con la sobremesa, en Australia ya es año nuevo."
+  },
+  {
+   "tipo": "foto",
+   "foto": "medios/2026-12-17-plazaalta-hd/luces.jpg",
+   "foco": 0.5,
+   "titulo": "El Campo, a las 00:00",
+   "texto": "Algeciras, La Línea, Tarifa, Gibraltar y Ceuta lo reciben a la vez, con las campanadas."
+  },
+  {
+   "tipo": "foto",
+   "foto": "medios/2026-12-31-nochevieja/pftanger_pbf_2885105.jpg",
+   "foco": 0.5,
+   "titulo": "Tánger, a la 01:00",
+   "texto": "Marruecos volvió en septiembre a la hora GMT. Al otro lado del Estrecho llega una hora después, igual que en Canarias y Portugal."
+  },
+  {
+   "tipo": "dato",
+   "cifra": "12:00",
+   "titulo": "Los últimos, ya el día 1",
+   "texto": "Samoa Americana y Niue, en el Pacífico, lo reciben a mediodía de Año Nuevo. A las 13:00, dos islas sin habitantes cierran la vuelta.",
+   "fondo": "verde"
+  }
+ ],
+ "cierre": {
+  "titulo": "¿Lo sabías?",
+  "texto": "Guárdalo y cuéntalo esta noche en la mesa"
+ }
+}

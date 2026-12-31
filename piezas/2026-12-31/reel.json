@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-31-palabras",
+ "audio": "audio/2026-12-31-palabras",
+ "musica": "medios/musica/Funky_Chunk.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "desde_frase": 0,
+   "video": "medios/2026-12-31-nochevieja/pvbrindis_pbv_100370.mp4",
+   "foco": 0.5,
+   "cajas": [
+    "3 PALABRAS",
+    "DE ESTA NOCHE"
+   ],
+   "pastilla": "QUE VIENEN DE FUERA",
+   "pastilla_frase": 0
+  },
+  {
+   "tipo": "lugar",
+   "desde_frase": 1,
+   "video": "medios/2026-12-31-nochevieja/pvconfeti_pbv_121983.mp4",
+   "foco": 0.5,
+   "num": "1",
+   "titulo": "Confeti",
+   "sub": "viene del italiano"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 2,
+   "fotos": [
+    "medios/2026-12-31-nochevieja/confites_wc_2763329.jpg",
+    "medios/2026-12-31-nochevieja/pfpeladillas_pbf_2092583.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "cifra": "CONFETTI",
+   "texto": "en italiano, los confites"
+  },
+  {
+   "tipo": "lugar",
+   "desde_frase": 3,
+   "foto": "medios/2026-12-31-nochevieja/pfcopas_pbf_1283608.jpg",
+   "foco": 0.5,
+   "num": "2",
+   "titulo": "Brindis",
+   "sub": "viene del alemán"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 4,
+   "fotos": [
+    "medios/2026-12-31-nochevieja/pfcopas_pbf_6688901.jpg",
+    "medios/2026-12-31-nochevieja/pfcopas_pbf_1071356.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "cifra": "TE LO OFREZCO",
+   "texto": "lo que se decía al levantar la copa"
+  },
+  {
+   "tipo": "lugar",
+   "desde_frase": 5,
+   "foto": "medios/2026-12-31-nochevieja/enagua_wc_59491552.jpg",
+   "foco": 0.5,
+   "num": "3",
+   "titulo": "Cotillón",
+   "sub": "viene del francés"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 6,
+   "fotos": [
+    "medios/2026-12-31-nochevieja/enagua_wc_59490541.jpg",
+    "medios/2026-12-31-nochevieja/enagua_wc_59491552.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "cifra": "COTILLON",
+   "texto": "en francés: una enagua, y después un baile"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 7,
+   "titulo": "Y hoy, la fiesta",
+   "sub": "de la última noche del año",
+   "video": "medios/2026-12-31-nochevieja/pvconfeti_pbv_122003.mp4",
+   "foco": 0.5
+  },
+  {
+   "tipo": "cierre",
+   "desde_frase": 8,
+   "titulo": "NOCHEVIEJA",
+   "sub": [
+    "suéltalo",
+    "en la cena"
+   ],
+   "pastilla": "GUÁRDALO",
+   "pastilla_frase": 8,
+   "fotos": [
+    "medios/2026-12-31-nochevieja/pfconfeti_pbf_2571539.jpg",
+    "medios/2026-12-31-nochevieja/pfcopas_pbf_6688901.jpg"
+   ]
+  }
+ ]
+}
