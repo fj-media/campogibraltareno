@@ -1,0 +1,406 @@
+{
+ "parecido": 0.969,
+ "transcripcion": "Esta noche vas a decir tres palabras que vienen de fuera. La primera, confetti. En italiano, confetti son los confites, los dulces que se tiraban en carnaval. La segunda, brindis. Viene del alemán de una frase que se decía al levantar la copa, te lo ofrezco. Y la tercera, cotillón. En francés, cotillón era una en agua y acabó dando nombre a un baile. Hoy es el nombre de la fiesta de esta noche. Guárdalo y suéltalo en la cena.",
+ "palabras": [
+  {
+   "p": "Esta",
+   "ini": 0.0,
+   "fin": 0.6
+  },
+  {
+   "p": "noche",
+   "ini": 0.6,
+   "fin": 0.92
+  },
+  {
+   "p": "vas",
+   "ini": 0.92,
+   "fin": 1.46
+  },
+  {
+   "p": "a",
+   "ini": 1.46,
+   "fin": 1.62
+  },
+  {
+   "p": "decir",
+   "ini": 1.62,
+   "fin": 1.92
+  },
+  {
+   "p": "tres",
+   "ini": 1.92,
+   "fin": 2.34
+  },
+  {
+   "p": "palabras",
+   "ini": 2.34,
+   "fin": 2.8
+  },
+  {
+   "p": "que",
+   "ini": 2.8,
+   "fin": 3.18
+  },
+  {
+   "p": "vienen",
+   "ini": 3.18,
+   "fin": 3.44
+  },
+  {
+   "p": "de",
+   "ini": 3.44,
+   "fin": 3.64
+  },
+  {
+   "p": "fuera.",
+   "ini": 3.64,
+   "fin": 3.92
+  },
+  {
+   "p": "La",
+   "ini": 6.06,
+   "fin": 6.84
+  },
+  {
+   "p": "primera,",
+   "ini": 6.84,
+   "fin": 7.1
+  },
+  {
+   "p": "confetti.",
+   "ini": 7.6,
+   "fin": 8.08
+  },
+  {
+   "p": "En",
+   "ini": 9.68,
+   "fin": 10.46
+  },
+  {
+   "p": "italiano,",
+   "ini": 10.46,
+   "fin": 10.78
+  },
+  {
+   "p": "confetti",
+   "ini": 11.36,
+   "fin": 11.78
+  },
+  {
+   "p": "son",
+   "ini": 11.78,
+   "fin": 12.24
+  },
+  {
+   "p": "los",
+   "ini": 12.24,
+   "fin": 12.42
+  },
+  {
+   "p": "confites,",
+   "ini": 12.42,
+   "fin": 12.94
+  },
+  {
+   "p": "los",
+   "ini": 13.42,
+   "fin": 13.56
+  },
+  {
+   "p": "dulces",
+   "ini": 13.56,
+   "fin": 13.96
+  },
+  {
+   "p": "que",
+   "ini": 13.96,
+   "fin": 14.16
+  },
+  {
+   "p": "se",
+   "ini": 14.16,
+   "fin": 14.3
+  },
+  {
+   "p": "tiraban",
+   "ini": 14.3,
+   "fin": 14.64
+  },
+  {
+   "p": "en",
+   "ini": 14.64,
+   "fin": 14.8
+  },
+  {
+   "p": "carnaval.",
+   "ini": 14.8,
+   "fin": 15.24
+  },
+  {
+   "p": "La",
+   "ini": 16.62,
+   "fin": 17.22
+  },
+  {
+   "p": "segunda,",
+   "ini": 17.22,
+   "fin": 17.62
+  },
+  {
+   "p": "brindis.",
+   "ini": 18.14,
+   "fin": 18.58
+  },
+  {
+   "p": "Viene",
+   "ini": 20.36,
+   "fin": 20.82
+  },
+  {
+   "p": "del",
+   "ini": 20.82,
+   "fin": 21.0
+  },
+  {
+   "p": "alemán",
+   "ini": 21.0,
+   "fin": 21.36
+  },
+  {
+   "p": "de",
+   "ini": 21.36,
+   "fin": 21.76
+  },
+  {
+   "p": "una",
+   "ini": 21.76,
+   "fin": 21.96
+  },
+  {
+   "p": "frase",
+   "ini": 21.96,
+   "fin": 22.22
+  },
+  {
+   "p": "que",
+   "ini": 22.22,
+   "fin": 22.5
+  },
+  {
+   "p": "se",
+   "ini": 22.5,
+   "fin": 22.64
+  },
+  {
+   "p": "decía",
+   "ini": 22.64,
+   "fin": 23.02
+  },
+  {
+   "p": "al",
+   "ini": 23.02,
+   "fin": 23.2
+  },
+  {
+   "p": "levantar",
+   "ini": 23.2,
+   "fin": 23.62
+  },
+  {
+   "p": "la",
+   "ini": 23.62,
+   "fin": 23.74
+  },
+  {
+   "p": "copa,",
+   "ini": 23.74,
+   "fin": 24.06
+  },
+  {
+   "p": "te",
+   "ini": 24.44,
+   "fin": 24.54
+  },
+  {
+   "p": "lo",
+   "ini": 24.54,
+   "fin": 24.72
+  },
+  {
+   "p": "ofrezco.",
+   "ini": 24.72,
+   "fin": 25.24
+  },
+  {
+   "p": "Y",
+   "ini": 26.5,
+   "fin": 27.1
+  },
+  {
+   "p": "la",
+   "ini": 27.1,
+   "fin": 27.22
+  },
+  {
+   "p": "tercera,",
+   "ini": 27.22,
+   "fin": 27.64
+  },
+  {
+   "p": "cotillón.",
+   "ini": 28.02,
+   "fin": 28.46
+  },
+  {
+   "p": "En",
+   "ini": 29.98,
+   "fin": 30.42
+  },
+  {
+   "p": "francés,",
+   "ini": 30.42,
+   "fin": 31.0
+  },
+  {
+   "p": "cotillón",
+   "ini": 31.24,
+   "fin": 31.74
+  },
+  {
+   "p": "era",
+   "ini": 31.74,
+   "fin": 32.04
+  },
+  {
+   "p": "una",
+   "ini": 32.04,
+   "fin": 32.26
+  },
+  {
+   "p": "en",
+   "ini": 32.26,
+   "fin": 32.42
+  },
+  {
+   "p": "agua",
+   "ini": 32.42,
+   "fin": 32.64
+  },
+  {
+   "p": "y",
+   "ini": 32.64,
+   "fin": 33.12
+  },
+  {
+   "p": "acabó",
+   "ini": 33.12,
+   "fin": 33.5
+  },
+  {
+   "p": "dando",
+   "ini": 33.5,
+   "fin": 33.68
+  },
+  {
+   "p": "nombre",
+   "ini": 33.68,
+   "fin": 34.04
+  },
+  {
+   "p": "a",
+   "ini": 34.04,
+   "fin": 34.24
+  },
+  {
+   "p": "un",
+   "ini": 34.24,
+   "fin": 34.36
+  },
+  {
+   "p": "baile.",
+   "ini": 34.36,
+   "fin": 34.66
+  },
+  {
+   "p": "Hoy",
+   "ini": 35.4,
+   "fin": 35.6
+  },
+  {
+   "p": "es",
+   "ini": 35.6,
+   "fin": 36.02
+  },
+  {
+   "p": "el",
+   "ini": 36.02,
+   "fin": 36.16
+  },
+  {
+   "p": "nombre",
+   "ini": 36.16,
+   "fin": 36.44
+  },
+  {
+   "p": "de",
+   "ini": 36.44,
+   "fin": 36.62
+  },
+  {
+   "p": "la",
+   "ini": 36.62,
+   "fin": 36.72
+  },
+  {
+   "p": "fiesta",
+   "ini": 36.72,
+   "fin": 37.1
+  },
+  {
+   "p": "de",
+   "ini": 37.1,
+   "fin": 37.26
+  },
+  {
+   "p": "esta",
+   "ini": 37.26,
+   "fin": 37.5
+  },
+  {
+   "p": "noche.",
+   "ini": 37.5,
+   "fin": 37.8
+  },
+  {
+   "p": "Guárdalo",
+   "ini": 39.2,
+   "fin": 39.78
+  },
+  {
+   "p": "y",
+   "ini": 39.78,
+   "fin": 40.26
+  },
+  {
+   "p": "suéltalo",
+   "ini": 40.26,
+   "fin": 40.78
+  },
+  {
+   "p": "en",
+   "ini": 40.78,
+   "fin": 40.94
+  },
+  {
+   "p": "la",
+   "ini": 40.94,
+   "fin": 41.06
+  },
+  {
+   "p": "cena.",
+   "ini": 41.06,
+   "fin": 41.22
+  }
+ ]
+}
