@@ -2,7 +2,7 @@
  "fecha": "2027-01-01",
  "municipios": {
   "Algeciras": {
-   "error": "HTTP Error 504: Gateway Timeout"
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   },
   "La Línea": {
    "error": "0"
@@ -10,43 +10,14 @@
   "San Roque": {
    "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   },
-  "Los Barrios": [
-   {
-    "fecha": "2026-12-31",
-    "tmax": 16,
-    "tmin": 8,
-    "cielo": "Despejado",
-    "lluvia_prob": 0,
-    "viento": "noroeste",
-    "viento_kmh": 15,
-    "rachas_kmh": 0
-   },
-   {
-    "fecha": "2027-01-01",
-    "tmax": 16,
-    "tmin": 5,
-    "cielo": "Despejado",
-    "lluvia_prob": 0,
-    "viento": "noroeste",
-    "viento_kmh": 20,
-    "rachas_kmh": 35
-   },
-   {
-    "fecha": "2027-01-02",
-    "tmax": 18,
-    "tmin": 8,
-    "cielo": "Nuboso con lluvia",
-    "lluvia_prob": 100,
-    "viento": "poniente (oeste)",
-    "viento_kmh": 30,
-    "rachas_kmh": 50
-   }
-  ],
+  "Los Barrios": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
   "Tarifa": {
    "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   },
   "Castellar": {
-   "error": "0"
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   },
   "Jimena": {
    "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
@@ -54,5 +25,5 @@
  },
  "avisos": [],
  "resumen": [],
- "avisos_error": "The read operation timed out"
+ "avisos_error": "HTTP Error 504: Gateway Timeout"
 }
