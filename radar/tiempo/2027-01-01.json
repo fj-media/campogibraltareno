@@ -2,16 +2,16 @@
  "fecha": "2027-01-01",
  "municipios": {
   "Algeciras": {
-   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+   "error": "HTTP Error 500: Internal Server Error"
   },
   "La Línea": {
-   "error": "0"
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   },
   "San Roque": {
-   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+   "error": "HTTP Error 500: Internal Server Error"
   },
   "Los Barrios": {
-   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+   "error": "HTTP Error 500: Internal Server Error"
   },
   "Tarifa": {
    "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
