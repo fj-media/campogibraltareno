@@ -2,28 +2,28 @@
  "fecha": "2027-01-01",
  "municipios": {
   "Algeciras": {
-   "error": "HTTP Error 502: Bad Gateway"
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   },
   "La Línea": {
-   "error": "HTTP Error 502: Bad Gateway"
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   },
   "San Roque": {
-   "error": "HTTP Error 502: Bad Gateway"
+   "error": "HTTP Error 500: Internal Server Error"
   },
   "Los Barrios": {
-   "error": "HTTP Error 502: Bad Gateway"
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   },
   "Tarifa": {
-   "error": "HTTP Error 502: Bad Gateway"
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   },
   "Castellar": {
-   "error": "HTTP Error 502: Bad Gateway"
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   },
   "Jimena": {
-   "error": "HTTP Error 502: Bad Gateway"
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
   }
  },
  "avisos": [],
  "resumen": [],
- "avisos_error": "HTTP Error 502: Bad Gateway"
+ "avisos_error": "HTTP Error 504: Gateway Timeout"
 }
