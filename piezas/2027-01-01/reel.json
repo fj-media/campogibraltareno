@@ -1,0 +1,126 @@
+{
+ "id": "2027-01-01-pista",
+ "audio": "audio/2027-01-01-pista-gibraltar",
+ "musica": "medios/musica/Nonstop.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "desde_frase": 0,
+   "fotos": [
+    "medios/2027-01-01-pista2/runway_wc_152275868.jpg",
+    "medios/2027-01-01-pista2/runway_wc_119565627.jpg"
+   ],
+   "focos": [
+    0.45,
+    0.5
+   ],
+   "cajas": [
+    "SE CRUZA A PIE",
+    "UNA PISTA DE AVIONES"
+   ],
+   "pastilla": "ESTÁ EN GIBRALTAR",
+   "pastilla_frase": 0
+  },
+  {
+   "tipo": "lugar",
+   "desde_frase": 1,
+   "fotos": [
+    "medios/2027-01-01-pista2/runway_wc_119565825.jpg",
+    "medios/2027-01-01-pista2/runway_wc_152275868.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.7
+   ],
+   "titulo": "Avenida Winston Churchill",
+   "sub": "cruza la pista de lado a lado"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 2,
+   "foto": "medios/2027-01-01-pista2/runway_wc_119565825.jpg",
+   "foco": 0.88,
+   "titulo": "Antes, también los coches"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 3,
+   "fotos": [
+    "medios/2027-01-01-pista2/gibairport_wc_39748053.jpg",
+    "medios/2027-01-01-pista2/runway_wc_40357050.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "cifra": "BARRERAS",
+   "texto": "como en un paso a nivel"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 4,
+   "fotos": [
+    "medios/2027-01-01-pista2/runway_wc_111600038.jpg",
+    "medios/2027-01-01-pista2/runway_wc_119565627.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "cifra": "2023",
+   "texto": "los coches, ya por un túnel"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 5,
+   "fotos": [
+    "medios/2027-01-01-pista2/runway_wc_152275868.jpg",
+    "medios/2027-01-01-pista2/gibairport_wc_134071956.jpg"
+   ],
+   "focos": [
+    0.3,
+    0.5
+   ],
+   "titulo": "A pie o en bici, se sigue cruzando"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 6,
+   "foto": "medios/2027-01-01-pista2/gibairport_wc_119359990.jpg",
+   "foco": 0.5,
+   "cifra": "1.800 M",
+   "texto": "casi: lo que mide la pista"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 7,
+   "fotos": [
+    "medios/2027-01-01-pista2/runway_wc_119565627.jpg",
+    "medios/2027-01-01-pista/pfgibraltar_pbf_7137959.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "titulo": "Ganada al mar",
+   "sub": "con la roca de los túneles del Peñón"
+  },
+  {
+   "tipo": "cierre",
+   "desde_frase": 8,
+   "titulo": "GIBRALTAR",
+   "sub": [
+    "una pista",
+    "que se cruza a pie"
+   ],
+   "pastilla": "GUÁRDALO",
+   "pastilla_frase": 8,
+   "fotos": [
+    "medios/2027-01-01-pista/pfgibraltar_pbf_3758479.jpg",
+    "medios/2027-01-01-pista2/gibairport_wc_135167359.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"id": "2027-01-01-historias", "fecha": "2027-01-01", "stories": [
+ {"tipo": "adelanto", "portada": "salida/2027-01-01-pista/portada.jpg", "hora": "10:00", "texto": "La pista que se cruza a pie. Hoy a las 10:00", "foto": "medios/2027-01-01-pista2/runway_wc_40357050.jpg"},
+ {"tipo": "adelanto", "portada": "salida/2027-01-01-reyes/lamina_01_3x4.jpg", "hora": "12:00", "texto": "Cuenta atrás para Reyes. A las 12:00", "foto": "medios/2027-01-01-reyes/pfcamellos_pbf_5271734.jpg"},
+ {"tipo": "cta", "foto": "medios/2026-12-13-palmones-hd/bahia.jpg", "texto": "Feliz 2027. Cada día, un rincón, una historia o una costumbre del Campo de Gibraltar"}
+]}

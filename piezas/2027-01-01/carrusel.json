@@ -1,0 +1,52 @@
+{
+ "id": "2027-01-01-reyes",
+ "seccion": "REYES",
+ "portada": {
+  "foto": "medios/2027-01-01-reyes/reyesfig_wc_42395092.jpg",
+  "foco": 0.63,
+  "pastilla": "CUENTA ATRÁS",
+  "titulo": "Lo que hacemos la noche de Reyes, y de dónde viene",
+  "sub": "Cinco costumbres para esperar a sus majestades"
+ },
+ "laminas": [
+  {
+   "tipo": "foto",
+   "foto": "medios/2027-01-01-reyes/alcoy_wc_133512411.jpg",
+   "foco": 0.5,
+   "titulo": "La cabalgata más antigua",
+   "texto": "Es la de Alcoy: ya aparece en 1866 y sale sin falta desde 1885. Sus pajes suben los regalos a los balcones por escaleras largas."
+  },
+  {
+   "tipo": "dato",
+   "cifra": "ZAPATOS",
+   "titulo": "Limpios y junto al árbol",
+   "texto": "La víspera, los niños los dejan limpios al pie del árbol. De dónde viene la costumbre no está claro: hay varias versiones.",
+   "fondo": "verde"
+  },
+  {
+   "tipo": "foto",
+   "foto": "medios/2027-01-01-reyes/pfcamellos_pbf_5271734.jpg",
+   "foco": 0.5,
+   "titulo": "Agua para los camellos",
+   "texto": "Y algo para los Reyes, como un poco de turrón: en muchas casas se les deja un detalle para el camino."
+  },
+  {
+   "tipo": "dato",
+   "cifra": "CARBÓN",
+   "titulo": "Para quien se ha portado mal",
+   "texto": "Esa es la amenaza de cada año. Pero el carbón de Reyes de verdad es un dulce: azúcar teñido de negro.",
+   "fondo": "verde"
+  },
+  {
+   "tipo": "dato",
+   "cifra": "1900",
+   "titulo": "Y en Algeciras, latas",
+   "texto": "La víspera, los niños arrastran latas atadas a un cordel para llamar la atención de los Reyes. Según Correos, la costumbre nació en 1900.",
+   "fondo": "arena"
+  }
+ ],
+ "cierre": {
+  "titulo": "¿Y en tu casa qué se les deja?",
+  "texto": "Guárdalo y cuéntanoslo en comentarios"
+ }
+}
