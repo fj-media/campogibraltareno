@@ -25,5 +25,5 @@
  },
  "avisos": [],
  "resumen": [],
- "avisos_error": "HTTP Error 504: Gateway Timeout"
+ "avisos_error": "The read operation timed out"
 }
