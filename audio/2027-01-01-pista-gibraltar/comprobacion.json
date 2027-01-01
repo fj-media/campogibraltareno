@@ -1,0 +1,511 @@
+{
+ "parecido": 0.99,
+ "transcripcion": "En Gibraltar puedes cruzar andando una pista de aterrizaje. La avenida Winston Churchill la atraviesa de lado a lado. Durante décadas, por ahí pasaban también los coches. Cuando llegaba un avión, bajaban las barreras, como en un paso a nivel. En marzo de 2023 se abrió un túnel y los coches van ya por debajo. Pero a pie, en bici o en patinete, se sigue cruzando la pista. Mide casi 1 .800 metros y se alargó sobre el mar con la roca que sacaron al excavar los túneles del peñón. Guárdalo para tu próxima visita y síguenos para más del campo.",
+ "palabras": [
+  {
+   "p": "En",
+   "ini": 0.0,
+   "fin": 0.5
+  },
+  {
+   "p": "Gibraltar",
+   "ini": 0.5,
+   "fin": 1.12
+  },
+  {
+   "p": "puedes",
+   "ini": 1.12,
+   "fin": 1.76
+  },
+  {
+   "p": "cruzar",
+   "ini": 1.76,
+   "fin": 2.2
+  },
+  {
+   "p": "andando",
+   "ini": 2.2,
+   "fin": 2.62
+  },
+  {
+   "p": "una",
+   "ini": 2.62,
+   "fin": 2.94
+  },
+  {
+   "p": "pista",
+   "ini": 2.94,
+   "fin": 3.3
+  },
+  {
+   "p": "de",
+   "ini": 3.3,
+   "fin": 3.5
+  },
+  {
+   "p": "aterrizaje.",
+   "ini": 3.5,
+   "fin": 4.08
+  },
+  {
+   "p": "La",
+   "ini": 4.7,
+   "fin": 5.14
+  },
+  {
+   "p": "avenida",
+   "ini": 5.14,
+   "fin": 5.56
+  },
+  {
+   "p": "Winston",
+   "ini": 5.56,
+   "fin": 5.98
+  },
+  {
+   "p": "Churchill",
+   "ini": 5.98,
+   "fin": 6.5
+  },
+  {
+   "p": "la",
+   "ini": 6.5,
+   "fin": 7.1
+  },
+  {
+   "p": "atraviesa",
+   "ini": 7.1,
+   "fin": 7.72
+  },
+  {
+   "p": "de",
+   "ini": 7.72,
+   "fin": 7.82
+  },
+  {
+   "p": "lado",
+   "ini": 7.82,
+   "fin": 8.08
+  },
+  {
+   "p": "a",
+   "ini": 8.08,
+   "fin": 8.2
+  },
+  {
+   "p": "lado.",
+   "ini": 8.2,
+   "fin": 8.44
+  },
+  {
+   "p": "Durante",
+   "ini": 9.12,
+   "fin": 9.62
+  },
+  {
+   "p": "décadas,",
+   "ini": 9.62,
+   "fin": 10.04
+  },
+  {
+   "p": "por",
+   "ini": 10.44,
+   "fin": 10.56
+  },
+  {
+   "p": "ahí",
+   "ini": 10.56,
+   "fin": 10.74
+  },
+  {
+   "p": "pasaban",
+   "ini": 10.74,
+   "fin": 11.14
+  },
+  {
+   "p": "también",
+   "ini": 11.14,
+   "fin": 11.5
+  },
+  {
+   "p": "los",
+   "ini": 11.5,
+   "fin": 11.72
+  },
+  {
+   "p": "coches.",
+   "ini": 11.72,
+   "fin": 12.02
+  },
+  {
+   "p": "Cuando",
+   "ini": 12.74,
+   "fin": 12.96
+  },
+  {
+   "p": "llegaba",
+   "ini": 12.96,
+   "fin": 13.32
+  },
+  {
+   "p": "un",
+   "ini": 13.32,
+   "fin": 13.5
+  },
+  {
+   "p": "avión,",
+   "ini": 13.5,
+   "fin": 13.74
+  },
+  {
+   "p": "bajaban",
+   "ini": 14.14,
+   "fin": 14.48
+  },
+  {
+   "p": "las",
+   "ini": 14.48,
+   "fin": 14.66
+  },
+  {
+   "p": "barreras,",
+   "ini": 14.66,
+   "fin": 15.02
+  },
+  {
+   "p": "como",
+   "ini": 15.34,
+   "fin": 15.54
+  },
+  {
+   "p": "en",
+   "ini": 15.54,
+   "fin": 15.7
+  },
+  {
+   "p": "un",
+   "ini": 15.7,
+   "fin": 15.8
+  },
+  {
+   "p": "paso",
+   "ini": 15.8,
+   "fin": 16.02
+  },
+  {
+   "p": "a",
+   "ini": 16.02,
+   "fin": 16.14
+  },
+  {
+   "p": "nivel.",
+   "ini": 16.14,
+   "fin": 16.3
+  },
+  {
+   "p": "En",
+   "ini": 17.22,
+   "fin": 17.48
+  },
+  {
+   "p": "marzo",
+   "ini": 17.48,
+   "fin": 17.8
+  },
+  {
+   "p": "de",
+   "ini": 17.8,
+   "fin": 17.92
+  },
+  {
+   "p": "2023",
+   "ini": 17.92,
+   "fin": 18.62
+  },
+  {
+   "p": "se",
+   "ini": 18.62,
+   "fin": 19.1
+  },
+  {
+   "p": "abrió",
+   "ini": 19.1,
+   "fin": 19.34
+  },
+  {
+   "p": "un",
+   "ini": 19.34,
+   "fin": 19.52
+  },
+  {
+   "p": "túnel",
+   "ini": 19.52,
+   "fin": 19.74
+  },
+  {
+   "p": "y",
+   "ini": 19.74,
+   "fin": 20.24
+  },
+  {
+   "p": "los",
+   "ini": 20.24,
+   "fin": 20.38
+  },
+  {
+   "p": "coches",
+   "ini": 20.38,
+   "fin": 20.7
+  },
+  {
+   "p": "van",
+   "ini": 20.7,
+   "fin": 20.96
+  },
+  {
+   "p": "ya",
+   "ini": 20.96,
+   "fin": 21.12
+  },
+  {
+   "p": "por",
+   "ini": 21.12,
+   "fin": 21.26
+  },
+  {
+   "p": "debajo.",
+   "ini": 21.26,
+   "fin": 21.6
+  },
+  {
+   "p": "Pero",
+   "ini": 22.16,
+   "fin": 22.44
+  },
+  {
+   "p": "a",
+   "ini": 22.44,
+   "fin": 22.56
+  },
+  {
+   "p": "pie,",
+   "ini": 22.56,
+   "fin": 22.74
+  },
+  {
+   "p": "en",
+   "ini": 23.08,
+   "fin": 23.24
+  },
+  {
+   "p": "bici",
+   "ini": 23.24,
+   "fin": 23.58
+  },
+  {
+   "p": "o",
+   "ini": 23.58,
+   "fin": 23.82
+  },
+  {
+   "p": "en",
+   "ini": 23.82,
+   "fin": 23.94
+  },
+  {
+   "p": "patinete,",
+   "ini": 23.94,
+   "fin": 24.4
+  },
+  {
+   "p": "se",
+   "ini": 24.82,
+   "fin": 24.92
+  },
+  {
+   "p": "sigue",
+   "ini": 24.92,
+   "fin": 25.16
+  },
+  {
+   "p": "cruzando",
+   "ini": 25.16,
+   "fin": 25.58
+  },
+  {
+   "p": "la",
+   "ini": 25.58,
+   "fin": 25.7
+  },
+  {
+   "p": "pista.",
+   "ini": 25.7,
+   "fin": 25.96
+  },
+  {
+   "p": "Mide",
+   "ini": 26.66,
+   "fin": 27.0
+  },
+  {
+   "p": "casi",
+   "ini": 27.0,
+   "fin": 27.28
+  },
+  {
+   "p": "1",
+   "ini": 27.28,
+   "fin": 27.58
+  },
+  {
+   "p": ".800",
+   "ini": 27.58,
+   "fin": 27.92
+  },
+  {
+   "p": "metros",
+   "ini": 27.92,
+   "fin": 28.42
+  },
+  {
+   "p": "y",
+   "ini": 28.42,
+   "fin": 29.32
+  },
+  {
+   "p": "se",
+   "ini": 29.32,
+   "fin": 29.48
+  },
+  {
+   "p": "alargó",
+   "ini": 29.48,
+   "fin": 29.84
+  },
+  {
+   "p": "sobre",
+   "ini": 29.84,
+   "fin": 30.04
+  },
+  {
+   "p": "el",
+   "ini": 30.04,
+   "fin": 30.2
+  },
+  {
+   "p": "mar",
+   "ini": 30.2,
+   "fin": 30.32
+  },
+  {
+   "p": "con",
+   "ini": 30.32,
+   "fin": 30.74
+  },
+  {
+   "p": "la",
+   "ini": 30.74,
+   "fin": 30.88
+  },
+  {
+   "p": "roca",
+   "ini": 30.88,
+   "fin": 31.12
+  },
+  {
+   "p": "que",
+   "ini": 31.12,
+   "fin": 31.24
+  },
+  {
+   "p": "sacaron",
+   "ini": 31.24,
+   "fin": 31.66
+  },
+  {
+   "p": "al",
+   "ini": 31.66,
+   "fin": 31.78
+  },
+  {
+   "p": "excavar",
+   "ini": 31.78,
+   "fin": 32.22
+  },
+  {
+   "p": "los",
+   "ini": 32.22,
+   "fin": 32.36
+  },
+  {
+   "p": "túneles",
+   "ini": 32.36,
+   "fin": 32.82
+  },
+  {
+   "p": "del",
+   "ini": 32.82,
+   "fin": 32.94
+  },
+  {
+   "p": "peñón.",
+   "ini": 32.94,
+   "fin": 33.38
+  },
+  {
+   "p": "Guárdalo",
+   "ini": 34.08,
+   "fin": 34.64
+  },
+  {
+   "p": "para",
+   "ini": 34.64,
+   "fin": 34.84
+  },
+  {
+   "p": "tu",
+   "ini": 34.84,
+   "fin": 35.0
+  },
+  {
+   "p": "próxima",
+   "ini": 35.0,
+   "fin": 35.28
+  },
+  {
+   "p": "visita",
+   "ini": 35.28,
+   "fin": 35.76
+  },
+  {
+   "p": "y",
+   "ini": 35.76,
+   "fin": 36.26
+  },
+  {
+   "p": "síguenos",
+   "ini": 36.26,
+   "fin": 36.62
+  },
+  {
+   "p": "para",
+   "ini": 36.62,
+   "fin": 36.88
+  },
+  {
+   "p": "más",
+   "ini": 36.88,
+   "fin": 37.1
+  },
+  {
+   "p": "del",
+   "ini": 37.1,
+   "fin": 37.24
+  },
+  {
+   "p": "campo.",
+   "ini": 37.24,
+   "fin": 37.46
+  }
+ ]
+}
