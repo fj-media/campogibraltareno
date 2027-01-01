@@ -1,0 +1,58 @@
+{
+ "fecha": "2027-01-01",
+ "municipios": {
+  "Algeciras": {
+   "error": "HTTP Error 500: Internal Server Error"
+  },
+  "La Línea": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
+  "San Roque": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
+  "Los Barrios": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
+  "Tarifa": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
+  "Castellar": [
+   {
+    "fecha": "2026-12-31",
+    "tmax": 16,
+    "tmin": 6,
+    "cielo": "Despejado",
+    "lluvia_prob": 0,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 10,
+    "rachas_kmh": 0
+   },
+   {
+    "fecha": "2027-01-01",
+    "tmax": 16,
+    "tmin": 4,
+    "cielo": "Despejado",
+    "lluvia_prob": 0,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 15,
+    "rachas_kmh": 0
+   },
+   {
+    "fecha": "2027-01-02",
+    "tmax": 17,
+    "tmin": 8,
+    "cielo": "Muy nuboso con lluvia",
+    "lluvia_prob": 100,
+    "viento": "poniente (oeste)",
+    "viento_kmh": 15,
+    "rachas_kmh": 0
+   }
+  ],
+  "Jimena": {
+   "error": "HTTP Error 502: Bad Gateway"
+  }
+ },
+ "avisos": [],
+ "resumen": [],
+ "avisos_error": "HTTP Error 502: Bad Gateway"
+}
