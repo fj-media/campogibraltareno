@@ -1,0 +1,11 @@
+{"id":"2027-01-02-torres","seccion":"HISTORIA",
+ "portada":{"foto":"medios/2027-01-02-torres2/entrerrios_wc_23713086.jpg","foco":0.5,"pastilla":"TORRES VIGÍA","titulo":"Cuando los piratas llegaban por mar, el Campo miraba desde estas torres","sub":"Siguen en pie: ¿sabes dónde?"},
+ "laminas":[
+  {"tipo":"foto","foto":"medios/2027-01-02-torres2/rocadillo_wc_51809297.jpg","foco":0.5,"titulo":"Una cadena de torres en la costa","texto":"Se levantaron sobre todo en el siglo XVI, con Felipe II, para defender la costa de los piratas berberiscos."},
+  {"tipo":"dato","cifra":"HUMO Y FUEGO","titulo":"Así daban la alarma","texto":"Columnas de humo de día y hogueras de noche. Cada torre repetía la señal de la anterior, y el aviso podía ir de Tarifa a Gibraltar.","fondo":"verde"},
+  {"tipo":"foto","foto":"medios/2027-01-02-torres2/entrerrios_wc_23713081.jpg","foco":0.5,"num":"1","titulo":"Torre de Entrerríos · Los Barrios","texto":"En Palmones, entre los ríos Palmones y Guadarranque. Del siglo XVI y de unos once metros de alto."},
+  {"tipo":"foto","foto":"medios/2027-01-02-torres2/rocadillo_wc_51809298.jpg","foco":0.5,"num":"2","titulo":"Torre del Rocadillo · San Roque","texto":"De finales del siglo XVI, pegada a la muralla romana de Carteia. Vigilaba la desembocadura del Guadarranque."},
+  {"tipo":"foto","foto":"medios/2027-01-02-torres/nueva_wc_21839830.jpg","foco":0.5,"num":"3","titulo":"Torre Nueva · La Línea","texto":"Una almenara del siglo XVI que sigue en pie en los límites de La Línea."},
+  {"tipo":"dato","cifra":"DE TARIFA A GIBRALTAR","titulo":"Hay muchas más","texto":"La del Fraile en Algeciras, la de Guadalmesí en Tarifa o la de Guadiaro en San Roque, entre otras.","fondo":"arena"}
+ ],
+ "cierre":{"titulo":"¿Cuál te pilla más cerca?","texto":"Guárdalo para tu próxima ruta y síguenos para más del Campo"}}

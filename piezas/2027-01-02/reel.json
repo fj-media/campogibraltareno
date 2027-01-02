@@ -1,0 +1,118 @@
+{
+ "id": "2027-01-02-mirra",
+ "audio": "audio/2027-01-02-mirra",
+ "musica": "medios/musica/Inspired.mp3",
+ "musica_desde": "auto",
+ "musica_vol": 0.7,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "desde_frase": 0,
+   "fotos": [
+    "medios/2027-01-02-mirra/pfmirra_pbf_4743197.jpg",
+    "medios/2027-01-02-mirra/pfmirra_pbf_6852617.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.45
+   ],
+   "cajas": [
+    "ORO, INCIENSO",
+    "Y MIRRA"
+   ],
+   "pastilla": "¿QUÉ ES LA MIRRA?",
+   "pastilla_frase": 0
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 1,
+   "fotos": [
+    "medios/2027-01-02-mirra/pfmirra_pbf_6050657.jpg",
+    "medios/2027-01-02-mirra/pfmirra_pbf_2736724.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "titulo": "La mirra es una resina",
+   "sub": "de árboles de Arabia y del Cuerno de África"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 2,
+   "foto": "medios/2027-01-02-mirra/pfmirra_pbf_6050657.jpg",
+   "foco": 0.25,
+   "titulo": "Un corte en la corteza",
+   "sub": "la resina brota y se endurece al aire"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 3,
+   "foto": "medios/2027-01-02-mirra/pfmirra_pbf_2736724.jpg",
+   "foco": 0.3,
+   "cifra": "AMARGA",
+   "texto": "eso significa su nombre en árabe"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 4,
+   "foto": "medios/2027-01-02-mirra/pfmirra_pbf_6050657.jpg",
+   "foco": 0.8,
+   "cifra": "EGIPTO",
+   "texto": "la usaba para embalsamar"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 5,
+   "foto": "medios/2027-01-02-mirra/pfincienso_pbf_1590063.jpg",
+   "foco": 0.5,
+   "titulo": "El incienso, otra resina",
+   "sub": "la del árbol del incienso"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 6,
+   "video": "medios/2027-01-02-mirra/pvresina_pbv_152306.mp4",
+   "foco": 0.5,
+   "titulo": "Lágrimas amarillentas",
+   "sub": "que huelen muy bien al arder"
+  },
+  {
+   "tipo": "dato",
+   "desde_frase": 7,
+   "foto": "medios/2027-01-02-mirra/pfincienso_pbf_210835.jpg",
+   "foco": 0.5,
+   "cifra": "OMÁN",
+   "texto": "un valle de estos árboles es Patrimonio Mundial"
+  },
+  {
+   "tipo": "texto",
+   "desde_frase": 8,
+   "fotos": [
+    "medios/2027-01-02-mirra/pfoman_pbf_4432360.jpg",
+    "medios/2027-01-02-mirra/pfincienso_pbf_4720736.jpg"
+   ],
+   "focos": [
+    0.5,
+    0.5
+   ],
+   "titulo": "Un comercio de primera",
+   "sub": "de los más importantes de la Antigüedad"
+  },
+  {
+   "tipo": "cierre",
+   "desde_frase": 9,
+   "fotos": [
+    "medios/2027-01-02-mirra/pfreyes_pbf_5830698.jpg",
+    "medios/2027-01-02-mirra/pfmirra_pbf_4743197.jpg"
+   ],
+   "titulo": "ORO, INCIENSO Y MIRRA",
+   "sub": [
+    "ya sabes qué son",
+    "para la noche de Reyes"
+   ],
+   "pastilla": "GUÁRDALO",
+   "pastilla_frase": 9
+  }
+ ]
+}

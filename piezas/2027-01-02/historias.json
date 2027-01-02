@@ -1,0 +1,5 @@
+{"id": "2027-01-02-historias", "fecha": "2027-01-02", "stories": [
+ {"tipo": "adelanto", "portada": "salida/2027-01-02-mirra/portada.jpg", "hora": "10:00", "texto": "¿Sabes qué es la mirra? Hoy a las 10:00", "foto": "medios/2027-01-02-mirra/pfmirra_pbf_6852617.jpg"},
+ {"tipo": "adelanto", "portada": "salida/2027-01-02-torres/lamina_01_3x4.jpg", "hora": "12:00", "texto": "Las torres que vigilaban el Campo. A las 12:00", "foto": "medios/2027-01-02-torres2/entrerrios_wc_21615591.jpg"},
+ {"tipo": "cta", "foto": "medios/2026-12-08-castellar-hd/embalse_atardecer.jpg", "texto": "Cada día, un rincón, una historia o una costumbre del Campo de Gibraltar"}
+]}
