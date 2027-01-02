@@ -1,0 +1,29 @@
+{
+ "fecha": "2027-01-02",
+ "municipios": {
+  "Algeciras": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
+  "La Línea": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
+  "San Roque": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
+  "Los Barrios": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
+  "Tarifa": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
+  "Castellar": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  },
+  "Jimena": {
+   "error": "{'descripcion': 'Error al obtener los datos', 'estado': 404}"
+  }
+ },
+ "avisos": [],
+ "resumen": [],
+ "avisos_error": "The read operation timed out"
+}
