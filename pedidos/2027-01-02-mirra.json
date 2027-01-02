@@ -1,0 +1,4 @@
+{"commons":[{"tag":"mirra","q":"myrrh resin Commiphora","n":10},{"tag":"incienso","q":"frankincense resin tears Boswellia","n":10},{"tag":"boswellia","q":"Boswellia sacra tree Oman","n":10},{"tag":"commiphora","q":"Commiphora myrrha tree","n":8},{"tag":"dawkah","q":"Wadi Dawkah frankincense","n":6},{"tag":"magos","q":"Adoration of the Magi painting","n":8}],
+ "pixabay_videos":[{"tag":"pvincienso","q":"incense smoke","n":6,"seg":10},{"tag":"pvresina","q":"frankincense","n":4,"seg":10}],
+ "pixabay_fotos":[{"tag":"pfmirra","q":"myrrh","n":6},{"tag":"pfincienso","q":"frankincense","n":8},{"tag":"pfreyes","q":"three kings","n":6},{"tag":"pfoman","q":"oman desert","n":6}],
+ "openverse":[{"tag":"ov_incienso","q":"frankincense tree Oman","n":10},{"tag":"ov_mirra","q":"myrrh resin","n":8}]}
