@@ -1,0 +1,566 @@
+{
+ "parecido": 0.991,
+ "transcripcion": "oro, incienso y mirra. ¿Sabrías decir qué es la mirra? Es una resina que sale de unos árboles pequeños de Arabia y del cuerno de África. Se hace un corte en la corteza, la resina brota y se endurece al aire. Su nombre viene del árabe y significa amarga. En el antiguo Egipto se usaba para embalsamar. El incienso es otra resina, la del árbol del incienso. Sale del tronco en lágrimas amarillentas que huelen muy bien al arder. En Oman un valle de estos árboles es patrimonio mundial y su comercio fue de los más importantes de la antigüidad. Guárdalo que en la noche de reyes alguien lo va a preguntar.",
+ "palabras": [
+  {
+   "p": "oro,",
+   "ini": 0.0,
+   "fin": 0.5
+  },
+  {
+   "p": "incienso",
+   "ini": 0.88,
+   "fin": 1.54
+  },
+  {
+   "p": "y",
+   "ini": 1.54,
+   "fin": 1.9
+  },
+  {
+   "p": "mirra.",
+   "ini": 1.9,
+   "fin": 2.32
+  },
+  {
+   "p": "¿Sabrías",
+   "ini": 2.9,
+   "fin": 3.44
+  },
+  {
+   "p": "decir",
+   "ini": 3.44,
+   "fin": 3.82
+  },
+  {
+   "p": "qué",
+   "ini": 3.82,
+   "fin": 4.1
+  },
+  {
+   "p": "es",
+   "ini": 4.1,
+   "fin": 4.28
+  },
+  {
+   "p": "la",
+   "ini": 4.28,
+   "fin": 4.44
+  },
+  {
+   "p": "mirra?",
+   "ini": 4.44,
+   "fin": 4.8
+  },
+  {
+   "p": "Es",
+   "ini": 5.68,
+   "fin": 5.92
+  },
+  {
+   "p": "una",
+   "ini": 5.92,
+   "fin": 6.12
+  },
+  {
+   "p": "resina",
+   "ini": 6.12,
+   "fin": 6.56
+  },
+  {
+   "p": "que",
+   "ini": 6.56,
+   "fin": 6.8
+  },
+  {
+   "p": "sale",
+   "ini": 6.8,
+   "fin": 7.06
+  },
+  {
+   "p": "de",
+   "ini": 7.06,
+   "fin": 7.24
+  },
+  {
+   "p": "unos",
+   "ini": 7.24,
+   "fin": 7.46
+  },
+  {
+   "p": "árboles",
+   "ini": 7.46,
+   "fin": 7.9
+  },
+  {
+   "p": "pequeños",
+   "ini": 7.9,
+   "fin": 8.54
+  },
+  {
+   "p": "de",
+   "ini": 8.54,
+   "fin": 8.74
+  },
+  {
+   "p": "Arabia",
+   "ini": 8.74,
+   "fin": 9.04
+  },
+  {
+   "p": "y",
+   "ini": 9.04,
+   "fin": 9.46
+  },
+  {
+   "p": "del",
+   "ini": 9.46,
+   "fin": 9.66
+  },
+  {
+   "p": "cuerno",
+   "ini": 9.66,
+   "fin": 10.02
+  },
+  {
+   "p": "de",
+   "ini": 10.02,
+   "fin": 10.12
+  },
+  {
+   "p": "África.",
+   "ini": 10.12,
+   "fin": 10.5
+  },
+  {
+   "p": "Se",
+   "ini": 11.26,
+   "fin": 11.5
+  },
+  {
+   "p": "hace",
+   "ini": 11.5,
+   "fin": 11.7
+  },
+  {
+   "p": "un",
+   "ini": 11.7,
+   "fin": 11.88
+  },
+  {
+   "p": "corte",
+   "ini": 11.88,
+   "fin": 12.24
+  },
+  {
+   "p": "en",
+   "ini": 12.24,
+   "fin": 12.3
+  },
+  {
+   "p": "la",
+   "ini": 12.3,
+   "fin": 12.42
+  },
+  {
+   "p": "corteza,",
+   "ini": 12.42,
+   "fin": 12.88
+  },
+  {
+   "p": "la",
+   "ini": 13.36,
+   "fin": 13.44
+  },
+  {
+   "p": "resina",
+   "ini": 13.44,
+   "fin": 13.84
+  },
+  {
+   "p": "brota",
+   "ini": 13.84,
+   "fin": 14.18
+  },
+  {
+   "p": "y",
+   "ini": 14.18,
+   "fin": 14.62
+  },
+  {
+   "p": "se",
+   "ini": 14.62,
+   "fin": 14.76
+  },
+  {
+   "p": "endurece",
+   "ini": 14.76,
+   "fin": 15.2
+  },
+  {
+   "p": "al",
+   "ini": 15.2,
+   "fin": 15.34
+  },
+  {
+   "p": "aire.",
+   "ini": 15.34,
+   "fin": 15.54
+  },
+  {
+   "p": "Su",
+   "ini": 16.42,
+   "fin": 16.54
+  },
+  {
+   "p": "nombre",
+   "ini": 16.54,
+   "fin": 16.82
+  },
+  {
+   "p": "viene",
+   "ini": 16.82,
+   "fin": 17.16
+  },
+  {
+   "p": "del",
+   "ini": 17.16,
+   "fin": 17.38
+  },
+  {
+   "p": "árabe",
+   "ini": 17.38,
+   "fin": 17.7
+  },
+  {
+   "p": "y",
+   "ini": 17.7,
+   "fin": 18.24
+  },
+  {
+   "p": "significa",
+   "ini": 18.24,
+   "fin": 18.86
+  },
+  {
+   "p": "amarga.",
+   "ini": 18.86,
+   "fin": 19.7
+  },
+  {
+   "p": "En",
+   "ini": 20.58,
+   "fin": 20.78
+  },
+  {
+   "p": "el",
+   "ini": 20.78,
+   "fin": 20.9
+  },
+  {
+   "p": "antiguo",
+   "ini": 20.9,
+   "fin": 21.3
+  },
+  {
+   "p": "Egipto",
+   "ini": 21.3,
+   "fin": 21.72
+  },
+  {
+   "p": "se",
+   "ini": 21.72,
+   "fin": 22.22
+  },
+  {
+   "p": "usaba",
+   "ini": 22.22,
+   "fin": 22.58
+  },
+  {
+   "p": "para",
+   "ini": 22.58,
+   "fin": 22.82
+  },
+  {
+   "p": "embalsamar.",
+   "ini": 22.82,
+   "fin": 23.42
+  },
+  {
+   "p": "El",
+   "ini": 24.28,
+   "fin": 24.52
+  },
+  {
+   "p": "incienso",
+   "ini": 24.52,
+   "fin": 25.06
+  },
+  {
+   "p": "es",
+   "ini": 25.06,
+   "fin": 25.24
+  },
+  {
+   "p": "otra",
+   "ini": 25.24,
+   "fin": 25.44
+  },
+  {
+   "p": "resina,",
+   "ini": 25.44,
+   "fin": 25.96
+  },
+  {
+   "p": "la",
+   "ini": 26.44,
+   "fin": 26.66
+  },
+  {
+   "p": "del",
+   "ini": 26.66,
+   "fin": 26.82
+  },
+  {
+   "p": "árbol",
+   "ini": 26.82,
+   "fin": 27.12
+  },
+  {
+   "p": "del",
+   "ini": 27.12,
+   "fin": 27.28
+  },
+  {
+   "p": "incienso.",
+   "ini": 27.28,
+   "fin": 27.96
+  },
+  {
+   "p": "Sale",
+   "ini": 28.44,
+   "fin": 28.92
+  },
+  {
+   "p": "del",
+   "ini": 28.92,
+   "fin": 29.14
+  },
+  {
+   "p": "tronco",
+   "ini": 29.14,
+   "fin": 29.54
+  },
+  {
+   "p": "en",
+   "ini": 29.54,
+   "fin": 29.68
+  },
+  {
+   "p": "lágrimas",
+   "ini": 29.68,
+   "fin": 30.14
+  },
+  {
+   "p": "amarillentas",
+   "ini": 30.14,
+   "fin": 30.96
+  },
+  {
+   "p": "que",
+   "ini": 30.96,
+   "fin": 31.14
+  },
+  {
+   "p": "huelen",
+   "ini": 31.14,
+   "fin": 31.5
+  },
+  {
+   "p": "muy",
+   "ini": 31.5,
+   "fin": 31.76
+  },
+  {
+   "p": "bien",
+   "ini": 31.76,
+   "fin": 32.0
+  },
+  {
+   "p": "al",
+   "ini": 32.0,
+   "fin": 32.18
+  },
+  {
+   "p": "arder.",
+   "ini": 32.18,
+   "fin": 32.46
+  },
+  {
+   "p": "En",
+   "ini": 33.2,
+   "fin": 33.4
+  },
+  {
+   "p": "Oman",
+   "ini": 33.4,
+   "fin": 33.7
+  },
+  {
+   "p": "un",
+   "ini": 33.7,
+   "fin": 34.24
+  },
+  {
+   "p": "valle",
+   "ini": 34.24,
+   "fin": 34.52
+  },
+  {
+   "p": "de",
+   "ini": 34.52,
+   "fin": 34.72
+  },
+  {
+   "p": "estos",
+   "ini": 34.72,
+   "fin": 34.94
+  },
+  {
+   "p": "árboles",
+   "ini": 34.94,
+   "fin": 35.44
+  },
+  {
+   "p": "es",
+   "ini": 35.44,
+   "fin": 35.76
+  },
+  {
+   "p": "patrimonio",
+   "ini": 35.76,
+   "fin": 36.4
+  },
+  {
+   "p": "mundial",
+   "ini": 36.4,
+   "fin": 36.78
+  },
+  {
+   "p": "y",
+   "ini": 36.78,
+   "fin": 37.72
+  },
+  {
+   "p": "su",
+   "ini": 37.72,
+   "fin": 37.9
+  },
+  {
+   "p": "comercio",
+   "ini": 37.9,
+   "fin": 38.44
+  },
+  {
+   "p": "fue",
+   "ini": 38.44,
+   "fin": 38.8
+  },
+  {
+   "p": "de",
+   "ini": 38.8,
+   "fin": 38.94
+  },
+  {
+   "p": "los",
+   "ini": 38.94,
+   "fin": 39.08
+  },
+  {
+   "p": "más",
+   "ini": 39.08,
+   "fin": 39.32
+  },
+  {
+   "p": "importantes",
+   "ini": 39.32,
+   "fin": 39.94
+  },
+  {
+   "p": "de",
+   "ini": 39.94,
+   "fin": 40.18
+  },
+  {
+   "p": "la",
+   "ini": 40.18,
+   "fin": 40.28
+  },
+  {
+   "p": "antigüidad.",
+   "ini": 40.28,
+   "fin": 40.82
+  },
+  {
+   "p": "Guárdalo",
+   "ini": 41.62,
+   "fin": 42.18
+  },
+  {
+   "p": "que",
+   "ini": 42.18,
+   "fin": 42.66
+  },
+  {
+   "p": "en",
+   "ini": 42.66,
+   "fin": 42.8
+  },
+  {
+   "p": "la",
+   "ini": 42.8,
+   "fin": 42.9
+  },
+  {
+   "p": "noche",
+   "ini": 42.9,
+   "fin": 43.14
+  },
+  {
+   "p": "de",
+   "ini": 43.14,
+   "fin": 43.32
+  },
+  {
+   "p": "reyes",
+   "ini": 43.32,
+   "fin": 43.72
+  },
+  {
+   "p": "alguien",
+   "ini": 43.72,
+   "fin": 44.14
+  },
+  {
+   "p": "lo",
+   "ini": 44.14,
+   "fin": 44.36
+  },
+  {
+   "p": "va",
+   "ini": 44.36,
+   "fin": 44.48
+  },
+  {
+   "p": "a",
+   "ini": 44.48,
+   "fin": 44.58
+  },
+  {
+   "p": "preguntar.",
+   "ini": 44.58,
+   "fin": 45.08
+  }
+ ]
+}
